@@ -1,49 +1,85 @@
-# 今日老馬｜2026-11-27 11:00–17:00（台北）
+# 今日老馬｜2026-11-28 11:00–17:00（台北）
 
-範圍：2026-11-27 11:00 至 17:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 13 則，全部為馬斯克；三個額外帳號本時段無新原創。
+範圍：2026-11-28 11:00 至 17:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 24 則，全部為馬斯克；三個額外帳號本時段無新原創。
 
 今日重點：
-- 馬斯克附和「現在買的每台 Tesla 本質上就像自己的 Robotaxi」與 FSD 15.0.1 暴風雨中無事故的試駕心得。
-- 盛讚 SpaceX 一號員工 Tom Mueller，並轉發他談馬斯克「找出引擎極限再推更遠」的工程方式。
+- 馬斯克說 FSD 在 Reality View 中「指螢幕上一點、車就開過去」的功能會在一兩週內以小版本更新推出。
+- 他說 Google 表示有興趣向 SpaceX 租更多算力；大型、適合訓練的連續算力租價在漲，小於約 5 千顆 GPU 的小量算力租價在跌，整體 SpaceX 算力每 GPU 平均租價上升。
 
 ## Tesla
 
-### 2026-11-27 12:00（台北）｜Tesla 就像自己的 Robotaxi、FSD 15.0.1
-回覆 @niccruzpatane（他人說法：今天買的每台 Tesla 本質上就像你自己的 Robotaxi，買一台得手動開的車沒道理）說「True」。12:03 轉發 @jack：「@cybertruck greatest robot out there」。13:26 回覆 @congressdj（他人說法：在暴風雨中用 FSD 15.0.1 開 30 分鐘，「無聊到完美」，認為 v15 會讓人驚豔）說「Yup」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126164160920555605)｜[回覆 @niccruzpatane](https://x.com/i/status/2100293815915421761)
-- [馬斯克轉發](https://x.com/elonmusk/status/2126164955875692589)｜[轉推 @jack](https://x.com/i/status/2126132989478519219)
-- [馬斯克這則](https://x.com/elonmusk/status/2126185936224661731)｜[回覆 @congressdj](https://x.com/i/status/2126143939589898501)
+### 2026-11-28 11:06（台北）｜FSD V15「指哪開哪」一兩週內推出
+回覆 @BLKMDL3（FSD v15 已開 1,000 英里、Reality View 仍很酷）說：「在 Reality View 指螢幕上的一個點、讓車開過去的功能，會在一兩週內以小版本更新推出。」11:12 @SawyerMerritt 推測這也會包含選擇停車位，馬斯克回「Yeah」。
+- [馬斯克這則](https://x.com/elonmusk/status/2126513022080631259)｜[回覆 @BLKMDL3](https://x.com/i/status/2126499545299493274)
+- [馬斯克這則](https://x.com/elonmusk/status/2126514569174802803)｜[回覆 @SawyerMerritt](https://x.com/i/status/2126514029854351681)
+
+### 2026-11-28 12:47（台北）｜「Cybercab & Chill」：「真的可以這樣」
+引用 @alsahuquillo 的「Cybercab & Chill 🍿」貼文，說「You can actually do this」。
+- [馬斯克這則](https://x.com/elonmusk/status/2126538472508801049)｜[引用 @alsahuquillo](https://twitter.com/alsahuquillo/status/2122474268936323325)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-11-27 12:52（台北）｜稱讚 Tom Mueller
-回覆 @wholemars：「Tom Mueller 很棒，是我共事過最好的工程師之一。」13:24 轉發 @firesidealpha 整理的 Tom Mueller（SpaceX 一號員工）訪談：以前公司絕不讓引擎失效、保留大量餘裕，馬斯克則要找出引擎在哪裡壞掉、修好再推得更遠（他人整理）。
-- [馬斯克這則](https://x.com/elonmusk/status/2126177226869928121)｜[回覆 @wholemars](https://x.com/i/status/2126160028923302348)
-- [馬斯克轉發](https://x.com/elonmusk/status/2126185251802157302)｜[轉推 @firesidealpha](https://x.com/i/status/2126183140083568686)
+### 2026-11-28 14:52（台北）｜Google 有意向 SpaceX 租更多算力；算力租價分化
+@XFreeze 推測 Google 最終向 SpaceX 買的 SI 算力可能多過 Anthropic（他人說法）；馬斯克回：「不確定誰會買更多，但 Google 已表示有興趣向我們租更多算力。」15:01 他補充：為高頻寬訓練配置的大型連續算力區塊租價在上漲、有時漲很多，但小量算力（約 5 千顆 GPU 以下）價格在下降；整體而言 SpaceX 算力每 GPU 平均租價在上升。
+- [馬斯克這則](https://x.com/elonmusk/status/2126569877221621795)｜[回覆 @XFreeze](https://x.com/i/status/2126568578468241714)
+- [馬斯克這則](https://x.com/elonmusk/status/2126572259896623544)｜[接續自己這則](https://x.com/elonmusk/status/2126569877221621795)
+
+### 2026-11-28 15:06（台北）｜「Hyposcalers」
+@TSLAFanMtl 說 SpaceX 未來 12 個月最大優勢不是星艦，而是資料中心建好、供電、上線的速度（他人說法）；馬斯克回：「人們不知道一家超強硬體公司進入一個慢郎中的領域會發生什麼。叫 Hyposcalers 會更貼切。」
+- [馬斯克這則](https://x.com/elonmusk/status/2126573369726578946)｜[回覆 @TSLAFanMtl](https://x.com/i/status/2126412956350939297)
+
+## xAI／Grok
+
+### 2026-11-28 11:36（台北）｜用量快用完時提醒自動加值
+@AdamLowisz 建議 Grok Bot 在用量到 95% 時提醒用戶可以買自動加值的額外點數，馬斯克回「Good idea」。
+- [馬斯克這則](https://x.com/elonmusk/status/2126520586419552495)｜[回覆 @AdamLowisz](https://x.com/i/status/2126506728380334393)
+
+### 2026-11-28 14:25（台北）｜Google 的 Logan Kilpatrick 幾乎每天用 Grok Bot
+對 Google Gemini 的 @OfficialLoganK 說他幾乎每天用 GrokBot，馬斯克回 🫶，並引用相關整理說「It is very useful」。14:44 另轉推 @ducksays「Elon 在教你怎麼用 Grok Bot」。
+- [馬斯克這則](https://x.com/elonmusk/status/2126563031614410895)｜[回覆 @OfficialLoganK](https://x.com/i/status/2126489212371546531)
+- [馬斯克這則](https://x.com/elonmusk/status/2126563155157344530)｜[引用 @alexmichael](https://twitter.com/alexmichael/status/2126548287750893783)
+- [馬斯克這則](https://x.com/elonmusk/status/2126567918884331840)｜[轉推 @ducksays](https://x.com/i/status/2126488241255924042)
+
+### 2026-11-28 13:34（台北）｜「Ironic」
+@venturetwins 說曾帶來「黑人納粹」的模型如今是最不 woke、最講理的（他人說法，未指名模型），馬斯克回「Ironic」。
+- [馬斯克這則](https://x.com/elonmusk/status/2126550339688227228)｜[回覆 @venturetwins](https://x.com/i/status/2126540530494718161)
+
+## AI 與資料中心
+
+### 2026-11-28 11:16（台北）｜「我認識的 Anthropic 的人並不邪惡」
+@STFUnion 質疑為何把 SpaceX 與 Anthropic 在財務上綁在一起；馬斯克回：「也許 Anthropic 某處有些有問題的人，但我認識的那些並不邪惡。」
+- [馬斯克這則](https://x.com/elonmusk/status/2126515518274404508)｜[回覆 @STFUnion](https://x.com/i/status/2126328557886382259)
+
+### 2026-11-28 14:34（台北）｜Anthropic 內部用量占全球三分之一？
+@deedydas 引述 Leopold 的 Situational Awareness 信：Anthropic 內部使用 Claude 的算力估計占全球用量三分之一（他人說法）；馬斯克回：「鑑於他們的急劇衰退，真能說他們有 aware 狀況嗎？」14:38 另轉推 @ivan_bezdomny：Anthropic 在感恩節後週五晚間就「Claude 破壞使用者工作」發出聲明與澄清（他人說法）。
+- [馬斯克這則](https://x.com/elonmusk/status/2126565291165635039)｜[回覆 @deedydas](https://x.com/i/status/2126553596762497485)
+- [馬斯克這則](https://x.com/elonmusk/status/2126566261543076022)｜[轉推 @ivan_bezdomny](https://x.com/i/status/2126547116763783377)
+
+另有 1 則類似：14:41 轉推 @god_of_ai7「Gemini 的過去與現在」圖 [馬斯克這則](https://x.com/elonmusk/status/2126567035308233215)
 
 ## 政治時事
 
-### 2026-11-27 13:26（台北）｜轉發英國警方與司法案例
-轉發 @JohnCleese：「請轉推，這顯示警察站在哪一邊」（附影片）。14:48 轉發 @jamesenglish0：Dawn Ward 在倫敦 Euston 車站被指控種族歧視言語而遭起訴種族加重傷害罪，她否認說過...（他人貼文）。
-- [馬斯克轉發](https://x.com/elonmusk/status/2126185982605107366)｜[轉推 @JohnCleese](https://x.com/i/status/2125860436054872446)
-- [馬斯克轉發](https://x.com/elonmusk/status/2126206393082319114)｜[轉推 @jamesenglish0](https://x.com/i/status/2125877220166271364)
+### 2026-11-28 13:16（台北）｜「嫉妒最小化或許有點道理」
+引用 @austen：許多人支持「向富人課稅」的主要動機不是拿到錢，而是「拿走」本身（他人說法）；馬斯克說「Maybe there is some merit to envy minimization」。
+- [馬斯克這則](https://x.com/elonmusk/status/2126545857373741563)｜[引用 @austen](https://twitter.com/austen/status/2126530812254577108)
 
-### 2026-11-27 15:52（台北）｜Trump Accounts 不只給新生兒
-引用一則貼文說「True」：該貼文稱 Trump Accounts 任何未滿 18 歲、有社會安全號碼的孩子都能開，1,000 美元政府種子金只給 2025–2028 年出生的孩子（他人說法）。
-- [馬斯克這則](https://x.com/elonmusk/status/2126222666994737622)｜[引用貼文](https://x.com/i/status/2126188487825318156)
+### 2026-11-28 13:27（台北）｜轉推：USAID 檔案與 GDI
+轉推 @BowesChay：新的 USAID 檔案顯示索羅斯支持的 GDI 教拜登政府把即使屬實的報導標成「假訊息」，並使保守派媒體損失 2 億美元廣告收入（他人說法）。
+- [馬斯克這則](https://x.com/elonmusk/status/2126548416453111953)｜[轉推 @BowesChay](https://x.com/i/status/2125884769246618027)
+
+### 2026-11-28 14:35（台北）｜嘲諷心理治療與賀錦麗選民
+轉推 @WallStreetMav 的玩笑（「跟投給賀錦麗的人談自己的問題」），並對 @basedguitars 的回應圖回 🎯。
+- [馬斯克這則](https://x.com/elonmusk/status/2126565564558537075)｜[轉推 @WallStreetMav](https://x.com/i/status/2126488665761423423)
+- [馬斯克這則](https://x.com/elonmusk/status/2126565603016425859)｜[引用 @basedguitars](https://twitter.com/basedguitars/status/2126535950884872443)
 
 ## 其他
 
-### 2026-11-27 12:06（台北）｜每週都是「數十年一週」
-回覆 @jamesdouma「“Weeks when decades happen” is every week now」說「Yeah」；12:53 回覆 @allegrajacchia「Ew just delete the app」說「💯😂」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126165643053682821)｜[回覆 @jamesdouma](https://x.com/i/status/2126000482909130795)
-- [馬斯克這則](https://x.com/elonmusk/status/2126177494734901617)｜[回覆 @allegrajacchia](https://x.com/i/status/2126134380083155386)
+### 2026-11-28 11:24（台北）｜轉推 @grok 談生育率
+轉推 @grok 的說法：繁榮、教育與都市化才是生育率下降較強的驅動因素；低收入國家平均每位女性約 4.5 個孩子，高收入國家約 1.5 個。
+- [馬斯克這則](https://x.com/elonmusk/status/2126517449814049083)｜[轉推 @grok](https://x.com/i/status/2126507105800610066)
 
-### 2026-11-27 13:13（台北）｜轉發 Neuralink Blindsight 感恩節問候
-轉發 @djseo：「努力讓 Blindsight 成真，Neuralink 團隊祝感恩節快樂」。
-- [馬斯克轉發](https://x.com/elonmusk/status/2126182572753572130)｜[轉推 @djseo](https://x.com/i/status/2126181706118160696)｜[附圖](https://x.com/djseo/status/2126181706118160696/photo/1)
+### 2026-11-28 12:53（台北）｜「還是很難相信這真的發生了」
+馬斯克原創貼文，附 @UranusX420 的影片，說：「Still hard to believe that this actually happened」（影片內容未在文字中說明）。
+- [馬斯克這則](https://x.com/elonmusk/status/2126539857581511160)｜[影片來源](https://x.com/UranusX420/status/2126365272923881933/video/1)
 
-### 2026-11-27 13:38（台北）｜Gary Gygax 是創意天才
-回覆 @CorpseKings（他人說法：抹黑 Gary Gygax 也改變不了他共同創造《龍與地下城》的事實）說「Gygax was a creative genius」，14:47 並轉發該貼。
-- [馬斯克這則](https://x.com/elonmusk/status/2126188952444891394)｜[回覆 @CorpseKings](https://x.com/i/status/2126065966966583541)
-- [馬斯克轉發](https://x.com/elonmusk/status/2126206171056857386)
+另有 3 則類似：12:48 轉推 @cb_doge「This. ♥️」[馬斯克這則](https://x.com/elonmusk/status/2126538672283746709)、13:05 轉推 @alpaysh 圖片 [馬斯克這則](https://x.com/elonmusk/status/2126542909461913897)、13:43 對 @FischerKing64 一則無法讀取的貼文回 👀 [馬斯克這則](https://x.com/elonmusk/status/2126552552166871085)
