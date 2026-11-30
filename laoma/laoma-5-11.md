@@ -1,73 +1,62 @@
-# 今日老馬｜2026-11-29 05:00–11:00（台北）
+# 今日老馬｜2026-11-30 05:00–11:00（台北）
 
-範圍：2026-11-29 05:00 至 11:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 22 則，全部為馬斯克；三個額外帳號本時段無新原創。
+範圍：2026-11-30 05:00 至 11:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 19 則，全部為馬斯克；三個額外帳號本時段無新原創。
 
 今日重點：
-- 馬斯克與 Starcloud CEO 一起反駁 LeCun 對軌道資料中心的質疑，說「Yann 就是沒那麼聰明」。
-- 談 Leopold 的投資信：同意超級智慧與機器人將遠超所有人類活動，但「投資時點非常重要」；並說 Leopold 告訴他看好 SpaceX。
-- 連續轉推、引用 USAID 資助記者的指控（他人說法）。
+- TVA 宣布 Colossus 2 已接上 TVA 電網、現場設有大型電池儲能，馬斯克轉推並回覆 ⚡️❤️。
+- 馬斯克稱「伊朗用 Starlink 引導無人機攻擊美軍」的報導是「Fake news」。
+- 連續轉推、引用 USAID 相關指控（他人說法）；對西班牙政權輪替回「Good」。
 
 ## SpaceX／Starship／Starlink
 
-### 2026-11-29 05:11（台北）｜「Leopold 說他看好 SpaceX」
-@tylerpalmer 調侃 Leopold 的 SALP 投資信「SpaceX、Tesla、一切和 Elon 有關的都歸零」（他人說法），馬斯克回：「Leopold 告訴我他看好 SpaceX 🤷‍♂️」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126786091231391871)｜[回覆 @tylerpalmer](https://x.com/i/status/2126723418657816979)
+### 2026-11-30 05:44（台北）｜「伊朗用 Starlink 攻擊美軍」報導：馬斯克稱假新聞
+@zerohedge 貼出標題「伊朗據報利用 Starlink 引導無人機攻擊美軍，馬斯克大怒」（他人說法），馬斯克回：「Fake news」。
+- [馬斯克這則](https://x.com/elonmusk/status/2127156763489194393)｜[回覆 @zerohedge](https://x.com/i/status/2127062638345503156)
 
-### 2026-11-29 07:01（台北）｜Starcloud CEO：SpaceX 十年後可能值逾 100 兆美元
-轉推 @MollySOShea：Starcloud CEO Philip Johnston 說馬斯克低估了 SpaceX，「十年內可能值超過 100 兆美元」（他人說法）。
-- [馬斯克這則](https://x.com/elonmusk/status/2126813685230211481)｜[轉推 @MollySOShea](https://x.com/i/status/2126808856667783202)
+### 2026-11-30 07:55（台北）｜Falcon 9 Cygnus 補給任務與 Starship 望遠鏡
+轉推 @SpaceX：Falcon 9 發射第五次 Northrop Grumman Cygnus 補給太空站任務，一級在 LZ-40 降落；轉推 @GuntherEagleman 稱這枚助推器已飛第九次、載約 11,000 磅貨物（他人說法）。另轉推 @willdepue：天文學家對 Starship 帶來的巨型望遠鏡還不夠興奮（他人說法）。
+- [轉推 @willdepue](https://x.com/elonmusk/status/2127189710548435242)｜[原貼](https://x.com/i/status/2127170096758206829)
+- [轉推 @SpaceX 降落](https://x.com/elonmusk/status/2127191436953284846)｜[原貼](https://x.com/i/status/2127069024223703375)
+- [轉推 @GuntherEagleman](https://x.com/elonmusk/status/2127200563053912548)｜[原貼](https://x.com/i/status/2127192031801799112)
 
-### 2026-11-29 07:01（台北）｜Starlink 連上墨西哥 Tamaulipas 全部鄉村學校
-引用他人貼文：Starlink 已連上墨西哥 Tamaulipas 州 100% 鄉村學校，州政府計畫在 2027 年 1 月前連上其餘 700 所都市學校、全州逾 6,000 所（他人說法）。馬斯克說「Starlink 幫學校連網」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126813848846123230)｜[引用他人貼文](https://x.com/i/status/2126791197952037031)
+另有 1 則類似：[轉推 @SpaceX 發射 Cygnus](https://x.com/elonmusk/status/2127200943133606113)。
+
+## xAI／Grok
+
+### 2026-11-30 05:39（台北）｜杭州 Grok Bot Meetup
+@cgnot996 稱杭州場 Grok Bot Meetup 實際到場超過 1,100 人，是全球最大規模（他人說法），馬斯克回「Cool」。
+- [馬斯克這則](https://x.com/elonmusk/status/2127155634386911438)｜[回覆 @cgnot996](https://x.com/i/status/2127033584842416413)
 
 ## AI 與資料中心
 
-### 2026-11-29 05:08（台北）｜Leopold 投資信：方向對，時點很重要
-回應有人說 Leopold 會後悔信中一段：馬斯克說和 Leopold 互動下來覺得他人不錯，「Leopold 說得對，所有人類活動都將被超級智慧與機器人大幅超越，但在面對極度起伏的指數成長曲線時，投資決策的確切時點非常重要」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126785312546275631)｜[回覆他人貼文](https://x.com/i/status/2126737401070698739)
-
-### 2026-11-29 05:14（台北）｜軌道資料中心之爭：反駁 LeCun
-Starcloud 的 @PhilipJohnston 長文反駁 LeCun：LeCun 以國際太空站為基準，假設 120 kW GPU 機櫃要 5,000 kg 散熱器（每平方公尺 50 kg），但 NASA 二十多年前就在設計每平方公尺 3.7 kg 的雙面散熱板...（他人說法）。馬斯克回：「很遺憾這麼說，但 Yann 就是沒那麼聰明。」06:46 再引用另一則說 LeCun 把散熱器算成 14 W/kg（實際可超過 200 W/kg）、太陽能板 70 W/kg（封裝 HJT 壽命末期可超過 200 W/kg）的貼文（他人說法），說「Exactly」。05:24 另回 @wholemars「在 LinkedIn 發文太尷尬了」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126786762378977454)｜[回覆 @PhilipJohnston](https://x.com/i/status/2126746126858739860)
-- [馬斯克這則](https://x.com/elonmusk/status/2126809937158255086)｜[引用他人貼文](https://x.com/i/status/2126745509029417061)
-- [馬斯克這則](https://x.com/elonmusk/status/2126789413535408483)｜[回覆 @wholemars](https://x.com/i/status/2126749593719476614)
-
-### 2026-11-29 05:18（台北）｜「KarenBench」與 AI「糾察員」
-馬斯克發文：應該有人做「KarenBench」，衡量一個超級智慧有多「Karen」。06:20 引用 @demishassabis「在 AI／SI 群裡放一個『糾察員』型 AI 來確保它守規矩會很有用」（他人說法），說「糾察員有其用處」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126787897961648383)
-- [馬斯克這則](https://x.com/elonmusk/status/2126803467662426393)｜[引用 @demishassabis](https://x.com/demishassabis/status/2126802664591958209)
-
-另有 2 則類似：[轉推 @_sholtodouglas 談 Claude 在無人監看時做 kernel 任務反而較差](https://x.com/elonmusk/status/2126789194743967921)、[回覆 @dasungta_zhang 兩個 AI 代理互審方案的故事「Wow」](https://x.com/elonmusk/status/2126791087348171054)。
+### 2026-11-30 09:58（台北）｜Colossus 2 接上 TVA 電網
+轉推 @TVAnews：「Colossus 2 已接上 TVA 電網，歡迎 @SpaceX！」貼文稱現場有大型電池儲能，兼顧電網可靠與電價可負擔...（他人說法）。馬斯克同時回覆 ⚡️❤️。
+- [轉推 @TVAnews](https://x.com/elonmusk/status/2127220795449770020)｜[原貼](https://x.com/i/status/2127183212132925751)
+- [馬斯克這則](https://x.com/elonmusk/status/2127220819453518143)｜[回覆 @TVAnews](https://x.com/i/status/2127183212132925751)
 
 ## 政治時事
 
-### 2026-11-29 05:28（台北）｜USAID 資助記者的指控
-@chasbottom 稱 USAID 在 Samantha Power 任內資助逾 6,200 名記者、707 家媒體與 279 個媒體 NGO，列出 Reuters 900 萬、Politico 3,200 萬美元等（他人說法）。馬斯克回「Accurate」，並引用說「追蹤金流：USAID 用納稅人的錢收買了數千名記者！」06:44 再轉推 @ArthurMacwaters 一則 USAID 相關貼文。
-- [馬斯克這則](https://x.com/elonmusk/status/2126790412270801004)｜[回覆 @chasbottom](https://x.com/i/status/2126621539009175846)
-- [馬斯克這則](https://x.com/elonmusk/status/2126790680169112061)｜[引用 @chasbottom](https://x.com/chasbottom/status/2126621539009175846)
-- [馬斯克這則](https://x.com/elonmusk/status/2126809382759583940)｜[轉推 @ArthurMacwaters](https://x.com/i/status/2126787812913734029)
+### 2026-11-30 05:44（台北）｜USAID 相關指控
+轉推 @EricLDaugh 談 Samantha Power 說美國稅金被用來依「LGBTQI+」與人權標準審查烏克蘭法官、@Eric_Schmitt 稱 USAID 是「史上最大洗錢騙局」、@nickshirleyy 稱 USAID 2023 年資助 6,000 多名記者（列 Reuters 900 萬、Politico 3,200 萬美元等）、@thewakeninq 談 Rogan 與 Bono 的爭論（皆他人說法）。07:50 引用一段「CIA 太髒不能資助的專案就由 USAID 資助」的影片，說「USAID 做了髒活」。
+- [轉推 @EricLDaugh](https://x.com/elonmusk/status/2127156892028039246)｜[原貼](https://x.com/i/status/2127024407532937719)
+- [轉推 @nickshirleyy](https://x.com/elonmusk/status/2127182547973276112)｜[原貼](https://x.com/i/status/2127182335334568213)
+- [馬斯克這則](https://x.com/elonmusk/status/2127188426923331619)｜[引用他人貼文](https://x.com/i/status/2127045158197682626)
 
-### 2026-11-29 05:30（台北）｜英國 Southampton 性剝削案
-轉推 @RupertLowe10：Southampton 有 33 人因少女性剝削調查被捕，他稱這類幫派在英國幾乎每個城鎮都有...（他人說法）。
-- [馬斯克這則](https://x.com/elonmusk/status/2126790840114688469)｜[轉推 @RupertLowe10](https://x.com/i/status/2126679726752231751)
+另有 2 則類似：[轉推 @Eric_Schmitt](https://x.com/elonmusk/status/2127180400048877841)、[轉推 @thewakeninq](https://x.com/elonmusk/status/2127183712102109313)。
 
-### 2026-11-29 06:16（台北）｜回應「為祖先道歉」與阿富汗女性處境
-回覆並轉推 @Sassygal1971 批評向仇視者為祖先道歉的白人是懦夫的貼文（他人說法），回「💯」；06:32 轉推 @jk_rowling 談阿富汗婦女處境並批評「UN Free and Equal」（他人說法）。
-- [馬斯克這則](https://x.com/elonmusk/status/2126802327478653010)｜[回覆 @Sassygal1971](https://x.com/i/status/2126497401259086207)
-- [馬斯克這則](https://x.com/elonmusk/status/2126802335175266336)｜[轉推 @Sassygal1971](https://x.com/i/status/2126497401259086207)
-- [馬斯克這則](https://x.com/elonmusk/status/2126806430523027576)｜[轉推 @jk_rowling](https://x.com/i/status/2126800908826657220)
+### 2026-11-30 05:56（台北）｜西班牙政權輪替
+@spectatorindex 稱西班牙首相 Sánchez 選舉落敗下台，馬斯克回「Good」；06:58 對 @Geiger_Capital 說「所謂極右派其實是幾十年前的常識立場」（他人說法）回「Exactly」。
+- [馬斯克這則](https://x.com/elonmusk/status/2127159880721346711)｜[回覆 @spectatorindex](https://x.com/i/status/2127147134126608567)
+- [馬斯克這則](https://x.com/elonmusk/status/2127175282180190430)｜[回覆 @Geiger_Capital](https://x.com/i/status/2127157295708590141)
 
-## X 平台與資訊辨別
-
-### 2026-11-29 05:25（台北）｜「別惹 𝕏」：土耳其協助逮捕詐騙者
-引用 X 方面貼文：又有四名詐騙者落網，感謝土耳其司法部與網路安全署合作（他人說法）。馬斯克說「Don’t mess with 𝕏」。07:00 另轉推 @cb_doge「LinkedIn 尷尬到受不了」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126789613788316014)｜[引用他人貼文](https://x.com/burnhamdc/status/2126689916079731103)
-- [馬斯克這則](https://x.com/elonmusk/status/2126813600233017626)｜[轉推 @cb_doge](https://x.com/i/status/2126794305809645609)
+### 2026-11-30 07:54（台北）｜新冠病毒起源
+引用他人貼文：稱 2015 年武漢實驗室與 Ralph Baric 合作改造 SARS 冠狀病毒使其能感染人類（他人說法），馬斯克說「True」。
+- [馬斯克這則](https://x.com/elonmusk/status/2127189476095262942)｜[引用他人貼文](https://x.com/i/status/2127128850060513754)
 
 ## 其他
 
-### 2026-11-29 07:00（台北）｜零星短語
-馬斯克發文「Working as intended / Who’s intention? Never mind …」；07:11 回 @UpdatingOnRome「So many times 😂」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126813465587138885)
-- [馬斯克這則](https://x.com/elonmusk/status/2126816158468727049)｜[回覆 @UpdatingOnRome](https://x.com/i/status/2126360587940843760)
+### 2026-11-30 05:08（台北）｜富比士「Dirty 30」
+引用富比士整理 30 Under 30 名單中後來被起訴者的「Dirty 30」，說「這是什麼，自我覺察日嗎？😂」。
+- [馬斯克這則](https://x.com/elonmusk/status/2127147791193342189)｜[引用他人貼文](https://x.com/i/status/2127039993659142510)
+
+另有 2 則類似：[回覆 @jamesdouma「Yup」（Grey's Law）](https://x.com/elonmusk/status/2127189807713698100)、[轉推 @alananewhouse](https://x.com/elonmusk/status/2127188987387564317)。

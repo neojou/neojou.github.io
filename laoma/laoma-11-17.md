@@ -1,79 +1,67 @@
-# 今日老馬｜2026-11-29 11:00–17:00（台北）
+# 今日老馬｜2026-11-30 11:00–17:00（台北）
 
-範圍：2026-11-29 11:00 至 17:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 40 則，全部為馬斯克；三個額外帳號本時段無新原創。
+範圍：2026-11-30 11:00 至 17:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 23 則，全部為馬斯克；三個額外帳號本時段無新原創。
 
 今日重點：
-- 本時段大半是 USAID 相關轉推與引用（皆為他人說法），他說「USAID 是一場騙局」。
-- 引用他人貼文：Tesla Model Y 1–10 月為歐洲第二暢銷車，他說「Model Y 是地球上最暢銷的車」。
-- 引用他人貼文：Grok Bot 佔 Cyberweek 至今 AI 代理訂單的 20%（他人說法）。
+- 轉推 Air New Zealand 全機隊免費 Starlink Wi-Fi：國內線 2027 年初、國際線 2027 年中、2028 年底全部完成（他人整理）。
+- 兩度推 Grok @Bot：引用用戶靠 @bot 代管 Gmail 的心得說「Hire Grok @Bot」。
+- 轉推並回覆 @Scobleizer 的「Optimus 夢想」影片構想，回「Cool」。
 
 ## Tesla
 
-### 2026-11-29 16:40（台北）｜Model Y「地球上最暢銷的車」
-引用他人貼文：2026 年 1–10 月歐洲最暢銷車款第 1 名 Dacia Sandero 181,080 輛、第 2 名 Tesla Model Y 175,862 輛...（他人說法）。馬斯克說「Tesla Model Y 是地球上最暢銷的車」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126959524456079404)｜[引用他人貼文](https://x.com/i/status/2126716858045018223)
+### 2026-11-30 11:02（台北）｜Optimus 與 FSD／Cybercab
+轉推 @chiggerboss 回顧 2013 年紐約時報 Model S 試駕報導與行車紀錄之爭（他人說法）。14:47 轉推並回覆 @Scobleizer 構想一支無人機一鏡到底拍家中多台 Optimus 的影片（他人說法），回「Cool」。15:31 轉推 @rhensing：Tesla 預測 FSD 何時能無人監督，並平行打造 Cybercab 平台與產能（他人說法）。
+- [轉推 @chiggerboss](https://x.com/elonmusk/status/2127236680138813847)｜[原貼](https://x.com/i/status/2127092224177434730)
+- [馬斯克這則](https://x.com/elonmusk/status/2127293689768644862)｜[回覆 @Scobleizer](https://x.com/i/status/2127280735530975305)｜[轉推 @Scobleizer](https://x.com/elonmusk/status/2127293442019467305)
+- [轉推 @rhensing](https://x.com/elonmusk/status/2127304417984868688)｜[原貼](https://x.com/i/status/2127160526908105203)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-11-29 12:18（台北）｜「只有美國人走上過月球」
-引用「美國人是太空的原住民」貼文，說：「俄國人先進入軌道，但只有美國人在月球上走過。」15:48 另轉推 @XFreeze 的 2008 年舊照：他與妹妹、孩子在 SpaceX Hawthorne 廠，那年 Falcon 1 第四次才入軌（他人說法）。
-- [馬斯克這則](https://x.com/elonmusk/status/2126893489006797243)｜[引用他人貼文](https://x.com/i/status/2126758659430756399)
-- [馬斯克這則](https://x.com/elonmusk/status/2126946336893448262)｜[轉推 @XFreeze](https://x.com/i/status/2126926410480841170)
+### 2026-11-30 11:08（台北）｜Cygnus XL 分離、預計 12 月 1 日對接太空站
+轉推 @SpaceX：Cygnus XL 分離確認，預計美東時間 12 月 1 日（週二）02:35 抵達太空站並被捕獲（約台北 12 月 1 日 15:35）。12:50 與 14:45 另轉推 @SpaceX 一次 Falcon 9 發射與一級降落在 Of Course I Still Love You 無人船。
+- [轉推 @SpaceX Cygnus XL](https://x.com/elonmusk/status/2127238312217743528)｜[原貼](https://x.com/i/status/2127071288443244762)
+- [轉推 @SpaceX 降落](https://x.com/elonmusk/status/2127264060601184281)｜[原貼](https://x.com/i/status/2127259535353995654)
+- [轉推 @SpaceX 發射](https://x.com/elonmusk/status/2127292928003633354)｜[原貼](https://x.com/i/status/2127257393876566343)
 
-### 2026-11-29 14:21（台北）｜百萬顆衛星要 300 年？
-轉推 @TeslaLarry：批評前五角大廈 AI 政策分析師在 Fox Business 說百萬顆衛星需 300 年、每天約 550 次發射的算法...（他人說法）。
-- [馬斯克這則](https://x.com/elonmusk/status/2126924531055092147)｜[轉推 @TeslaLarry](https://x.com/i/status/2126830844492882074)
+### 2026-11-30 15:36（台北）｜Air New Zealand 全機隊免費 Starlink Wi-Fi
+轉推 @XFreeze 與 @cb_doge：Air New Zealand 宣布全噴射機隊提供免費 Starlink Wi-Fi，國內線 2027 年初、國際線 2027 年中、2028 年底全機隊完成（他人說法）。15:07 另轉推 @XFreeze：Starlink 已連上墨西哥 Tamaulipas 州 100% 鄉村學校，尚待連網的約 700 所全在都市（他人說法）。
+- [轉推 @XFreeze 紐航](https://x.com/elonmusk/status/2127305785679954297)｜[原貼](https://x.com/i/status/2127104587685626143)
+- [轉推 @cb_doge](https://x.com/elonmusk/status/2127305853518913735)｜[原貼](https://x.com/i/status/2127305184238096428)
+- [轉推 @XFreeze 墨西哥學校](https://x.com/elonmusk/status/2127298350517256286)｜[原貼](https://x.com/i/status/2127258488296571318)
+
+### 2026-11-30 14:51（台北）｜資料中心衛星之後的輿論
+@perrymetzger 預測 SpaceX 成功發射大量資料中心衛星後，輿論會忘記曾說不可行，轉而批評環境影響或壟斷（他人說法），馬斯克回「Yeah」。
+- [馬斯克這則](https://x.com/elonmusk/status/2127294350430208429)｜[回覆 @perrymetzger](https://x.com/i/status/2127174581463171147)
 
 ## xAI／Grok
 
-### 2026-11-29 16:57（台北）｜Grok Bot 佔 Cyberweek AI 代理訂單 20%
-引用他人貼文：Grok Bot 佔 Cyberweek 至今所有 AI 代理訂單 20%、平均客單 281 美元，首次超過 ChatGPT 的 18%、241 美元（引 Forter 資料，他人說法）。馬斯克說「Cool」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126963783973077475)｜[引用他人貼文](https://x.com/i/status/2126876837020368972)
-
-### 2026-11-29 16:59（台北）｜「把最難的工作交給 Grok @Bot」
-引用他人「我們不夠期待 AI，把它當超級天才」的貼文，說：「把你最難的工作交給 Grok @Bot，就像你雇了一位傑出員工。」12:48 他也對 @DallasAptGP 用 Grok Bot 追溯家譜到 1823 年的貼文回「@bot do this for me」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126964230603612423)｜[引用他人貼文](https://x.com/i/status/2126767186270470290)
-- [馬斯克這則](https://x.com/elonmusk/status/2126901135818809742)｜[回覆 @DallasAptGP](https://x.com/i/status/2126751711285186891)
-
-## AI 與資料中心
-
-### 2026-11-29 14:15（台北）｜續談 LeCun 與軌道資料中心
-@Scobleizer 說 @PhilipJohnston 已經有太空資料中心（他人說法），馬斯克回「Sad indeed」；16:35 對 @BillyM2k「你該說 LeCun 聰明，他就會反對」回「😂」；16:51 對 @TeslaLarry 批評 LeCun 貼文是「明顯的胡扯」回「Seriously」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126922950750167447)｜[回覆 @Scobleizer](https://x.com/i/status/2126880592482758969)
-- [馬斯克這則](https://x.com/elonmusk/status/2126958124770996237)｜[回覆 @BillyM2k](https://x.com/i/status/2126916572082266269)
-- [馬斯克這則](https://x.com/elonmusk/status/2126962209297420386)｜[回覆 @TeslaLarry](https://x.com/i/status/2126834685468618944)
+### 2026-11-30 14:52（台北）｜「Hire Grok @Bot」
+引用一位用戶說用 @bot 代理幾個月後幾乎不再查 Gmail、由代理標記重要信並歸檔逾 95% 不重要信（他人說法），馬斯克說「Hire Grok @Bot」。11:23 另轉推 @satofishi 說 Grok Bot 代他在 Facebook、Instagram、LinkedIn 按讚，讓他能刪掉這些 App（他人說法）。
+- [馬斯克這則](https://x.com/elonmusk/status/2127294666638839825)｜[引用他人貼文](https://x.com/i/status/2127224795125207273)
+- [轉推 @satofishi](https://x.com/elonmusk/status/2127242028937310690)｜[原貼](https://x.com/i/status/2127216632137470384)
 
 ## 政治時事
 
-### 2026-11-29 14:49（台北）｜「USAID 是一場騙局」
-引用自己過去談 USAID 刪減的影片貼文，說：「USAID 是一場騙局。任何看起來稍微有點好的部分都已轉給國務院。」14:51 引用稱 USAID 2020–2024 年花 8.174 億美元於海外選舉計畫的貼文（他人說法），說「USAID 因政權更迭行動造成大量死亡，特別是在烏克蘭」；14:22 對 USAID 受援國排行說「Money-laundering」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126931585404486025)｜[引用他人貼文](https://x.com/i/status/2126778250357838324)
-- [馬斯克這則](https://x.com/elonmusk/status/2126932015484432756)｜[引用他人貼文](https://x.com/i/status/2126284914949513677)
-- [馬斯克這則](https://x.com/elonmusk/status/2126924681093554195)｜[引用他人貼文](https://x.com/i/status/2126908086220943721)
+### 2026-11-30 11:13（台北）｜USAID 與 Bono
+轉推 @MikeBenzCyber 稱 USAID 與 EcoHealth Alliance 之間有 125,361 封電子郵件（他人說法）；15:10 對 @gailalfaratx 說 Bono 成了洗錢的代言人（他人說法）回「Yeah」。
+- [轉推 @MikeBenzCyber](https://x.com/elonmusk/status/2127239491551441400)｜[原貼](https://x.com/i/status/2127211063334584644)
+- [馬斯克這則](https://x.com/elonmusk/status/2127299321578098774)｜[回覆 @gailalfaratx](https://x.com/i/status/2127187718551548246)
 
-### 2026-11-29 15:43（台北）｜附和 @BasedMikeLee 等對 USAID 的批評
-轉推 @BasedMikeLee「USAID 是極左的小金庫」等貼文並回「Yes, that’s why they’re so upset」；另引用稱 USAID 資金流到恐怖組織相關團體、資助 EcoHealth Alliance 5,300 萬美元等貼文（他人說法），回「True」「Yes」；16:45 引用說「USAID 是一團蟲」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126945092539670644)｜[回覆 @BasedMikeLee](https://x.com/i/status/2126925921701789953)
-- [馬斯克這則](https://x.com/elonmusk/status/2126945287792975923)｜[引用他人貼文](https://x.com/i/status/2126805750383341795)
-- [馬斯克這則](https://x.com/elonmusk/status/2126960710957814163)｜[引用他人貼文](https://x.com/i/status/2126956149291532778)
-
-### 2026-11-29 14:19（台北）｜Chappelle 與英國言論
-回 @zerohedge 關於 Chappelle 說洩漏他 Charlie Kirk 笑話者才是「言論自由真正的敵人」：「Chappelle 真是刻薄」。14:28 轉推 @JohnCleese 自稱批評伊斯蘭作法恐在英國被捕（他人說法）。
-- [馬斯克這則](https://x.com/elonmusk/status/2126923989050380676)｜[回覆 @zerohedge](https://x.com/i/status/2126842436475355407)
-- [馬斯克這則](https://x.com/elonmusk/status/2126926358819598417)｜[轉推 @JohnCleese](https://x.com/i/status/2126653029332189336)
-
-另有 17 則類似（USAID、DOGE、Samantha Power、媒體等相關的轉推、引用與短回覆，皆為他人說法），例如 [回覆 @zerohedge「Yes」](https://x.com/elonmusk/status/2126896258564428182)、[引用 Samantha Power 談話「That’s what she said」](https://x.com/elonmusk/status/2126907506936946723)、[轉推 @realJoeHoft](https://x.com/elonmusk/status/2126956416321847692)、[轉推 @cremieuxrecueil 犯罪集中度資料](https://x.com/elonmusk/status/2126960498440618367)。
+### 2026-11-30 14:50（台北）｜澳洲 Surfers Paradise 毆打案
+@DrewPavlou 稱 Southport 地方法院外聚集大批群眾聲援 Surfers Paradise 幫派毆打案受害者家屬（他人說法），馬斯克回「Good」。
+- [馬斯克這則](https://x.com/elonmusk/status/2127294175271890970)｜[回覆 @DrewPavlou](https://x.com/i/status/2127166641213706428)
 
 ## X 平台與資訊辨別
 
-### 2026-11-29 16:41（台北）｜數字查證與「不離開這個 app」
-回 @aaronburnett 質疑某數字沒人做基本查證的貼文「😂」；16:51 轉推 @samsheffer「never leaving this app」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126959809349988797)｜[回覆 @aaronburnett](https://x.com/i/status/2126777617705558435)
-- [馬斯克這則](https://x.com/elonmusk/status/2126962138845528497)｜[轉推 @samsheffer](https://x.com/i/status/2126803079291142450)
+### 2026-11-30 14:53（台北）｜網路已死？
+@PeterShor1 說「網路已正式被 AI 殺死」（他人說法），馬斯克回「Lurker 😂」。15:29 轉推 @yunta_tsai：孩子問「今天 X 上什麼最紅？」，對這一代而言 X 是奇點時代（他人說法）。
+- [馬斯克這則](https://x.com/elonmusk/status/2127295044545806512)｜[回覆 @PeterShor1](https://x.com/i/status/2127195683803586799)
+- [轉推 @yunta_tsai](https://x.com/elonmusk/status/2127304012697391533)｜[原貼](https://x.com/i/status/2127302681614327843)
 
 ## 其他
 
-### 2026-11-29 12:22（台北）｜短回覆
-回 @tetsuoai「You came back?」；16:34 回 @SmartNotHard1 談他唱卡拉 OK：「我幾乎從不唱歌」。
-- [馬斯克這則](https://x.com/elonmusk/status/2126894633594568827)｜[回覆 @tetsuoai](https://x.com/i/status/2126624413114347610)
-- [馬斯克這則](https://x.com/elonmusk/status/2126957890967683469)｜[回覆 @SmartNotHard1](https://x.com/i/status/2126729584364208571)
+### 2026-11-30 12:48（台北）｜希臘邁錫尼古墓
+@archpng 介紹希臘 Evia 島修路挖出 3,200 年前的邁錫尼墓（他人說法），馬斯克說「多了解青銅時代崩潰會很好」。
+- [馬斯克這則](https://x.com/elonmusk/status/2127263440658124940)｜[回覆 @archpng](https://x.com/i/status/2127115384406876209)
+
+另有 4 則類似：[轉推 @GenericSnarky](https://x.com/elonmusk/status/2127238543772934498)、[引用 Chris Farley 片段「A classic 😂」](https://x.com/elonmusk/status/2127266074580426900)、[回覆 @Mottel @liel「很愉快的對談」](https://x.com/elonmusk/status/2127304143614181644)、[回覆 @AdamLowisz「🔥😂」](https://x.com/elonmusk/status/2127309233616277566)。
