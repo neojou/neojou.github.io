@@ -1,67 +1,69 @@
-# 今日老馬｜2026-11-30 11:00–17:00（台北）
+# 今日老馬｜2026-12-01 11:00–17:00（台北）
 
-範圍：2026-11-30 11:00 至 17:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 23 則，全部為馬斯克；三個額外帳號本時段無新原創。
+範圍：2026-12-01 11:00 至 17:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 15 則，全部為馬斯克；三個額外帳號本時段無新原創。
 
 今日重點：
-- 轉推 Air New Zealand 全機隊免費 Starlink Wi-Fi：國內線 2027 年初、國際線 2027 年中、2028 年底全部完成（他人整理）。
-- 兩度推 Grok @Bot：引用用戶靠 @bot 代管 Gmail 的心得說「Hire Grok @Bot」。
-- 轉推並回覆 @Scobleizer 的「Optimus 夢想」影片構想，回「Cool」。
+- 馬斯克回覆說 Starbase 運算設施總發電量「大概會到 8 到 10GW」；被回覆貼文稱 SpaceX 申請在當地裝 4.3GW Bloom Energy 燃料電池。
+- 對 TVA、SpaceX、Tesla 完成全美最大併網電池通電的貼文回覆「❤️」。
+- 轉推 Tesla 安全數據：FSD（監督版）約 600 萬英里才一次重大碰撞。
 
 ## Tesla
 
-### 2026-11-30 11:02（台北）｜Optimus 與 FSD／Cybercab
-轉推 @chiggerboss 回顧 2013 年紐約時報 Model S 試駕報導與行車紀錄之爭（他人說法）。14:47 轉推並回覆 @Scobleizer 構想一支無人機一鏡到底拍家中多台 Optimus 的影片（他人說法），回「Cool」。15:31 轉推 @rhensing：Tesla 預測 FSD 何時能無人監督，並平行打造 Cybercab 平台與產能（他人說法）。
-- [轉推 @chiggerboss](https://x.com/elonmusk/status/2127236680138813847)｜[原貼](https://x.com/i/status/2127092224177434730)
-- [馬斯克這則](https://x.com/elonmusk/status/2127293689768644862)｜[回覆 @Scobleizer](https://x.com/i/status/2127280735530975305)｜[轉推 @Scobleizer](https://x.com/elonmusk/status/2127293442019467305)
-- [轉推 @rhensing](https://x.com/elonmusk/status/2127304417984868688)｜[原貼](https://x.com/i/status/2127160526908105203)
+### 2026-12-01 14:25（台北）｜FSD 重大碰撞間隔約 600 萬英里
+轉推 @PeterJennings88：依 Tesla 最新安全數據，FSD（監督版）平均約 600 萬英里才發生一次氣囊彈出等級的重大碰撞，美國一般車約 66 萬英里，約為 9 倍、重大碰撞少約 89%（他人說法）。
+- [轉推 @PeterJennings88](https://x.com/elonmusk/status/2127650279806144524)｜[原貼](https://x.com/i/status/2127461490450170041)
+
+### 2026-12-01 14:25（台北）｜全美最大併網電池通電
+@riley_trett43 貼文稱 TVA、SpaceX、Tesla 團隊以創紀錄速度讓全美最大的併網電池通電，用電端付與 TVA 共同制定的新「資料中心費率」，以降低 TVA 所有既有用戶的電費（他人說法）。馬斯克回覆「❤️」。
+- [回覆 @riley_trett43](https://x.com/elonmusk/status/2127650380616266176)｜[原貼](https://x.com/i/status/2127606115537997994)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-11-30 11:08（台北）｜Cygnus XL 分離、預計 12 月 1 日對接太空站
-轉推 @SpaceX：Cygnus XL 分離確認，預計美東時間 12 月 1 日（週二）02:35 抵達太空站並被捕獲（約台北 12 月 1 日 15:35）。12:50 與 14:45 另轉推 @SpaceX 一次 Falcon 9 發射與一級降落在 Of Course I Still Love You 無人船。
-- [轉推 @SpaceX Cygnus XL](https://x.com/elonmusk/status/2127238312217743528)｜[原貼](https://x.com/i/status/2127071288443244762)
-- [轉推 @SpaceX 降落](https://x.com/elonmusk/status/2127264060601184281)｜[原貼](https://x.com/i/status/2127259535353995654)
-- [轉推 @SpaceX 發射](https://x.com/elonmusk/status/2127292928003633354)｜[原貼](https://x.com/i/status/2127257393876566343)
+### 2026-12-01 14:21（台北）｜Starbase 運算設施：總發電量「大概 8 到 10GW」
+@XFreeze 貼文稱，依 11 月 13 日的空氣品質許可申請與 Starbase 市府公告，SpaceX 擬在 Starbase 超級運算設施裝設 4.3GW 的 Bloom Energy 燃料電池、以天然氣現場發電，初期階段估計資本投資約 240 億美元、基地 444 英畝（他人說法）。馬斯克回覆：「Starbase 運算的總發電量大概會達到 8 到 10GW。」
+- [回覆 @XFreeze](https://x.com/elonmusk/status/2127649296447418700)｜[原貼](https://x.com/i/status/2127570316436349267)
 
-### 2026-11-30 15:36（台北）｜Air New Zealand 全機隊免費 Starlink Wi-Fi
-轉推 @XFreeze 與 @cb_doge：Air New Zealand 宣布全噴射機隊提供免費 Starlink Wi-Fi，國內線 2027 年初、國際線 2027 年中、2028 年底全機隊完成（他人說法）。15:07 另轉推 @XFreeze：Starlink 已連上墨西哥 Tamaulipas 州 100% 鄉村學校，尚待連網的約 700 所全在都市（他人說法）。
-- [轉推 @XFreeze 紐航](https://x.com/elonmusk/status/2127305785679954297)｜[原貼](https://x.com/i/status/2127104587685626143)
-- [轉推 @cb_doge](https://x.com/elonmusk/status/2127305853518913735)｜[原貼](https://x.com/i/status/2127305184238096428)
-- [轉推 @XFreeze 墨西哥學校](https://x.com/elonmusk/status/2127298350517256286)｜[原貼](https://x.com/i/status/2127258488296571318)
+### 2026-12-01 14:19（台北）｜宏都拉斯 8,000 所學校接 Starlink
+引用 @cb_doge：宏都拉斯總統 Nasry Asfura 宣布計畫以 Starlink 連接 8,000 所學校，為偏遠地區學生提供網路（他人說法）。馬斯克說「Starlink connects schools」。
+- [馬斯克這則](https://x.com/elonmusk/status/2127648715968328164)｜[引用 @cb_doge](https://x.com/i/status/2127562560522309869)
 
-### 2026-11-30 14:51（台北）｜資料中心衛星之後的輿論
-@perrymetzger 預測 SpaceX 成功發射大量資料中心衛星後，輿論會忘記曾說不可行，轉而批評環境影響或壟斷（他人說法），馬斯克回「Yeah」。
-- [馬斯克這則](https://x.com/elonmusk/status/2127294350430208429)｜[回覆 @perrymetzger](https://x.com/i/status/2127174581463171147)
+### 2026-12-01 14:14（台北）｜轉推：SpaceX 稱《華盛頓郵報》伊朗－Starlink 報導不實
+轉推 @KanekoaTheGreat：SpaceX 稱《華盛頓郵報》關於伊朗與 Starlink 的報導「明顯不實」，五角大廈也說不實，並批評作者 Ellen Nakashima 過往的匿名消息來源報導（他人說法）。
+- [轉推 @KanekoaTheGreat](https://x.com/elonmusk/status/2127647580305666079)｜[原貼](https://x.com/i/status/2127571343067713748)
 
 ## xAI／Grok
 
-### 2026-11-30 14:52（台北）｜「Hire Grok @Bot」
-引用一位用戶說用 @bot 代理幾個月後幾乎不再查 Gmail、由代理標記重要信並歸檔逾 95% 不重要信（他人說法），馬斯克說「Hire Grok @Bot」。11:23 另轉推 @satofishi 說 Grok Bot 代他在 Facebook、Instagram、LinkedIn 按讚，讓他能刪掉這些 App（他人說法）。
-- [馬斯克這則](https://x.com/elonmusk/status/2127294666638839825)｜[引用他人貼文](https://x.com/i/status/2127224795125207273)
-- [轉推 @satofishi](https://x.com/elonmusk/status/2127242028937310690)｜[原貼](https://x.com/i/status/2127216632137470384)
+### 2026-12-01 14:03（台北）｜Grok Bot 會開放選模型？「Yes」
+@lucaronin 說他幾乎用 Grok Bot 經營公司，但不能選模型，難的任務（寫程式、剪影片、複雜 SVG）只好開 Claude 或 Codex，問是否會開放選模型。馬斯克回「Yes」。
+- [回覆 @lucaronin](https://x.com/elonmusk/status/2127644803215343708)｜[原貼](https://x.com/i/status/2127436968577667080)
+
+### 2026-12-01 14:19（台北）｜轉推：Calacanis 全公司從 Claude 改用 Grok Bot
+轉推 @cb_doge：Jason Calacanis 說試過其他 AI 代理後，把全公司從 Claude 移到 Grok Bot（他人說法）。
+- [轉推 @cb_doge](https://x.com/elonmusk/status/2127648774445261233)｜[原貼](https://x.com/i/status/2127486546794500101)
 
 ## 政治時事
 
-### 2026-11-30 11:13（台北）｜USAID 與 Bono
-轉推 @MikeBenzCyber 稱 USAID 與 EcoHealth Alliance 之間有 125,361 封電子郵件（他人說法）；15:10 對 @gailalfaratx 說 Bono 成了洗錢的代言人（他人說法）回「Yeah」。
-- [轉推 @MikeBenzCyber](https://x.com/elonmusk/status/2127239491551441400)｜[原貼](https://x.com/i/status/2127211063334584644)
-- [馬斯克這則](https://x.com/elonmusk/status/2127299321578098774)｜[回覆 @gailalfaratx](https://x.com/i/status/2127187718551548246)
+### 2026-12-01 14:11（台北）｜痛批 Kristof
+引用 @benshapiro 說《紐約時報》Nicholas Kristof 指控馬斯克每年害死近百萬兒童（他人說法）。馬斯克說 Kristof 是「宣傳小丑」，照他的算法他不把每日收入寄去非洲就等於每天害死數百名兒童，並罵他種族主義、高高在上。
+- [馬斯克這則](https://x.com/elonmusk/status/2127646745031053696)｜[引用 @benshapiro](https://x.com/i/status/2127523325157195894)
 
-### 2026-11-30 14:50（台北）｜澳洲 Surfers Paradise 毆打案
-@DrewPavlou 稱 Southport 地方法院外聚集大批群眾聲援 Surfers Paradise 幫派毆打案受害者家屬（他人說法），馬斯克回「Good」。
-- [馬斯克這則](https://x.com/elonmusk/status/2127294175271890970)｜[回覆 @DrewPavlou](https://x.com/i/status/2127166641213706428)
+### 2026-12-01 14:18（台北）｜「USAID 政權更迭行動停資後非洲死亡下降」
+引用 @cb_doge 稱 USAID 經費被砍後非洲死亡人數下降（他人說法），馬斯克說：「USAID 的政權更迭行動停止獲得資金後，非洲死亡人數下降。」14:22 另引用「USAID FILES」貼文說「True」。
+- [馬斯克這則](https://x.com/elonmusk/status/2127648492063723744)｜[引用 @cb_doge](https://x.com/i/status/2127444901109629294)
+- [馬斯克「True」](https://x.com/elonmusk/status/2127649624005509177)｜[引用他人貼文](https://x.com/i/status/2127580589209371123)
 
-## X 平台與資訊辨別
+### 2026-12-01 12:53（台北）｜轉推 USAID 海地經費
+轉推 @cb_doge：2018 年分析稱 2010 年地震後 USAID 給海地至少 21.3 億美元合約與補助，只有 2.2% 流到海地、近 57% 給華府周邊承包商（他人說法）。
+- [轉推 @cb_doge](https://x.com/elonmusk/status/2127627067823182209)｜[原貼](https://x.com/i/status/2127456729663422501)
 
-### 2026-11-30 14:53（台北）｜網路已死？
-@PeterShor1 說「網路已正式被 AI 殺死」（他人說法），馬斯克回「Lurker 😂」。15:29 轉推 @yunta_tsai：孩子問「今天 X 上什麼最紅？」，對這一代而言 X 是奇點時代（他人說法）。
-- [馬斯克這則](https://x.com/elonmusk/status/2127295044545806512)｜[回覆 @PeterShor1](https://x.com/i/status/2127195683803586799)
-- [轉推 @yunta_tsai](https://x.com/elonmusk/status/2127304012697391533)｜[原貼](https://x.com/i/status/2127302681614327843)
+另有 2 則類似（轉推 USAID 與 Internews、索馬利亞援助的指控）：[轉推 @KanekoaTheGreat](https://x.com/elonmusk/status/2127647643577074048)、[轉推 @Eric_Schmitt](https://x.com/elonmusk/status/2127649498906124355)。
 
 ## 其他
 
-### 2026-11-30 12:48（台北）｜希臘邁錫尼古墓
-@archpng 介紹希臘 Evia 島修路挖出 3,200 年前的邁錫尼墓（他人說法），馬斯克說「多了解青銅時代崩潰會很好」。
-- [馬斯克這則](https://x.com/elonmusk/status/2127263440658124940)｜[回覆 @archpng](https://x.com/i/status/2127115384406876209)
+### 2026-12-01 11:11（台北）｜「8 年前」
+@Dogetothemoon 貼出馬斯克在街上被 TMZ 攔訪、後方藍寶堅尼車主掏手機的影片，馬斯克回「8 years ago」。
+- [回覆 @Dogetothemoon](https://x.com/elonmusk/status/2127601344143859888)｜[原貼](https://x.com/i/status/2091215831216869501)
 
-另有 4 則類似：[轉推 @GenericSnarky](https://x.com/elonmusk/status/2127238543772934498)、[引用 Chris Farley 片段「A classic 😂」](https://x.com/elonmusk/status/2127266074580426900)、[回覆 @Mottel @liel「很愉快的對談」](https://x.com/elonmusk/status/2127304143614181644)、[回覆 @AdamLowisz「🔥😂」](https://x.com/elonmusk/status/2127309233616277566)。
+### 2026-12-01 14:29（台北）｜轉推：馬斯克 300 多場長訪談
+轉推 @TheCaptainEli：馬斯克職涯中接受過 300 多場長篇訪談（他人說法）。
+- [轉推 @TheCaptainEli](https://x.com/elonmusk/status/2127651192591487337)｜[原貼](https://x.com/i/status/2127305226386276603)
