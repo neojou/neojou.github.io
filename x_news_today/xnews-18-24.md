@@ -1,79 +1,70 @@
-# 昨日X財經 18-24（2026-12-01 18:00–24:00）
+# 昨日X財經 18-24（2026-12-02 18:00–24:00）
 
-時間範圍：2026-12-01 18:00–24:00（台北時間，半開區間）
+時間範圍：2026-12-02 18:00–24:00（台北時間，半開區間）
 來源帳號：後藤達也 @goto_finance、日本経済新聞 @nikkei、ブルームバーグニュース @BloombergJapan、Emin Yurumazu @yurumazu、シカウチ @fx_musashi、にこそく @nicosokufx、Julia Love @byJuliaLove、Davey Alba @daveyalba、Nick Timiraos @NickTimiraos、Forbes JAPAN @forbesjapan（原創與引用，不含回覆與純轉發）。
-本時段共 63 則。
+本時段共 44 則。
 
 ## 1. 美元日圓利率匯率相關
 
-- 日經、Bloomberg、にこそく：美國 10 月 JOLTS 求人數約 2 年半來最高、解僱減少（優於預期），美元日圓升至 160 圓台；日圓一度跌至 160 圓台，強勁美國指標推升升息預期；NY 道瓊開盤因美長期利率上升受壓（[@BloombergJapan 23:45](https://x.com/BloombergJapan/status/2127791141227512239)；[@nicosokufx 23:27](https://x.com/nicosokufx/status/2127786616899121499)；[@nikkei 23:40](https://x.com/nikkei/status/2127789880587485266)；[@nikkei 23:30](https://x.com/nikkei/status/2127787363887722913)）
-- Nick Timiraos：就業市場轉穩，10 月求人數增加，三個月平均...（[@NickTimiraos 23:07](https://x.com/NickTimiraos/status/2127781701451399232)）
-- Bloomberg、にこそく：美國 11 月 ISM 製造業指數維持高檔，新訂單與就業穩健；にこそく稱「景氣穩健＋物價壓力緩和」（[@BloombergJapan 23:15](https://x.com/BloombergJapan/status/2127783550510408055)；[@nicosokufx 23:24](https://x.com/nicosokufx/status/2127785983869653502)）
+- 日經：日圓 4 個月來首度貶至 161 圓台，美國經濟強勁推升美元買盤；Bloomberg：日美財務相 3 日電話會談報導後日圓跌幅縮小、一度 160 圓 80 錢台（[@nikkei 18:42](https://x.com/nikkei/status/2128077274763124811)；[@BloombergJapan 23:15](https://x.com/BloombergJapan/status/2128145954012361052)）
+- Bloomberg：FRB 不應猶豫升息，抑制通膨為最優先，股價下跌不是按兵不動的理由（[@BloombergJapan 23:30](https://x.com/BloombergJapan/status/2128149757864415689)）
 
 ## 2. 資產價格與市場情緒
 
-- Bloomberg：美國 LNG 以歐洲為主要出口地，與亞洲價差創 4 年來最大；日經：11 月裝載沙烏地原油對日本便宜 2 成（[@BloombergJapan 18:15](https://x.com/BloombergJapan/status/2127708095627358355)；[@nikkei 22:12](https://x.com/nikkei/status/2127767733571825860)）
-- Bloomberg：比特幣守住 6 萬美元，AI 相關股上漲支撐，但需求回復存疑（[@BloombergJapan 19:45](https://x.com/BloombergJapan/status/2127730710962159737)）
-- にこそく：日經期貨升至 61,000 圓台；日股信用需求「有落底感」、信用買餘額「達落底目安」（引用）；S&P 500「64% 成分股上漲」（[@nicosokufx 19:38](https://x.com/nicosokufx/status/2127728964043235816)；[@nicosokufx 21:10](https://x.com/nicosokufx/status/2127752320691929365)；[@nicosokufx 22:11](https://x.com/nicosokufx/status/2127767566688866480)；[@nicosokufx 22:47](https://x.com/nicosokufx/status/2127776550988996772)）
+- Bloomberg：因伊朗戰爭 LNG 價格風險溢價將常態化（Vitol 展望）；美國 11 月銅進口減半，因預期關稅而囤貨急煞車（[@BloombergJapan 19:09](https://x.com/BloombergJapan/status/2128084051428770050)；[@BloombergJapan 20:09](https://x.com/BloombergJapan/status/2128099166840644078)）
 
 ## 3. 日本總體金融
 
-- 日經：食品超市 3 成虧損，無法轉嫁價格，利潤率 3 年來首度惡化（[@nikkei 22:04](https://x.com/nikkei/status/2127765723896299789)）
+- Bloomberg、nicosokufx：美國 ADP 民間就業增 7.6 萬人（市場預期 8.2 萬、前月修正為 6.7 萬）；日經：個人向け國債發行已超過 25 年度（[@BloombergJapan 21:30](https://x.com/BloombergJapan/status/2128119550558208475)；[@nicosokufx 22:15](https://x.com/nicosokufx/status/2128130916359008497)；[@nikkei 19:20](https://x.com/nikkei/status/2128086836824183146)）
 
 ## 4. 日銀與日本政策
 
-- Bloomberg：日圓對美元走強至 159.60 圓台，據關係者日銀本月升息機率大（[@BloombergJapan 19:15](https://x.com/BloombergJapan/status/2127723145003937793)）
-
-## 6. 美股 SpaceX
-
-- にこそく：輝達 × SpaceX「AI 資料中心上太空」，輝達宣布 Space Computing 平台（引用）（[@nicosokufx 20:25](https://x.com/nicosokufx/status/2127740893679816771)）
+- 日經：片山財務相與美國財長 3 日晚會談（[@nikkei 22:36](https://x.com/nikkei/status/2128136161931493518)）
 
 ## 8. 美股 Anthropic
 
-- にこそく：$ANT Anthropic（[@nicosokufx 18:47](https://x.com/nicosokufx/status/2127716239682441407)）
+- Bloomberg：Anthropic 前員工批評 AI 開發競爭加速，並說明離職原因（[@BloombergJapan 20:54](https://x.com/BloombergJapan/status/2128110506296668269)）
+
+## 9. 日股 軟體銀行
+
+- Bloomberg：軟銀集團旗下與英國 BAT 出售印度投資標的股份，趁市況回復（[@BloombergJapan 19:24](https://x.com/BloombergJapan/status/2128087831092310175)）
 
 ## 12. 其他 AI 相關財經新聞
 
-- Bloomberg、日經：黃仁勳在美國會作證，稱未交出機密資訊／沒有機密外洩；馬來西亞向美國要求輝達 AI 晶片進口企業名單；川普提出美國政府取得輝達股份（Semafor）；Emin Yurumazu：川普操縱行情到 1 月，屆時會賣出輝達（[@BloombergJapan 18:30](https://x.com/BloombergJapan/status/2127711876607820045)；[@BloombergJapan 18:45](https://x.com/BloombergJapan/status/2127715656523010324)；[@BloombergJapan 22:15](https://x.com/BloombergJapan/status/2127768444003049670)；[@nikkei 22:32](https://x.com/nikkei/status/2127772767604851114)；[@BloombergJapan 20:30](https://x.com/BloombergJapan/status/2127742078960451786)；[@yurumazu 23:05](https://x.com/yurumazu/status/2127781132586693010)）
-- Bloomberg：記憶體相關股急跌後或為買點；にこそく：AI・半導體「輝達領軍，半導體股盤後獲買」（[@BloombergJapan 21:15](https://x.com/BloombergJapan/status/2127753439610319061)；[@nicosokufx 22:24](https://x.com/nicosokufx/status/2127770763000459656)）
+- Bloomberg：富達基金經理轉為看多股票、偏好美國超大型雲端業者；nicosokufx：AI・半導體盤後轉弱，納斯達克期貨 -1.0%；Bloomberg：高盛預期 2027 年風險投資門檻上升、AI 投資趨於選擇性（[@BloombergJapan 18:24](https://x.com/BloombergJapan/status/2128072706889322815)；[@nicosokufx 19:35](https://x.com/nicosokufx/status/2128090776475423132)；[@BloombergJapan 23:45](https://x.com/BloombergJapan/status/2128153538714841104)）
 
 ## 13. 其他 AI 相關科技新聞
 
-- にこそく：ChatGPT・Codex 將於日本時間 12 月 3 日上午 9 點左右重置（引用）（[@nicosokufx 19:04](https://x.com/nicosokufx/status/2127720365527036205)）
-- Bloomberg：生成式 AI 讓廣告製作容易，但失去個性、損及品牌形象（[@BloombergJapan 22:45](https://x.com/BloombergJapan/status/2127775993284685982)）
+- 日經：英飛凌 CEO 稱 AI 用功率半導體供需緊俏將持續到 2027 年（[@nikkei 19:48](https://x.com/nikkei/status/2128093882499895736)）
 
-## 未列入主題（32 則）
+## 未列入主題（29 則）
 
-- 18:00 @nikkei：日經：習近平與金正恩於北京時隔半年會談（[@nikkei 18:00](https://x.com/nikkei/status/2127704316450398377)）
-- 18:00 @BloombergJapan：Bloomberg：金正恩抵達北京（新華社）（[@BloombergJapan 18:00](https://x.com/BloombergJapan/status/2127704316601332215)）
-- 18:08 @nikkei：日經社論：汽油補貼應與無效率撒錢決別（[@nikkei 18:08](https://x.com/nikkei/status/2127706328822841702)）
-- 18:16 @nikkei：日經社論：國立劇場應努力早日重開（[@nikkei 18:16](https://x.com/nikkei/status/2127708342986457212)）
-- 18:22 @nikkei：日經：2028 年解禁的加密資產 ETF 排除在 NISA 對象外（政府、執政黨）（[@nikkei 18:22](https://x.com/nikkei/status/2127709852612821063)；[@nikkei 23:08](https://x.com/nikkei/status/2127781927503413537)）
-- 18:30 @nikkei：日經：ASICS 大學畢業起薪調高 2 萬圓至 35 萬圓（[@nikkei 18:30](https://x.com/nikkei/status/2127711866088489304)）
-- 18:34 @nikkei：日經、Bloomberg：歐元區 11 月 CPI 上漲 3.7%，5 個月來首度放緩但仍高；ECB 目標近 2 倍（[@nikkei 18:34](https://x.com/nikkei/status/2127712872725676147)；[@BloombergJapan 20:00](https://x.com/BloombergJapan/status/2127734519486644712)）
-- 18:38 @nikkei：日經：印尼主權基金 CIO 突然請辭，疑因績效惡化（[@nikkei 18:38](https://x.com/nikkei/status/2127713878951792685)）
-- 19:00 @BloombergJapan：Bloomberg：美國黑色星期五，Nike、lululemon 等鞋服品牌苦戰（[@BloombergJapan 19:00](https://x.com/BloombergJapan/status/2127719364052877449)）
-- 19:00 @nikkei：日經：胰島素因減重藥需求供給受影響（[@nikkei 19:00](https://x.com/nikkei/status/2127719417232470361)）
-- 19:30 @BloombergJapan：Bloomberg：北韓圜貶值，金正恩強化經濟管制（[@BloombergJapan 19:30](https://x.com/BloombergJapan/status/2127726931122500015)）
-- 19:30 @nikkei：日經：冬季手荒的洗手與保養方式（[@nikkei 19:30](https://x.com/nikkei/status/2127726965645824355)）
-- 19:46 @nikkei：日經：Cool Japan 機構將廢止，累積虧損 540 億圓（[@nikkei 19:46](https://x.com/nikkei/status/2127731001015124478)）
-- 19:46 @nikkei：日經：歐洲極右從邊緣走向主流（[@nikkei 19:46](https://x.com/nikkei/status/2127731002466279475)）
-- 20:12 @nikkei：日經：Amazon 與 8 家食品超市解除合作，生鮮配送自營（[@nikkei 20:12](https://x.com/nikkei/status/2127737535388328064)）
-- 20:15 @BloombergJapan：Bloomberg：東京商品交易所與歐洲經紀商洽談參與電力期貨市場（[@BloombergJapan 20:15](https://x.com/BloombergJapan/status/2127738301020791016)）
-- 20:26 @yurumazu：Emin Yurumazu：評論加密資產 ETF 排除 NISA（引用）（[@yurumazu 20:26](https://x.com/yurumazu/status/2127741165332218352)）
-- 20:30 @nikkei：日經：日立白色家電在野島旗下重啟，通路恐縮減（[@nikkei 20:30](https://x.com/nikkei/status/2127742064892768619)）
-- 20:30 @yurumazu：Emin Yurumazu：詢問 Ozempic 在日本是否少用（引用）（[@yurumazu 20:30](https://x.com/yurumazu/status/2127742224146591906)）
-- 20:36 @nikkei：日經：利用保姆可抵所得稅，費用 20% 稅額抵減（[@nikkei 20:36](https://x.com/nikkei/status/2127743574632456530)；[@nikkei 23:07](https://x.com/nikkei/status/2127781563312075179)）
-- 20:45 @BloombergJapan：Bloomberg：中國當局要求基金經理自制大量賣股（[@BloombergJapan 20:45](https://x.com/BloombergJapan/status/2127745858863046973)）
-- 21:00 @nikkei：日經：野田秀樹「我的履歷表」（1）（[@nikkei 21:00](https://x.com/nikkei/status/2127749616254812625)）
-- 21:00 @BloombergJapan：Bloomberg：拉加德料將被提名為世界經濟論壇主席，4 日表決（[@BloombergJapan 21:00](https://x.com/BloombergJapan/status/2127749660777283733)）
-- 21:18 @nikkei：日經：官房長官面臨「官僚讀書會」問題（[@nikkei 21:18](https://x.com/nikkei/status/2127754153879367949)）
-- 21:24 @nikkei：日經：習近平異例厚待金正恩，北韓領導人訪中 44 年來首次國賓（[@nikkei 21:24](https://x.com/nikkei/status/2127755662549459285)）
-- 21:34 @nikkei：日經：大阪大學不剪臍帶進行胎兒手術，國內首例（[@nikkei 21:34](https://x.com/nikkei/status/2127758174631477482)）
-- 22:00 @nikkei：日經：石屋製菓「白色戀人」50 週年拓展周邊與娛樂（[@nikkei 22:00](https://x.com/nikkei/status/2127764715883417937)）
-- 22:04 @nikkei：日經：日產 SUV「Patrol」1 月發售提前（[@nikkei 22:04](https://x.com/nikkei/status/2127765727453073754)）
-- 22:22 @nikkei：日經：Cosmo HD 停千葉乙烯設備，10 年來首度重組（[@nikkei 22:22](https://x.com/nikkei/status/2127770250959532085)）
-- 22:24 @nikkei：日經：Japanet 收購蓮蓬頭事業並設新公司（[@nikkei 22:24](https://x.com/nikkei/status/2127770759019802813)）
-- 23:28 @nikkei：日經：中國延長對日本等 49 國短期免簽至 2028 年底（[@nikkei 23:28](https://x.com/nikkei/status/2127786910546321409)）
-- 23:30 @BloombergJapan：Bloomberg：NATO 反對攔截烏克蘭上空俄飛彈案（[@BloombergJapan 23:30](https://x.com/BloombergJapan/status/2127787361534681508)）
-
+- 18:07 @yurumazu：yurumazu：主張相場分析應提出預測根據，而非斷言與否（[原文](https://x.com/yurumazu/status/2128068639559749951)）
+- 18:09 @BloombergJapan：Bloomberg：巴菲特逝世，日本投資人追悼其商社股投資功績（[原文](https://x.com/BloombergJapan/status/2128068925501939827)）
+- 18:12 @nikkei：日經：社論談巴菲特逝世，稱其廣傳投資的力量（[原文](https://x.com/nikkei/status/2128069724818825518)）
+- 18:16 @nikkei：日經：社論談中朝首腦會談，主張不可忽略朝鮮半島無核化（[原文](https://x.com/nikkei/status/2128070731632107538)）
+- 18:18 @nikkei：日經：厚勞省研擬讓早期就業者增加失業給付以縮短求職期間（[原文](https://x.com/nikkei/status/2128071234290110674)）
+- 18:30 @nikkei：日經：以山羊毛製成、狗不排斥的牙刷（[原文](https://x.com/nikkei/status/2128074272027410510)）
+- 18:39 @BloombergJapan：Bloomberg：MUFG 與摩根大通合資證券將集中日股交易（[原文](https://x.com/BloombergJapan/status/2128076487404270057)）
+- 18:50 @nikkei：日經：本田公開亞洲用 EV「Alpha」，策略調整下仍繼續開發（[原文](https://x.com/nikkei/status/2128079286615617776)）
+- 18:54 @BloombergJapan：Bloomberg：新加坡強化組屋連結與轉售限制（[原文](https://x.com/BloombergJapan/status/2128080272692228196)）
+- 19:00 @nikkei：日經：新雪谷世界五大飯店集團齊聚，地價 3 年漲 3 成的地點（[原文](https://x.com/nikkei/status/2128081804699562406)）
+- 19:00 @goto_finance：goto_finance：與前日銀總裁黑田東彥錄製 ReHacQ，近期將於 YouTube 公開（[原文](https://x.com/goto_finance/status/2128081945372614761)）
+- 19:24 @nikkei：日經：丸紅推出 700 億日圓中小企業基金（[原文](https://x.com/nikkei/status/2128087843054526796)）
+- 19:38 @nikkei：日經：富士通網路防禦商談倍增，IT 大廠加強相關事業（[原文](https://x.com/nikkei/status/2128091366399803564)）
+- 19:39 @BloombergJapan：Bloomberg：BYD 追悼巴菲特（[原文](https://x.com/BloombergJapan/status/2128091609359057091)）
+- 19:54 @BloombergJapan：Bloomberg：韓國將強化外債業務規範，含 MUFG 在內 3 家外銀準備申請證券執照（[原文](https://x.com/BloombergJapan/status/2128095387953074178)）
+- 20:20 @nikkei：日經：西村朝日前外國律師因內線交易嫌疑遭東京地檢逮捕（[原文](https://x.com/nikkei/status/2128101936079458409)）
+- 20:22 @nikkei：日經：高市首相指示減稅、削減定數法案於會期內成立（[原文](https://x.com/nikkei/status/2128102439387586910)）
+- 20:24 @BloombergJapan：Bloomberg：Paytm 創辦人追悼巴菲特（[原文](https://x.com/BloombergJapan/status/2128102945816195461)）
+- 20:26 @nikkei：日經：禮來肥胖症口服藥獲厚勞省部會認可製造販售（[原文](https://x.com/nikkei/status/2128103445965963450)）
+- 20:30 @nikkei：日經：諾和諾德將調查糖尿病藥使用實況（[原文](https://x.com/nikkei/status/2128104453093896354)）
+- 20:39 @BloombergJapan：Bloomberg：歐洲天然氣庫存為 10 年來最快的減少速度（[原文](https://x.com/BloombergJapan/status/2128106726859624647)）
+- 21:09 @BloombergJapan：Bloomberg：法國公債上漲，中間偏右候選人在總統大選聲勢上升（[原文](https://x.com/BloombergJapan/status/2128114285939179877)）
+- 21:34 @yurumazu：yurumazu（引用）：回應關於小胖者較長壽的貼文（[原文](https://x.com/yurumazu/status/2128120644781146242)）
+- 21:54 @nikkei：日經：西村朝日前外國律師因內線交易嫌疑遭東京地檢逮捕（重複報導）（[原文](https://x.com/nikkei/status/2128125594437103716)）
+- 22:18 @nikkei：日經：俄外務省稱被拘留日本記者有違採訪目的的活動（[原文](https://x.com/nikkei/status/2128131692204335487)）
+- 22:44 @nikkei：日經：鴻海遭網路攻擊，攻擊者要求 24 億日圓贖金（[原文](https://x.com/nikkei/status/2128138174253719607)）
+- 22:45 @BloombergJapan：Bloomberg：瑞穗 FG 聘請摩根大通的 Hanson 擔任美國首席經濟學家（[原文](https://x.com/BloombergJapan/status/2128138406974656521)）
+- 23:25 @nikkei：日經：伊藤忠岡藤會長稱巴菲特為經營之師，商社首腦悼念（[原文](https://x.com/nikkei/status/2128148557454520608)）
+- 23:26 @nikkei：日經：紐約道瓊開盤 7 連漲，一度漲逾 400 美元（[原文](https://x.com/nikkei/status/2128148744545718644)）
