@@ -1,51 +1,63 @@
-# 今日老馬｜2026-12-04 05:00–11:00（台北）
+# 今日老馬｜2026-12-05 05:00–11:00（台北）
 
-範圍：2026-12-04 05:00 至 11:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 13 則，全為馬斯克；@bot、@grok、@SpaceXSI 本時段無新原創。
+範圍：2026-12-05 05:00 至 11:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 28 則：馬斯克 27 則、@bot 1 則；@grok、@SpaceXSI 本時段無新原創。
 
-今日重點：Tesla 稱德州已有逾 1,000 輛 Cybercab、車隊累計逾 1,000 萬英里自動駕駛；Tesla 2026 年度股東會開始；義大利成為歐盟四大國中第一個核准 Tesla 輔助駕駛系統的國家。
+今日重點：川普公開稱讚 SpaceX 與 Tesla 在德州的 170 億美元 Terafab；亞利桑那 Cochise County 幕僚建議核准 SpaceX 500 億美元 Colossus 3 資料中心；馬斯克力推 Grok Build 的後量子密碼遷移專案。
 
-## Tesla
+## Terafab
 
-### 2026-12-04 05:08（台北）｜Tesla 2026 年度股東會開始
-馬斯克引用 @Tesla 的「Annual Shareholder Meeting 2026」直播：「Tesla shareholder meeting underway!」，同時也轉推了這則。
-- [馬斯克這則](https://x.com/elonmusk/status/2128597342056014012)｜[引用 @Tesla](https://x.com/Tesla/status/2128595112259445027)｜[轉推 @Tesla](https://x.com/elonmusk/status/2128597358560841799)
+### 2026-12-05 09:38（台北）｜川普稱讚 170 億美元 Terafab
+馬斯克轉推 @cb_doge：川普說「SpaceX 和 Tesla 正花 170 億美元在德州蓋一座巨型半導體廠……那就是 Elon」，並說目前投入美國的資金比以往都多（他人轉述）。
+- [轉推 @cb_doge](https://x.com/elonmusk/status/2129027725667222014)｜[原貼](https://x.com/cb_doge/status/2128954063098409459)
 
-### 2026-12-04 07:50（台北）｜義大利運輸部長在羅馬試乘 Tesla 輔助駕駛
-@matteosalvinimi（Salvini）說他在羅馬市中心試了 Tesla 新的輔助駕駛系統，義大利是歐盟四大國中第一個核准它的國家，交通部（MIT）會加快自駕測試、排除創新障礙、吸引投資（他人說法）。馬斯克引用回了「❤️」，也轉推了這則。
-- [馬斯克這則](https://x.com/elonmusk/status/2128638151044530206)｜[引用 @matteosalvinimi](https://x.com/matteosalvinimi/status/2128574759378223201)｜[轉推 @matteosalvinimi](https://x.com/elonmusk/status/2128638158019469352)
+## SpaceX／Starship／Starlink
 
-### 2026-12-04 08:55（台北）｜Robotaxi：德州逾 1,000 輛 Cybercab、累計 1,000 萬英里
-轉推 @Tesla：德州已有超過 1,000 輛 Cybercab，整個車隊自動駕駛累計超過 1,000 萬英里；Robotaxi 目前在 8 個城市營運（Austin、Dallas、Houston、San Antonio、Fort Worth、Miami、Tampa、Orlando），接下來是 Las Vegas、Jacksonville、Phoenix。
-- [轉推 @Tesla](https://x.com/elonmusk/status/2128654467323343233)｜[原貼](https://x.com/Tesla/status/2128604219531989330)
+### 2026-12-05 09:42（台北）｜Starlink 連接剛果民主共和國 15 所大學
+馬斯克轉推 @cb_doge：剛果民主共和國政府在北基伍省 Beni 移交 Starlink 套件，將連接 15 所大學與高等學院（他人說法）。
+- [轉推 @cb_doge](https://x.com/elonmusk/status/2129028618760392845)｜[原貼](https://x.com/cb_doge/status/2128984216381862317)
 
-另有 1 則類似：[轉推 @cb_doge 的馬斯克談話](https://x.com/elonmusk/status/2128638364060627423)，馬斯克說從原型做到年產百萬台的難度被嚴重低估，靠 Tesla 團隊才做到量產（[原貼](https://x.com/cb_doge/status/2128604340588048596)）。
+## xAI／Grok
+
+### 2026-12-05 05:18（台北）｜@bot：Grok Bot iOS 可連 Apple Health
+@bot 原創：iOS 上的 Grok Bot 現在可以連接 Apple Health，用來追蹤運動、同步其他 App 的資料，並詢問健康相關問題。馬斯克 10:05 轉推；同時段他也轉推 @JasonBud 說 Bot 越來越像真正的個人助理。
+- [@bot 這則](https://x.com/bot/status/2128962106926243931)｜[馬斯克轉推](https://x.com/elonmusk/status/2129034273092956197)｜[轉推 @JasonBud](https://x.com/elonmusk/status/2129034492455137382)
+
+### 2026-12-05 09:40（台北）｜馬斯克推 Grok Build 後量子密碼遷移專案
+@build 說美國 NSA 要求各組織立即遷移到後量子密碼，他們做了一個 Project，讓多個 agent 依 NSA 六項行動稽核程式碼並開 PR 修正，提供 1,000 美元額度...（他人說法）。馬斯克引用說「Grok Build 能幫你評估並改善資安，而且便宜得像花生米」，並轉推 @build 與 @milichab 的相關貼文。
+- [馬斯克這則](https://x.com/elonmusk/status/2129028018085810201)｜[引用 @build](https://x.com/build/status/2129007832523792545)｜[轉推 @build](https://x.com/elonmusk/status/2129029036810605044)｜[轉推 @milichab](https://x.com/elonmusk/status/2129029002493141184)
 
 ## AI 與資料中心
 
-### 2026-12-04 05:09（台北）｜Michael Dell 談替馬斯克趕工 AI 超級電腦
-轉推 @HKFinalThird 剪輯的 Invest like the Best 訪談：Dell 說沒有客戶像馬斯克這麼嚴格，他會講「每小時的延誤」；Dell 先在自家工廠組裝測試機櫃，機櫃每天送到，24 小時內就開始產生 token，而工地「只領先我們 10 英尺」（他人說法）。馬斯克回覆：「Michael Dell is awesome. Still working super hard and cares about customers.」
-- [轉推 @HKFinalThird](https://x.com/elonmusk/status/2128597551389573425)｜[馬斯克回覆](https://x.com/elonmusk/status/2128597722643251458)｜[原貼](https://x.com/HKFinalThird/status/2128490714602283219)
+### 2026-12-05 05:02（台北）｜量子計算與密碼學：馬斯克稱評估「準確」
+有人回覆 @MartinShkreli，說 P = BQP 不違反主要後量子假設，即使成立也只會擊垮 RSA、ECC、DH，LWE、雜湊等後量子方案仍在...（他人說法）。馬斯克回覆「Accurate」並引用說「Good assessment」。10:09 他也回覆 @tyler「💯」並轉推：比特幣一個月跌 40% 只能解釋為投資人不相信它能在 6–12 個月內升級加密方案（他人觀點）。
+- [馬斯克回覆](https://x.com/elonmusk/status/2128958260388778317)｜[馬斯克引用](https://x.com/elonmusk/status/2128958339111641387)｜[原貼](https://x.com/i/status/2128949990693437755)｜[回覆 @tyler](https://x.com/elonmusk/status/2129035369157210433)｜[轉推 @tyler](https://x.com/elonmusk/status/2129035376451064011)
 
-### 2026-12-04 06:45（台北）｜轉推 Vercel 執行長談後量子密碼「風暴之眼」
-轉推 @rauchg 的長文：美國 ONCD／NSA／CISA 表示前沿 AI 的發現影響部分在用的密碼學，但「並非立即且廣泛的威脅」，重點在 256 位元橢圓曲線；他認為 TLS 流量與 AES-256 靜態加密大致不受影響，認證（PKI、SSH、韌體簽章、KMS）應盤點並遷往 ML-DSA，加密貨幣錢包有中期風險（他人說法）。文中附 [Vercel 的後量子檢測工具](https://ismywebsitepostquantum.vercel.app)。
-- [轉推 @rauchg](https://x.com/elonmusk/status/2128621591873417581)｜[原文](https://x.com/rauchg/status/2128588951602811012)
+### 2026-12-05 09:33（台北）｜Cochise County 幕僚建議核准 SpaceX 500 億美元 Colossus 3
+馬斯克轉推 @cb_doge：亞利桑那州 Cochise County 幕僚建議核准 SpaceX 500 億美元的 Colossus 3 AI 資料中心，附 13 項條件，涵蓋供電、水資源保護、緊急應變等（他人說法）。
+- [轉推 @cb_doge](https://x.com/elonmusk/status/2129026463051502041)｜[原貼](https://x.com/cb_doge/status/2128963082924040513)
 
-### 2026-12-04 06:48（台北）｜「Welcome to the Singularity」
-馬斯克引用 @jefftangx「我一直在想這兩張圖」（圖表內容文字未提供），寫「Welcome to the Singularity」。
-- [馬斯克這則](https://x.com/elonmusk/status/2128622506563055705)｜[引用 @jefftangx](https://x.com/jefftangx/status/2126841203895529872)
+### 2026-12-05 09:43（台北）｜回應 Anthropic 聲明與 Gemini 4
+馬斯克對 @MillionInt 稱讚 Anthropic 一項「勇敢聲明」的貼文回「True」；10:02 回覆 @sundarpichai「Super impressive」，該貼說 Gemini 4 Neon 上線兩週 API 累計 100T tokens，Google AI Ultra 付費訂閱翻倍以上（他人說法）。
+- [回覆 @MillionInt](https://x.com/elonmusk/status/2129028961959370938)｜[原貼](https://x.com/i/status/2128899079082221660)｜[回覆 @sundarpichai](https://x.com/elonmusk/status/2129033539320447442)｜[原貼](https://x.com/sundarpichai/status/2129009868380279120)
 
 ## 政治時事
 
-### 2026-12-04 06:38（台北）｜轉推 America.gov：下週上線首個一站式政府服務
-轉推 @americagov：辦政府業務太麻煩，[America.gov](https://america.gov) 先從直接回答官方資訊開始，下週將上線第一個可從頭辦到尾的政府服務（他人說法）。
-- [轉推 @americagov](https://x.com/elonmusk/status/2128619950914818300)｜[原貼](https://x.com/americagov/status/2128607038489903192)
+### 2026-12-05 09:25（台北）｜批評比爾蓋茲與 USAID 相關報導
+有人貼比爾蓋茲稱馬斯克說謊、為 USAID 辯護，馬斯克回覆「蓋茲在任何方面都不是好人」；10:00 轉推 @zerohedge 報導：審查團體曾向 USAID 職員吹噓壓下 Hunter Biden 筆電新聞（他人說法）。
+- [馬斯克回覆](https://x.com/elonmusk/status/2129024445419544921)｜[原貼](https://x.com/i/status/2128934867605811264)｜[轉推 @zerohedge](https://x.com/elonmusk/status/2129033049509916737)
 
-### 2026-12-04 08:54（台北）｜附和 Ackman 批《經濟學人》未揭露利益衝突
-@BillAckman 說《經濟學人》至少應揭露這個利益衝突（細節在附件，文字未提供）。馬斯克回覆「💯」。
-- [馬斯克回覆](https://x.com/elonmusk/status/2128654246161879123)｜[回覆 @BillAckman](https://x.com/BillAckman/status/2128628719967260901)
+### 2026-12-05 10:00（台北）｜紐約地鐵華裔廚師遇襲身亡
+馬斯克轉推 @shaunmmaguire 與 @Daily_MailUS：42 歲華裔廚師 Jacky Jie Cai Liang 在紐約地鐵站被 12、15、17 歲青少年毆打後死亡（他人報導）；他回覆 @nicksortor「!!」、回覆 @HeidiBriones「Chinese lives matter」為「Yes」。
+- [轉推 @shaunmmaguire](https://x.com/elonmusk/status/2129033100395184601)｜[回覆 @nicksortor](https://x.com/elonmusk/status/2129034399329263662)｜[回覆 @HeidiBriones](https://x.com/elonmusk/status/2129034874950693114)｜[轉推 @Daily_MailUS](https://x.com/elonmusk/status/2129034925131358584)
+
+另有 2 則類似：[回覆 @IfindRetards 稱 Hamilton 是偽君子](https://x.com/elonmusk/status/2129033251872473486)；[轉推 @jgebbia 的 trumpaccount.com 開戶宣傳](https://x.com/elonmusk/status/2129034596197204193)。
+
+## X 平台與資訊辨別
+
+### 2026-12-05 07:44（台北）｜a16z：X 每人使用時間今年增近 40%
+馬斯克轉推 @XFreeze 與 @a16z：a16z 引 Sensor Tower 資料，X 每位用戶每日使用時間自 2026 年 1 月以來在美國增 37%，接近 40%，而 Instagram、YouTube、TikTok 大致持平（他人說法）。另轉推一則列舉「X 會被 Threads 取代」等舊預言的貼文。
+- [轉推 @XFreeze](https://x.com/elonmusk/status/2128998950954844467)｜[轉推 @a16z](https://x.com/elonmusk/status/2129029151885570297)｜[a16z 原貼](https://x.com/a16z/status/2128909705645101132)｜[轉推舊預言貼](https://x.com/elonmusk/status/2129027353107964167)
 
 ## 其他
 
-### 2026-12-04 08:55（台北）｜轉推 @tyler「Makes sense now.」
-轉推 @tyler 的「Makes sense now.」，內容在附圖／連結，文字未提供。
-- [轉推 @tyler](https://x.com/elonmusk/status/2128654290524807551)｜[原貼](https://x.com/tyler/status/2128616896396411320)
+另有 2 則：[轉推「We're just getting warmed up」](https://x.com/elonmusk/status/2128981752488305069)；[轉推 @TheBabylonBee 圖片](https://x.com/elonmusk/status/2129035015367377199)。
