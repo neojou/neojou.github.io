@@ -1,57 +1,84 @@
-# X 財經日報 昨日 06:00–12:00（2026-12-05）
+# X 財經日報 昨日 06:00–12:00（2026-12-06）
 
-時間範圍：2026-12-05 06:00–12:00（台北時間，半開區間）
+時間範圍：2026-12-06 06:00–12:00（台北時間，半開區間）
 來源帳號：後藤達也 @goto_finance、日本経済新聞 @nikkei、ブルームバーグニュース @BloombergJapan、Emin Yurumazu @yurumazu、シカウチ @fx_musashi、にこそく @nicosokufx、Julia Love @byJuliaLove、Davey Alba @daveyalba、Nick Timiraos @NickTimiraos、Forbes JAPAN @forbesjapan（原創與引用，不含回覆與純轉發）。
-本時段共 65 則。
+本時段共 67 則。
 
 ## 1. 美元日圓利率匯率相關
 
-- Forbes JAPAN：FRB 12/9 召開 FOMC，投資人也關注重要的就業統計；Forbes JAPAN：同日公布的美國就業統計顯示非農就業人數減少；yurumazu：美國就業統計意外疲弱，但不足以影響 FOMC 升息，美元日圓也沒大動；日經：川普要求 FRB 降息，批評「須改變錯誤想法」（[@forbesjapan 06:00](https://x.com/forbesjapan/status/2128972778221260946)；[@forbesjapan 08:00](https://x.com/forbesjapan/status/2129002975670796671)；[@yurumazu 06:20](https://x.com/yurumazu/status/2128977890620633470)；[@nikkei 06:25](https://x.com/nikkei/status/2128979114237341777)）
+- Bloomberg：FRB 與加拿大央行將升息，年底主要央行相繼緊縮、率先行動（[@BloombergJapan 07:45](https://x.com/BloombergJapan/status/2129361464045519071)）
 
 ## 2. 資產價格與市場情緒
 
-- 比特幣急跌：nicosokufx 多則——比特幣「急落」「停損獵殺」「半價特賣」「落刀」；nicosokufx：美股AI、半導體股急跌，NVIDIA -7.8%、「OpenAI・NVDA衝擊」，盤後仍全面走低（[@nicosokufx 06:56](https://x.com/nicosokufx/status/2128986914623828338)；[@nicosokufx 07:12](https://x.com/nicosokufx/status/2128990796896690394)；[@nicosokufx 07:24](https://x.com/nicosokufx/status/2128993851742499052)；[@nicosokufx 07:45](https://x.com/nicosokufx/status/2128999106303697296)；[@nicosokufx 10:24](https://x.com/nicosokufx/status/2129039220107092478)；[@nicosokufx 08:08](https://x.com/nicosokufx/status/2129005011032273349)；[@nicosokufx 08:29](https://x.com/nicosokufx/status/2129010310933815490)；[@nicosokufx 09:30](https://x.com/nicosokufx/status/2129025644961165406)）
+- Forbes JAPAN：「金價什麼都沒發生，若真有事金就無法發揮貨幣角色」；金銀價格較 2026 年初史上高點大幅回落，聖誕前珠寶價格能否大降（[@forbesjapan 06:00](https://x.com/forbesjapan/status/2129335164417585325)；[@forbesjapan 10:30](https://x.com/forbesjapan/status/2129403111903285484)）
+
+## 3. 日本總體金融
+
+- 日經：住宅貸款「5年規則、配對貸款、50年還款」的損失風險；冬季獎金增加但消費者荷包仍緊（[@nikkei 07:47](https://x.com/nikkei/status/2129362133062168640)；[@nikkei 08:01](https://x.com/nikkei/status/2129365658227855857)）
+
+## 4. 日銀與日本政策
+
+- 日經：日銀 ETF 分配金累計突破 10 兆日圓，股東回報惠及中央銀行（[@nikkei 10:03](https://x.com/nikkei/status/2129396373850054930)）
+
+## 8. 美股 Anthropic
+
+- 日經：Anthropic、OpenAI 發現加密技術弱點，但否認威脅緊急（日經 08:49 與 11:45 兩則同題）（[@nikkei 06:49](https://x.com/nikkei/status/2129347538260009319)；[@nikkei 11:45](https://x.com/nikkei/status/2129422028738355210)）
 
 ## 12. 其他 AI 相關財經新聞
 
-- 輝達延後向SEC提交季報（Bloomberg：因黃仁勳醜聞；日經：「內部控制有重大缺陷」；Forbes JAPAN：數日前CFO才明言會如期提交）；黃仁勳10日將在美國眾議院情報委非公開作證；眾議院證詞紀錄「不知道」「不記得」共260次；承認外遇期間持有機密資格；稱每年檢討50–100家投資案；後藤達也：OpenAI 營收未達、NVIDIA 報告延遲、Kioxia 自家股買回等；Forbes JAPAN：Cerebras 晶片將與輝達機架及軟體連動（[@BloombergJapan 06:15](https://x.com/BloombergJapan/status/2128976433309425989)；[@forbesjapan 07:00](https://x.com/forbesjapan/status/2128987876419686673)；[@nikkei 07:33](https://x.com/nikkei/status/2128996223289876887)；[@BloombergJapan 07:45](https://x.com/BloombergJapan/status/2128999112808788366)；[@BloombergJapan 08:45](https://x.com/BloombergJapan/status/2129014179910582617)；[@BloombergJapan 10:45](https://x.com/BloombergJapan/status/2129044373912359367)；[@BloombergJapan 11:30](https://x.com/BloombergJapan/status/2129055713653555676)；[@goto_finance 06:55](https://x.com/goto_finance/status/2128986498741731723)；[@forbesjapan 10:00](https://x.com/forbesjapan/status/2129033174265348294)）
+- 輝達：Forbes JAPAN 談輝達公布的中國／香港營收與對中依賴；Bloomberg：輝達投資人訴訟，律師稱黃仁勳參院證詞是「金礦」、期待巨額賠償；Forbes JAPAN：公聽會後黃仁勳公開露面少、未再穿黑皮衣；Forbes JAPAN：亞馬遜 2027–2028 年再增約 200 萬顆輝達 GPU 的計畫顯示 Trainium 補充而非取代（[@forbesjapan 06:30](https://x.com/forbesjapan/status/2129342713829200282)；[@BloombergJapan 09:30](https://x.com/BloombergJapan/status/2129387903272849560)；[@forbesjapan 10:13](https://x.com/forbesjapan/status/2129398833788649690)；[@forbesjapan 08:00](https://x.com/forbesjapan/status/2129365363129504005)）
 
 ## 13. 其他 AI 相關科技新聞
 
-- Forbes JAPAN：即時AI的理想樣貌；AI原生CFO；「AI加人類」時代；首次導入AI代理的實務路線圖；AI將在2027年撼動企業；AI時代業務開發12項技能；以AI為思考夥伴；AI時代決策疲勞；7成媒體拒絕AI，網站應檢查設定；AI回應延遲的使用感；AI時代年末商戰新潮流（回實體店）（[@forbesjapan 06:21](https://x.com/forbesjapan/status/2128978061303709903)；[@forbesjapan 06:24](https://x.com/forbesjapan/status/2128978816421011790)；[@forbesjapan 07:11](https://x.com/forbesjapan/status/2128990643724947947)；[@forbesjapan 07:30](https://x.com/forbesjapan/status/2128995426821181780)；[@forbesjapan 09:11](https://x.com/forbesjapan/status/2129020843003146282)；[@forbesjapan 09:19](https://x.com/forbesjapan/status/2129022856399040536)；[@forbesjapan 09:31](https://x.com/forbesjapan/status/2129025876453105825)；[@forbesjapan 09:36](https://x.com/forbesjapan/status/2129027134769488200)；[@forbesjapan 10:15](https://x.com/forbesjapan/status/2129036949432480044)；[@forbesjapan 11:40](https://x.com/forbesjapan/status/2129058340194181413)；[@forbesjapan 06:38](https://x.com/forbesjapan/status/2128982339602809105)）
+- Forbes JAPAN：AI 改變搜尋與行銷思維、AI 無法超越的人類技能、AI 時代人才管理脫離職稱、AI 為何誤認高階主管、AI 做上千個行銷決策誰定規則、AI 時代關鍵字調查策略、資料中心與氣候（[@forbesjapan 06:14](https://x.com/forbesjapan/status/2129338687637123488)；[@forbesjapan 06:21](https://x.com/forbesjapan/status/2129340449106399572)；[@forbesjapan 06:36](https://x.com/forbesjapan/status/2129344224063844519)；[@forbesjapan 06:39](https://x.com/forbesjapan/status/2129344978740797506)；[@forbesjapan 06:59](https://x.com/forbesjapan/status/2129350012006195676)；[@forbesjapan 07:21](https://x.com/forbesjapan/status/2129355548340769239)；[@forbesjapan 07:30](https://x.com/forbesjapan/status/2129357813378170991)）
 
-## 未列入主題（33 則）
+## 未列入主題（48 則）
 
-- 06:00 @forbesjapan：Forbes JAPAN：脫離「救火英雄」，培養能留住人才的領導者（[原文](https://x.com/forbesjapan/status/2128972776958832833)）
-- 06:08 @forbesjapan：Forbes JAPAN：你不是超級英雄，別再試圖拯救有毒職場（[原文](https://x.com/forbesjapan/status/2128974789591417288)）
-- 06:11 @forbesjapan：Forbes JAPAN：掌握自身經濟命運，為何經濟「安全宣告」不現實（[原文](https://x.com/forbesjapan/status/2128975544708714711)）
-- 06:18 @forbesjapan：Forbes JAPAN：別要求員工「改善工作」，而給予創造新事物的機會（[原文](https://x.com/forbesjapan/status/2128977306509267351)）
-- 06:29 @forbesjapan：Forbes JAPAN：我學到的領導力本質教訓（[原文](https://x.com/forbesjapan/status/2128980074422763924)）
-- 06:30 @forbesjapan：Forbes JAPAN：很少人能像巴菲特那樣投資，但實踐其長期穩健建議不難（[原文](https://x.com/forbesjapan/status/2128980326370439418)）
-- 06:31 @forbesjapan：Forbes JAPAN：單人創業者首次雇人前須知（[原文](https://x.com/forbesjapan/status/2128980577823187198)）
-- 06:41 @forbesjapan：Forbes JAPAN：AI時代刷新年輕人職涯設計的12種方法（[原文](https://x.com/forbesjapan/status/2128983094405550363)）
-- 07:00 @forbesjapan：Forbes JAPAN：「標準化」未必正解，管理需要個別最佳化（[原文](https://x.com/forbesjapan/status/2128987877673676814)）
-- 07:01 @nikkei：日經：夏普「世界的龜山」出售額高於預期，達700億日圓（[原文](https://x.com/nikkei/status/2128988170364563789)）
-- 07:03 @nikkei：日經：Subaru「不放棄水平對臥引擎」（[原文](https://x.com/nikkei/status/2128988677044842506)）
-- 07:06 @forbesjapan：Forbes JAPAN：行銷吸引注意卻無法獲客的原因（[原文](https://x.com/forbesjapan/status/2128989385643393421)）
-- 07:22 @forbesjapan：Forbes JAPAN：看穿職場文化的資訊面談3個問題（[原文](https://x.com/forbesjapan/status/2128993412452159592)）
-- 07:30 @BloombergJapan：Bloomberg 專欄：巴菲特看出的日股變化與五大商社投資（[原文](https://x.com/BloombergJapan/status/2128995329085165705)）
-- 07:30 @forbesjapan：Forbes JAPAN：董事長稱合併不保證實現，市場期待降溫（[原文](https://x.com/forbesjapan/status/2128995425386680654)）
-- 08:01 @nikkei：日經：高級品牌 Gucci 降價3成，7成顧客不滿價格（[原文](https://x.com/nikkei/status/2129003272086130725)）
-- 08:30 @forbesjapan：Forbes JAPAN：男子被控偷 NASA 月球車輪子並轉賣（[原文](https://x.com/forbesjapan/status/2129010524939817076)）
-- 08:31 @nikkei：日經：公寓價格不隨租金上漲而飆高恐為泡沫（[原文](https://x.com/nikkei/status/2129010819761365359)）
-- 09:00 @forbesjapan：Forbes JAPAN：已故巴菲特視財產為「暫時託管的禮物」，三名子女將回饋社會（[原文](https://x.com/forbesjapan/status/2129018075404210635)）
-- 09:01 @nikkei：日經：Kioxia 最多2.2兆日圓自家股買回，兼顧美國上市與股東回報（[原文](https://x.com/nikkei/status/2129018374113956097)）
-- 09:24 @forbesjapan：Forbes JAPAN：好評與負評對事業的影響（[原文](https://x.com/forbesjapan/status/2129024114807673257)）
-- 09:30 @forbesjapan：Forbes JAPAN：引述「沒有任何理由讓他卸任，確定沒有犯罪性」（[原文](https://x.com/forbesjapan/status/2129025624916591013)）
-- 10:13 @nikkei：日經：Honda 社長由「Mr. SDV」四竈氏出任（[原文](https://x.com/nikkei/status/2129036488272658705)）
-- 10:15 @forbesjapan：Forbes JAPAN：大阪關西世博14設施承包商山口產業（[原文](https://x.com/forbesjapan/status/2129036950711812504)）
-- 10:19 @nikkei：日經：關電等擬自外資取得 Rihga Royal Hotel 大阪，逾1000億日圓（[原文](https://x.com/nikkei/status/2129037998293475332)）
-- 10:19 @nikkei：日經：陰謀論者談政府，高市政權起用 Naokiman 的後果（[原文](https://x.com/nikkei/status/2129037999392301399)）
-- 10:21 @nikkei：日經：為台灣情勢備妥BCP，檢查採購來源與庫存（[原文](https://x.com/nikkei/status/2129038505074364613)）
-- 10:30 @forbesjapan：Forbes JAPAN：第11代首位女性當家以海苔與日本茶推動品牌變革（[原文](https://x.com/forbesjapan/status/2129040724188655648)）
-- 10:45 @forbesjapan：Forbes JAPAN：斥美國參議院銀行委員會12/3聽證會為議員政治作秀（[原文](https://x.com/forbesjapan/status/2129044498948948332)）
-- 10:59 @nikkei：日經：武藤駐俄大使將離任，被拘留的道新記者問題（[原文](https://x.com/nikkei/status/2129048069488427486)）
-- 11:00 @BloombergJapan：Bloomberg：美軍F16在荷莫茲海峽附近墜落，飛行員獲救，可能遭伊朗軍隊擊落（[原文](https://x.com/BloombergJapan/status/2129048178380939369)）
-- 11:00 @forbesjapan：Forbes JAPAN：美國法學院申請今年仍增加（[原文](https://x.com/forbesjapan/status/2129048274376253774)）
-- 11:31 @nikkei：日經：高市政權起用 Naokiman 的後果（[原文](https://x.com/nikkei/status/2129056117514776729)）
+- 06:00 @forbesjapan：Forbes JAPAN：辨識「適合自家的客戶」以建立事業（[原文](https://x.com/forbesjapan/status/2129335165667402008)）
+- 06:04 @forbesjapan：Forbes JAPAN：讓客戶「絕不想失去」MSP 的條件（[原文](https://x.com/forbesjapan/status/2129336170886910088)）
+- 06:11 @forbesjapan：Forbes JAPAN：語音是新的顧客入口？（[原文](https://x.com/forbesjapan/status/2129337932519813409)）
+- 06:19 @forbesjapan：Forbes JAPAN：遠距工作失去自發交流的代價（[原文](https://x.com/forbesjapan/status/2129339945714409670)）
+- 06:23 @nikkei：日經：赫格塞斯要求日本增加防衛費，安保三文書修訂前（[原文](https://x.com/nikkei/status/2129341000862556242)）
+- 06:27 @forbesjapan：Forbes JAPAN：加薪無法雇到現場人員，成果連動薪酬（[原文](https://x.com/forbesjapan/status/2129341958850244968)）
+- 06:31 @forbesjapan：Forbes JAPAN：經濟成長與脫碳可並存（[原文](https://x.com/forbesjapan/status/2129342965382570063)）
+- 06:43 @forbesjapan：Forbes JAPAN：為何不該輕視成長中的拉丁裔經濟（[原文](https://x.com/forbesjapan/status/2129345985507930510)）
+- 06:45 @forbesjapan：Forbes JAPAN：美空軍 YFQ-42A 無人機發射 AIM-120 飛彈試驗（[原文](https://x.com/forbesjapan/status/2129346488681853329)）
+- 06:47 @nikkei：日經：終活下「遺贈捐款」的選擇（[原文](https://x.com/nikkei/status/2129347034150768757)）
+- 06:49 @forbesjapan：Forbes JAPAN：有前景的能源專案為何籌資失敗（[原文](https://x.com/forbesjapan/status/2129347495516111140)）
+- 06:51 @forbesjapan：Forbes JAPAN：投資的「注意力風險」（[原文](https://x.com/forbesjapan/status/2129347998522204384)）
+- 06:56 @forbesjapan：Forbes JAPAN：企業領袖如何選對資安產品與看穿原型（[原文](https://x.com/forbesjapan/status/2129349256964378649)）
+- 07:00 @forbesjapan：Forbes JAPAN：富豪投資人 Leo Koguan 稱讚馬斯克並希望其兩大企業合併（[原文](https://x.com/forbesjapan/status/2129350263626719518)）
+- 07:01 @nikkei：日經：晴海、豐洲房價在租金停滯下飆高的風險（[原文](https://x.com/nikkei/status/2129350599887950066)）
+- 07:06 @forbesjapan：Forbes JAPAN：技能導向招聘成為打開僵局的方法（[原文](https://x.com/forbesjapan/status/2129351773538406488)）
+- 07:12 @forbesjapan：Forbes JAPAN：「感謝」成為領導力的策略（[原文](https://x.com/forbesjapan/status/2129353283404017727)）
+- 07:16 @forbesjapan：Forbes JAPAN：建構事業組合需要不同心態（[原文](https://x.com/forbesjapan/status/2129354290305409510)）
+- 07:17 @nikkei：日經：動物咖啡廳背後的感染症與走私疑慮（[原文](https://x.com/nikkei/status/2129354594782159194)）
+- 07:26 @nicosokufx：nicosokufx：日美股「隔壁草比較綠」（[原文](https://x.com/nicosokufx/status/2129356753418809757)）
+- 07:27 @forbesjapan：Forbes JAPAN：成長重質不重量（[原文](https://x.com/forbesjapan/status/2129357058403434661)）
+- 08:00 @BloombergJapan：Bloomberg 專欄：中國關鍵人物風險恐動搖整體經濟（[原文](https://x.com/BloombergJapan/status/2129365285660414004)）
+- 08:01 @nikkei：日經：為避免台灣危機，專家提議提升經濟社會韌性（[原文](https://x.com/nikkei/status/2129365660677345403)）
+- 08:17 @nikkei：日經：訪日客最想吃冰淇淋，輸出額創新高（11:01 同題另一則）（[原文](https://x.com/nikkei/status/2129369683220418905)）
+- 08:19 @nikkei：日經：群馬前橋兩人遭熊攻擊，熊從地下水路逃走（[原文](https://x.com/nikkei/status/2129370186545320010)）
+- 08:30 @forbesjapan：Forbes JAPAN：亞馬遜發表兩項員工認證新功能預覽（[原文](https://x.com/forbesjapan/status/2129372912922800428)）
+- 08:47 @nikkei：日經：「值得信賴」律師事務所榜首為森・濱田松本（[原文](https://x.com/nikkei/status/2129377236113301837)）
+- 08:49 @nikkei：日經：諾貝爾獎得主談「過程比結果重要」（[原文](https://x.com/nikkei/status/2129377736443473991)）
+- 09:00 @forbesjapan：Forbes JAPAN：資深專業人士易犯的 7 個職涯錯誤（[原文](https://x.com/forbesjapan/status/2129380463152332903)）
+- 09:01 @nikkei：日經：Subaru「不放棄水平對臥引擎」（[原文](https://x.com/nikkei/status/2129380758435360771)）
+- 09:07 @nikkei：日經：中俄難建後繼者，上海市長失勢透出恐懼心理（[原文](https://x.com/nikkei/status/2129382266023313768)）
+- 09:38 @forbesjapan：Forbes JAPAN：美國冬令時間下日本時間 11 點起可近乎連續交易美股（[原文](https://x.com/forbesjapan/status/2129390025884537124)）
+- 10:00 @BloombergJapan：Bloomberg：CIA 長官稱伊朗石油收入年底前將歸零（[原文](https://x.com/BloombergJapan/status/2129395475279159335)）
+- 10:15 @forbesjapan：Forbes JAPAN：東大合格者的咖啡因與糖分攝取法（[原文](https://x.com/forbesjapan/status/2129399337155473757)）
+- 10:19 @nikkei：日經：以色列組閣期限到，反尼坦雅胡陣營續談（[原文](https://x.com/nikkei/status/2129400385609576953)）
+- 10:23 @nikkei：日經：烏克蘭反貪調查波及治安機關，和平談判蒙陰影（[原文](https://x.com/nikkei/status/2129401393073066111)）
+- 10:50 @nikkei：日經：福岡國際馬拉松因天候中止（[原文](https://x.com/nikkei/status/2129408123169309066)）
+- 11:00 @BloombergJapan：Bloomberg：巴基斯坦安全部隊擊斃襲擊 Barrick 礦場武裝分子 7 人，8 人死亡（[原文](https://x.com/BloombergJapan/status/2129410579769049266)）
+- 11:00 @forbesjapan：Forbes JAPAN：不會再出現第二個巴菲特（[原文](https://x.com/forbesjapan/status/2129410662225064168)）
+- 11:01 @nikkei：日經：訪日客最想吃冰淇淋，輸出額創新高（11:01 版）（[原文](https://x.com/nikkei/status/2129410963879215422)）
+- 11:04 @fx_musashi：fx_musashi：自用的上週回顧與本週展望文章（[原文](https://x.com/fx_musashi/status/2129411732863177093)）
+- 11:07 @nikkei：日經：西日本異常大雨，警戒土石流與淹水（[原文](https://x.com/nikkei/status/2129412454362779884)）
+- 11:11 @fx_musashi：fx_musashi：週末為自動重啟後的 MT4 輸入 OTP（[原文](https://x.com/fx_musashi/status/2129413363814031555)）
+- 11:15 @nikkei：日經：日本郵政將自行開發分售公寓，新品牌 2028 年度起（[原文](https://x.com/nikkei/status/2129414478697566679)）
+- 11:15 @nikkei：日經：Alala 個資外洩確定 8203 萬筆（[原文](https://x.com/nikkei/status/2129414480450687308)）
+- 11:30 @forbesjapan：Forbes JAPAN：2026 年愛爾蘭威士忌大獎九款酒（[原文](https://x.com/forbesjapan/status/2129418211733176721)）
+- 11:42 @yurumazu：yurumazu：巴菲特享壽 96 歲，引用自己的 note 最新文章談其留下的不只投資智慧（[原文](https://x.com/yurumazu/status/2129421168839180311)）
+- 11:57 @nicosokufx：nicosokufx：Hyperliquid DEX 24 小時市場（[原文](https://x.com/nicosokufx/status/2129425073874600213)）

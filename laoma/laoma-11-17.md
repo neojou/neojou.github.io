@@ -1,75 +1,80 @@
-# 今日老馬｜2026-12-05 11:00–17:00（台北）
+# 今日老馬｜2026-12-06 11:00–17:00（台北）
 
-範圍：2026-12-05 11:00 至 17:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 34 則，全為馬斯克；@bot、@grok、@SpaceXSI 本時段無新原創。
+範圍：2026-12-06 11:00 至 17:00（台北，含起點不含終點）；來源：@elonmusk（含回覆、引用、轉發）、@bot、@grok、@SpaceXSI 原創。本時段共 44 則，全為馬斯克；@bot、@grok、@SpaceXSI 本時段無新原創。
 
-今日重點：SpaceX 展示 Starship 43 單引擎離軌點火靜態測試；馬斯克同意野村報告所說 SpaceX 交期逾 12 個月的零件一律改自製；中國訓練版 FSD V14.3.8 在高難度路段創紀錄。
+今日重點：馬斯克更正 Starlink 是 V4（不是 V3）才能比得上海底電纜；轉推「Terafab is accelerating」；下午集中轉發蓋茲基金會與 USAID、媒體資助相關貼文。
+
+## Terafab
+
+### 2026-12-06 15:37（台北）｜轉推「Terafab is accelerating」
+馬斯克轉推 @johnfederspiel 的貼文「Terafab is accelerating」（附影片，貼文本身沒有更多文字）。
+- [轉推 @johnfederspiel](https://x.com/elonmusk/status/2129480359033405511)｜[原貼](https://x.com/johnfederspiel/status/2129249182544208048)
 
 ## Tesla
 
-### 2026-12-05 14:20（台北）｜盲人青少年獨自搭 Robotaxi 去超市
-馬斯克轉推 @cb_doge：17 歲盲人 Parker 現在可以自己搭 Tesla Robotaxi 去雜貨店，他說這帶來全新的獨立（他人說法）。
-- [轉推 @cb_doge](https://x.com/elonmusk/status/2129098485622591497)｜[原貼](https://x.com/cb_doge/status/2129095696116818075)
-
-### 2026-12-05 15:20（台北）｜中國訓練版 FSD V14.3.8 在「自駕紐柏林」創紀錄
-@shrmodelx 說中國一段被稱為「自動駕駛紐柏林」的路段，FSD Mad Max 模式創下新紀錄，中國訓練版 FSD V14.3.8 表現出色，平常測試的中國輔助駕駛系統在此需多次接管（他人說法，來源標智能车研究所）。馬斯克回覆「Cool」。
-- [馬斯克回覆](https://x.com/elonmusk/status/2129113688900587662)｜[原貼](https://x.com/shrmodelx/status/2128961147940319704)
+### 2026-12-06 15:42（台北）｜蓋茲曾說電動半掛車不可能
+馬斯克轉推 @cb_doge：「Bill Gates said that electric semi-trucks would never happen. Elon Musk:」並附影片（他人說法）。
+- [轉推 @cb_doge](https://x.com/elonmusk/status/2129481507685417366)｜[原貼](https://x.com/cb_doge/status/2129156364157231283)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-05 11:23（台北）｜Starship 43 單引擎離軌點火靜態測試
-@SpaceX 發布「Starship 43 以單引擎靜態點火展示離軌點火」，馬斯克轉推，並在 11:26 自己貼圖寫「Testing Starship deorbit burn」。
-- [馬斯克這則](https://x.com/elonmusk/status/2129054886444621999)｜[轉推 @SpaceX](https://x.com/elonmusk/status/2129054092680913110)｜[SpaceX 原貼](https://x.com/SpaceX/status/2129052493070123304)
+### 2026-12-06 15:04（台北）｜Starlink V4（不是 V3）才能比得上海底電纜
+@cb_doge、@firesidealpha 引述 JPMorgan 執行長 Jamie Dimon 的說法：馬斯克告訴他 Starlink V3 能承載與一條電纜相同的流量，Dimon 表示等它推出後想測試（他人說法）。馬斯克兩度更正：「V4, to be precise」「Starlink V4 (not V3) should be able to beat undersea cable」。
+- [回覆 @cb_doge](https://x.com/elonmusk/status/2129471943632175239)｜[原貼](https://x.com/cb_doge/status/2129450799130382489)｜[回覆 @firesidealpha](https://x.com/elonmusk/status/2129475318440464467)｜[原貼](https://x.com/firesidealpha/status/2129426194890449150)
 
-### 2026-12-05 12:33（台北）｜野村：SpaceX 交期逾 12 個月的零件就改自製
-@jukan05 引述野村太空資料中心報告：SpaceX 從不預付供應鏈，交期 12–14 個月以上的零件就改內製（需 3–5 年認證的關鍵零件除外），野村因此建議避開容易被垂直整合的太空 AIDC 零組件（他人轉述）。馬斯克回覆「True」。
-- [馬斯克回覆](https://x.com/elonmusk/status/2129071694442528869)｜[原貼](https://x.com/jukan05/status/2129062045111013451)
-
-### 2026-12-05 14:54（台北）｜「11,000 顆衛星從沒閃過外星飛船」
-馬斯克轉推 @uuexgk 整理他接受 Tablet Magazine 訪談的說法：暗物質可能是模擬世界的 bug；他說「我有 11,000 顆衛星在天上，從沒有一次需要閃避外星太空船」（他人整理的馬斯克談話）。
-- [轉推 @uuexgk](https://x.com/elonmusk/status/2129107060969365743)｜[原貼](https://x.com/uuexgk/status/2128907072435867835)
+### 2026-12-06 15:37（台北）｜Falcon 9 一節降落 OCISLY 無人船
+馬斯克轉推 @SpaceX：Falcon 9 第一節降落在「Of Course I Still Love You」無人船。
+- [轉推 @SpaceX](https://x.com/elonmusk/status/2129480409696145873)｜[原貼](https://x.com/SpaceX/status/2129322881859604679)
 
 ## xAI／Grok
 
-### 2026-12-05 11:07（台北）｜Grok Bot 可用你的手機號碼打電話
-馬斯克轉推 @mattyp、@milichab、@parkersmith：Grok Bot 現在可以用使用者的手機號碼打電話，可在美國 50 州撥打；另轉推 @teslaownersSV「Grok @bot 完全改變了我的生活」（他人說法）。
-- [轉推 @mattyp](https://x.com/elonmusk/status/2129049895793508800)｜[轉推 @milichab](https://x.com/elonmusk/status/2129126510283936214)｜[轉推 @parkersmith](https://x.com/elonmusk/status/2129133046154891342)｜[轉推 @teslaownersSV](https://x.com/elonmusk/status/2129130507741081685)
-
-### 2026-12-05 15:15（台北）｜Grok Build 後量子稽核再推
-馬斯克轉推 @tetsuoai：NSA 點名 EdDSA、小曲線與 3072 位元以下 RSA，Grok Build 的 agent 會稽核程式庫並開 PR 修正，符合資格的團隊可得 1,000 美元額度（他人說法）。
-- [轉推 @tetsuoai](https://x.com/elonmusk/status/2129112284282638646)｜[原貼](https://x.com/tetsuoai/status/2129088226921181504)
+### 2026-12-06 15:20（台北）｜想租更多推論算力，讓 Colossus 2 全力訓練
+@XFreeze 整理馬斯克先前的發言：SpaceX 想再租 AI/SI 算力給 Grok 推論，好把未出租的 Colossus 2 全部用於訓練；並提到大型高互連 GPU 叢集租價明顯上漲、約 5,000 顆以下的小叢集租價下跌，Colossus 2 目標 2026 年底約 120 萬顆 NVIDIA Blackwell GPU（他人整理）。馬斯克回「Yeah」。
+- [回覆 @XFreeze](https://x.com/elonmusk/status/2129476167308849571)｜[原貼](https://x.com/XFreeze/status/2129252816522977543)
 
 ## AI 與資料中心
 
-### 2026-12-05 12:37（台北）｜馬斯克：Neon 快取命中率是提高用量的最大障礙
-@OfficialLoganK 說 Gemini API 推出即時配額升級，快取改進讓命中率在許多情況提高 10% 以上（他人說法）。馬斯克回覆：「提升 Neon 快取命中率是我們提高用量的最大障礙」。
-- [馬斯克回覆](https://x.com/elonmusk/status/2129072740615266595)｜[原貼](https://x.com/OfficialLoganK/status/2128985771411673205)
-
-### 2026-12-05 12:39（台北）｜蘋果：台積電亞利桑那今年產逾 1 億顆晶片
-馬斯克轉推 @tim_cook：蘋果是台積電亞利桑那廠第一個也是最大客戶，屬於其 6,000 億美元美國投資承諾的一部分，該廠今年將生產超過 1 億顆晶片（他人說法）。16:13 另轉推 @AnthropicAI 公布其預訓練 loss 趨勢。
-- [轉推 @tim_cook](https://x.com/elonmusk/status/2129073161304207585)｜[原貼](https://x.com/tim_cook/status/2128956706797576596)｜[轉推 @AnthropicAI](https://x.com/elonmusk/status/2129127038497804380)
+### 2026-12-06 15:06（台北）｜Southaven 的 SI 基礎設施「密西西比史上最大投資」
+馬斯克轉推 @XFreeze：Southaven 市長 Darren Musselwhite 稱 SpaceX 在當地的 SI 基礎設施是密西西比州史上最大的資本投資，工地約有 7,000 名建築工人，市府正處理居民對噪音與交通的疑慮（他人說法）。他也轉推 @altcap 稱讚這類投資「創造就業、繳稅、打造算力骨幹」。
+- [轉推 @XFreeze](https://x.com/elonmusk/status/2129472587336180204)｜[原貼](https://x.com/XFreeze/status/2129435219099103598)｜[轉推 @altcap](https://x.com/elonmusk/status/2129473411734700458)｜[原貼](https://x.com/altcap/status/2129297221007122917)
 
 ## 政治時事
 
-### 2026-12-05 11:06（台北）｜持續批評比爾蓋茲
-馬斯克轉推並回覆 @cameron（蓋茲關閉留言）「Yup」；轉推 @C_3C_3 稱蓋茲接受 The Economist 訪問前付了 40 萬美元、@Rothmus「蓋茲不是好人」，並引用 @C_3C_3 說蓋茲付錢給超過 270 家媒體共逾 3.19 億美元，寫「fyi」；另轉推 @firesidealpha 的 Peter Thiel 談話（他人說法）。
-- [回覆 @cameron](https://x.com/elonmusk/status/2129049758509519259)｜[轉推 @C_3C_3](https://x.com/elonmusk/status/2129108682957041981)｜[轉推 @Rothmus](https://x.com/elonmusk/status/2129108835474575384)｜[引用 @C_3C_3](https://x.com/elonmusk/status/2129109851917648135)｜[轉推 @firesidealpha](https://x.com/elonmusk/status/2129111696887468330)
+### 2026-12-06 14:54（台北）｜蓋茲基金會、USAID 與媒體資助
+馬斯克連續轉推與回應多則指控蓋茲基金會資助媒體與 USAID 的貼文：@WallStreetApes 稱蓋茲基金會透過 8 筆補助共給 The Guardian 17,354,391 美元（他人說法，他回「🤨」）；@liz_churchill10 稱蓋茲給 59 家媒體 166,216,526 美元（他人說法，他回「Payola」）。他自己發文「USAID was a Bill Gates slush fund」，並回覆「Bill Gates is a scumbag」。
+- [轉推 @WallStreetApes](https://x.com/elonmusk/status/2129469527909945401)｜[回覆 @WallStreetApes](https://x.com/elonmusk/status/2129469545266155878)｜[引用 @liz_churchill10](https://x.com/elonmusk/status/2129476414072402287)｜[馬斯克這則](https://x.com/elonmusk/status/2129474006092832830)｜[回覆 @TheCaptainEli](https://x.com/elonmusk/status/2129472287548010885)｜[引用 @GuntherEagleman](https://x.com/elonmusk/status/2129473889491169357)｜[引用 @brivael](https://x.com/elonmusk/status/2129475674222317961)｜[回覆 @AdamLowisz](https://x.com/elonmusk/status/2129475616454094883)
+- 另有 9 則類似（轉推 @Eric_Schmitt、@AdamLowisz、@TheFP、@kylenabecker、@DC_Draino、@BasedMikeLee、@GuntherEagleman，回覆 @GadSaad 等）
 
-### 2026-12-05 11:06（台北）｜紐約地鐵華裔廚師命案後續
-馬斯克回覆 @MrAndyNgo「!!」，轉推 @visegrad24 說兩名受害者都是下班搭地鐵回家的移民，另轉推 @the_jefferymead 影片並轉推自己先前的「Yes」回覆（他人說法）。
-- [回覆 @MrAndyNgo](https://x.com/elonmusk/status/2129049940332552233)｜[轉推 @visegrad24](https://x.com/elonmusk/status/2129071165453066606)｜[轉推 @the_jefferymead](https://x.com/elonmusk/status/2129110479607927216)｜[轉推自己的回覆](https://x.com/elonmusk/status/2129070060623015991)
+### 2026-12-06 15:00（台北）｜紐約地鐵華裔廚師 Jacky Jie Cai Liang 遇害
+@MrAndyNgo 質疑《紐約時報》報導未提族裔，馬斯克回「Good question」；@visegrad24 說亞裔美國人在紐約上街，他回「Good」。他也轉推 @TheRabbitHole、@Geiger_Capital 等談跨族裔暴力犯罪的貼文（他人說法）。
+- [轉推 @MrAndyNgo](https://x.com/elonmusk/status/2129471106301980688)｜[回覆 @MrAndyNgo](https://x.com/elonmusk/status/2129471125730050267)｜[回覆 @visegrad24](https://x.com/elonmusk/status/2129472018609484125)｜[轉推 @TheRabbitHole](https://x.com/elonmusk/status/2129471354416374261)｜[轉推 @Geiger_Capital](https://x.com/elonmusk/status/2129472340866318836)
+- 另有 2 則類似（轉推 @MrAndyNgo）
 
-### 2026-12-05 11:08（台北）｜Hamilton 批評兆萬富翁
-馬斯克轉推 @Bubblebathgirl：Lewis Hamilton 在阿布達比大獎賽記者會批評兆萬富翁，但自身身家約 5.86 億美元、手錶約 40 萬美元（他人說法）。馬斯克回覆「Hamilton, the Hypocrite」。
-- [回覆 @Bubblebathgirl](https://x.com/elonmusk/status/2129050388452249760)｜[轉推 @Bubblebathgirl](https://x.com/elonmusk/status/2129050262547689852)
-
-另有 2 則類似：[轉推 @saranormous 的 Ayn Rand 名言](https://x.com/elonmusk/status/2129098363853496811)並[回覆「Yes」](https://x.com/elonmusk/status/2129098381884817572)。
+### 2026-12-06 14:53（台北）｜Helen Andrews、Lewis Hamilton
+馬斯克引用 @xenocosmography 稱讚 Helen Andrews 回「True」，轉推 @herandrews 談「Great Feminization」的文章並回「You’re right」。另回覆 @robbystarbuck 批評 Lewis Hamilton 的貼文：「Hypocrite Hamilton」。
+- [引用 @xenocosmography](https://x.com/elonmusk/status/2129469330492727695)｜[轉推 @herandrews](https://x.com/elonmusk/status/2129471787520192572)｜[回覆 @herandrews](https://x.com/elonmusk/status/2129471831119630414)｜[回覆 @robbystarbuck](https://x.com/elonmusk/status/2129473747027693683)
 
 ## X 平台與資訊辨別
 
-### 2026-12-05 11:06（台北）｜X 使用時間增約 40%、X Money 客服
-馬斯克轉推自己「想觸及最聰明的決策者就在 X 打廣告」的貼文；引用 Techmeme：SensorTower 資料顯示 X 今年至 11 月底每用戶使用時間增約 40%，Reddit 下滑；並轉推 @XMoney：多數客戶 3 小時內得到回應，近九成問題 48 小時內解決（他人說法）。
-- [轉推自己](https://x.com/elonmusk/status/2129049843200905666)｜[引用 Techmeme](https://x.com/elonmusk/status/2129133414452216240)｜[原貼](https://x.com/i/status/2129110029144117695)｜[轉推 @XMoney](https://x.com/elonmusk/status/2129109440397975908)
+### 2026-12-06 15:00（台北）｜傳統媒體 vs X 即時互動
+馬斯克轉推 @cb_doge 引述他的話：傳統新聞只有記者觀點、沒有反方論點，X 上可以看到別人說了什麼，也能看到反駁（他人轉述）。
+- [轉推 @cb_doge](https://x.com/elonmusk/status/2129471042003542296)｜[原貼](https://x.com/cb_doge/status/2129423287352779148)
+
+### 2026-12-06 15:18（台北）｜𝕏 Money 支援後量子加密
+@XFreeze 說 𝕏 Money 瀏覽器連線改為只用 TLS 1.3、採 X25519MLKEM768 混合金鑰交換與 P-384 憑證，防範「先收集、後解密」攻擊（他人說法）。馬斯克引用：「Try 𝕏 Money」。
+- [引用 @XFreeze](https://x.com/elonmusk/status/2129475483335115040)｜[原貼](https://x.com/XFreeze/status/2129471081077719250)
 
 ## 其他
 
-另有 3 則：[轉推 @cb_doge 談狗狗幣影片](https://x.com/elonmusk/status/2129050854821126270)；[馬斯克貼 YouTube 影片稱「Good critique」](https://x.com/elonmusk/status/2129106064746356990)（[影片](https://m.youtube.com/watch?v=N5FYfFk5KtM&ra=m)）；[回覆 @dogeofficialceo「D33P」](https://x.com/elonmusk/status/2129110149763633330)。
+### 2026-12-06 15:22（台北）｜前 1% 占「生存所需以上所得」比重兩百年來下降
+馬斯克轉推 @cremieuxrecueil：前 1% 在超出生存所需所得中的占比兩世紀以來持續下降，多數流向 99%（他人說法）。
+- [轉推 @cremieuxrecueil](https://x.com/elonmusk/status/2129476539565867338)｜[原貼](https://x.com/cremieuxrecueil/status/2129305022584254663)
+
+### 2026-12-06 15:29（台北）｜SNL 是不是真的直播
+馬斯克引用並轉推 @iam_smx 他當年在 SNL 測試節目是否真直播的片段，回「Checkmate 🤣🤣」。
+- [引用 @iam_smx](https://x.com/elonmusk/status/2129478288037089565)｜[轉推 @iam_smx](https://x.com/elonmusk/status/2129478366503866876)
+
+### 2026-12-06 15:43（台北）｜比特幣的數學很安全
+@tetsuoai 說比特幣金鑰空間約 10^77，量子攻擊需 1,200 個以上糾錯量子位元，被盜多因金鑰外洩或交易所（他人說法），馬斯克回「True」。
+- [引用 @tetsuoai](https://x.com/elonmusk/status/2129481901467488282)
+- 另有 4 則類似（引用 @tetsuoai「Bullseye 🎯」、轉推 @tyler、@dhh、@MrAndyNgo）
