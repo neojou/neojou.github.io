@@ -1,76 +1,46 @@
-# 今日老馬｜2026-12-07 05:00–11:00（台北）
+# 今日老馬｜2026-12-08 05:00–11:00（台北）
 
-範圍：2026-12-07 05:00–11:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 42 則
+範圍：2026-12-08 05:00–11:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot 原創 1 則（含自串續帖）；@grok、@SpaceXSI 本時段無原創貼文｜本時段 16 則
 
 **今日重點**
-- 馬斯克說希望「一週左右」內發出第一批給兒童帳戶的 SpaceX 股票，明年 6 月鎖定期滿後再個人送一股。
-- 馬斯克稱大型 GPU 叢集租用報價「高得嚇人」。
-- 大量轉發、引用攻擊比爾蓋茲與 USAID 資金往來。
+- 馬斯克說 Starship 下個月首次從卡納維爾角發射，第一枚 Super Heavy 已運往佛州。
+- @bot 宣布 Grok Bot 可依 Pages 留言直接修改內容，已對全體用戶推出。
+- 持續引用、轉發批評法院封鎖 USAID 檔案的貼文。
 
 ## Tesla
 
-### 2026-12-07 08:11（台北）｜轉推支持純視覺、Cybercab 無人上路
-馬斯克轉推 @Scobleizer 稱 Model 3 只用鏡頭不用 LiDAR 是十年前的正確決定，並推薦搭 Cybercab；稍後轉推 @SawyerMerritt 的「Cybercab 今天在邁阿密無人駕駛」影片。
-[轉推 @Scobleizer](https://x.com/elonmusk/status/2129730487601996118)、[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2129768893900038300)
-
-### 2026-12-07 09:10（台北）｜轉推 FSD 使用者影片與心得
-轉推 @01Ananto 稱 FSD V15.0.2 在 100 公尺內避開 7 個坑洞，以及 @Teslaconomics 的 FSD 日常心得；10:21 再轉推 @p_ferragu 說 FSD 作為梯度下降的成果比證明黎曼猜想更令人佩服。
-[轉推 @01Ananto](https://x.com/elonmusk/status/2129745281625272615)、[轉推 @Teslaconomics](https://x.com/elonmusk/status/2129745383672979619)、[轉推 @p_ferragu](https://x.com/elonmusk/status/2129763075872211164)
-
-- 另有 1 則類似：[回覆 @monitoringmeme 玩笑說也有 Tesla 造型藥丸](https://x.com/elonmusk/status/2129719087127466121)
+### 2026-12-08 10:13（台北）｜轉推：Robotaxi 與 FSD 走向主流
+轉推 @wholemars：看到許多 Tesla 圈外人第一次體驗 Robotaxi 與 FSD (Supervised)，稱追蹤 Tesla 8 年從沒見過這種情況，「自動駕駛正在走向主流」。
+[轉推 @wholemars](https://x.com/elonmusk/status/2130123581233221875)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-07 05:36（台北）｜轉推 Starship 43 六引擎全時長靜態點火
-轉推 @SpaceX：Starship 43 完成全時長六引擎靜態點火。
-[轉推 @SpaceX](https://x.com/elonmusk/status/2129691432227127414)
-
-### 2026-12-07 06:36（台北）｜SpaceX 股票送進兒童帳戶
-馬斯克引用 @altcap（過去 7 天有 300 萬個兒童 530A／Trump 帳戶被申領），說「記得申領孩子的帳戶」，希望一週左右內發出第一批 SpaceX 股票，明年 6 月他個人的鎖定期滿後再從自己名下送一股。08:48 另轉推 @MichaelDell 的 62.5 億美元捐款（為 2,500 萬名美國兒童每人投入 250 美元）。
-[馬斯克這則](https://x.com/elonmusk/status/2129706654359036267)、[引用 @altcap](https://x.com/altcap/status/2129705566436204876)、[轉推 @MichaelDell](https://x.com/elonmusk/status/2129739750156185613)
-
-### 2026-12-07 09:29（台北）｜Falcon 9 發射 NROL-132；Starlink 協助救援
-轉推 @SpaceX：Falcon 9 從加州 4E 發射台發射 NROL-132；10:06 轉推 @cb_doge：Starlink 協助救出困在托雷斯海峽小島 10 天的三名巴布亞紐幾內亞漁民。
-[轉推 @SpaceX](https://x.com/elonmusk/status/2129750145516581283)、[轉推 @cb_doge](https://x.com/elonmusk/status/2129759519068573928)
+### 2026-12-08 08:41（台北）｜Starship 下個月首度從卡納維爾角發射
+馬斯克引用 @SpaceX（Starship 作業移往佛州，第一枚 Super Heavy 助推器正運往太空海岸），說 Starship 下個月將首次從卡納維爾角發射；同時轉推 @TurkeyBeaver「Starship 終於到佛州了」。未給精確日期，不交日曆。
+[馬斯克這則](https://x.com/elonmusk/status/2130100684318290370)、[引用 @SpaceX](https://x.com/SpaceX/status/2130051577142538496)、[轉推 @TurkeyBeaver](https://x.com/elonmusk/status/2130100484862038276)
 
 ## xAI／Grok
 
-### 2026-12-07 05:36（台北）｜Grok Bot 可幫你預熱烤箱
-馬斯克引用 @KatieMiller（她用 Grok @Bot 傳訊控制烤箱、設每晚固定預熱），說 Grok Bot 能在你回家路上先預熱烤箱。10:07、10:32 再轉推 @teslaownersSV 稱 Grok @bot 是最好的 AI、每天都用它設定新功能。
-[馬斯克這則](https://x.com/elonmusk/status/2129691375545303187)、[引用 @KatieMiller](https://x.com/KatieMiller/status/2129670058100265382)、[轉推 @teslaownersSV](https://x.com/elonmusk/status/2129759724430332075)、[轉推 @teslaownersSV 第二則](https://x.com/elonmusk/status/2129765921942028424)
-
-## AI 與資料中心
-
-### 2026-12-07 07:24（台北）｜大型 GPU 叢集租價「高得嚇人」
-馬斯克引用 @GavinSBaker（實驗與消融才是訓練開銷大頭、訓練支出會加速），說這就是大型、連貫且網路優異的 GPU 叢集租價如此值錢的原因，「我們收到的報價高得嚇人，幾乎感覺不對」。
-[馬斯克這則](https://x.com/elonmusk/status/2129718744012218491)、[引用 @GavinSBaker](https://x.com/GavinSBaker/status/2129710296076026308)
-
-### 2026-12-07 06:30（台北）｜Nvidia 獲司法部長表態未違法
-馬斯克引用 @ZhouTalks（司法部長 Todd Blanche 在《Meet the Press》說沒有證據顯示 Nvidia 違反刑法）寫「Vindication」；之後轉推 @FaceTheNation 中 Hugging Face 執行長 Clem Delangue 談 Nvidia 收購、轉推並回覆 @GavinSBaker 引述 Blanche「Nvidia 是好企業公民」。
-[馬斯克這則](https://x.com/elonmusk/status/2129705065392832542)、[轉推 @FaceTheNation](https://x.com/elonmusk/status/2129719145511965159)、[轉推 @GavinSBaker](https://x.com/elonmusk/status/2129732350837723600)、[回覆 @GavinSBaker](https://x.com/elonmusk/status/2129732366205583711)
-
-### 2026-12-07 10:01（台北）｜Tim Pool 訪談：奇點、數十億機器人、黎曼猜想
-馬斯克引用 @Timcast 的訪談（標題「We're In The Singularity」，談數十億機器人、人力可能被取代、5–10 年內的「Universal Epic Income」）。之後轉推 @XFreeze、@KanekoaTheGreat 的訪談片段：AI 與機器人是「超音速海嘯」、AI 必須最大化求真、AI 解出黎曼猜想代表超級智慧已到；並回覆 @stevenmarkryan「不確定有什麼能阻止它」。
-[馬斯克這則](https://x.com/elonmusk/status/2129758091801460980)、[引用 @Timcast](https://x.com/Timcast/status/2129742690116149433)、[回覆 @stevenmarkryan](https://x.com/elonmusk/status/2129759847541293482)、[轉推 @XFreeze](https://x.com/elonmusk/status/2129765891638542573)、[轉推 @KanekoaTheGreat 談求真](https://x.com/elonmusk/status/2129768033581207906)、[轉推 @KanekoaTheGreat 談黎曼](https://x.com/elonmusk/status/2129769066533445666)
-
-- 另有 3 則類似：[回覆 @haider1「Wow」](https://x.com/elonmusk/status/2129740159759659301)、[轉推 @michaelmalice AI 影片](https://x.com/elonmusk/status/2129749609312563612)、[轉推並回覆 @SmokeAwayyy](https://x.com/elonmusk/status/2129746785304264885)
+### 2026-12-08 05:58（台北）｜@bot：Grok Bot 可依留言修改 Pages（@bot 原創）
+@bot 宣布：在報告、備忘錄或儀表板的任何地方留言，Bot 就會照留言修改；Pages 也能從已連結的 App 拉即時資料，每次打開都是最新的。續帖說「現在推出給所有用戶」。
+[@bot 這則](https://x.com/bot/status/2130059351486570836)、[@bot 續帖](https://x.com/bot/status/2130059352749076740)
 
 ## 政治時事
 
-### 2026-12-07 08:20（台北）｜批比爾蓋茲與 USAID 資金
-馬斯克引用 @DataRepublican 說「Gates talks nonsense」，09:30 引用 @gailalfaratx 的資金流向圖說「The circle of graft」，09:52 引用 @FischerKing64 問蓋茲既然那麼有錢為何需要納稅人的錢；另轉推 @BasedMikeLee、@FischerKing64、@ALScyborg（引述 @MikeBenzCyber 稱 USAID 撥了約 1,737 億美元給 621 個蓋茲基金會受贈者或夥伴）。
-[馬斯克這則](https://x.com/elonmusk/status/2129732693239984165)、[引用 @gailalfaratx](https://x.com/elonmusk/status/2129750307793949058)、[引用 @FischerKing64](https://x.com/elonmusk/status/2129756004309200926)、[轉推 @BasedMikeLee](https://x.com/elonmusk/status/2129734175406358710)、[轉推 @FischerKing64](https://x.com/elonmusk/status/2129755696967176347)、[轉推 @ALScyborg](https://x.com/elonmusk/status/2129758568928707024)
+### 2026-12-08 08:43（台北）｜USAID 檔案遭法院封鎖
+馬斯克引用 @WesternLensman 說「他們在隱藏見不得人的活動」，引用 @MikeBenzCyber（法院封鎖所有新的 USAID 檔案，連沒有人名的文件也擋）說「Exactly」；09:21 再引用 @WesternLensman 第二則說「Correct」。
+[馬斯克這則](https://x.com/elonmusk/status/2130100895849574465)、[引用 @WesternLensman](https://x.com/WesternLensman/status/2130066394620592143)、[馬斯克「Exactly」](https://x.com/elonmusk/status/2130100945577230821)、[引用 @MikeBenzCyber](https://x.com/MikeBenzCyber/status/2130098574218137923)、[馬斯克「Correct」](https://x.com/elonmusk/status/2130110501992734882)
 
-### 2026-12-07 10:05（台北）｜DOGE 談「magic money computers」
-馬斯克引用 @KanekoaTheGreat 的訪談片段（他說有 14 或 15 台會直接撥款的「magic money computers」，最大的是 PAM，國會撥款代碼原本是選填），留言「Small, but important」。
-[馬斯克這則](https://x.com/elonmusk/status/2129759271063789624)、[引用 @KanekoaTheGreat](https://x.com/KanekoaTheGreat/status/2129758634855092569)
+### 2026-12-08 09:16（台北）｜紐約亞裔遇襲事件
+轉推 @visegrad24：一名女子因不滿亞裔上街抗議 Jacky Liang 遇害，轉而攻擊下東城美甲店的亞裔店主；09:22 回覆 @ABC（中國政府要求美方嚴懲在紐約地鐵毆死中國廚師的兇手）說「I agree」。
+[轉推 @visegrad24](https://x.com/elonmusk/status/2130109251259371538)、[回覆 @ABC](https://x.com/elonmusk/status/2130110655068066289)
 
-- 另有 4 則類似：[轉推 @cb_doge 談蓋茲與 Epstein 郵件](https://x.com/elonmusk/status/2129691517203685861)、[引用 @kane「275X is a big number」](https://x.com/elonmusk/status/2129704773683388520)、[轉推並回覆 @chamath](https://x.com/elonmusk/status/2129705208448012686)、[馬斯克原創「Yup」](https://x.com/elonmusk/status/2129738603026620554)
+- 另有 1 則類似：[轉推 @ABridgen 稱菁英已失去對主流媒體敘事的控制](https://x.com/elonmusk/status/2130109011189981257)
 
 ## 其他
 
-### 2026-12-07 09:19（台北）｜稱 PoE2 是史上最好的遊戲之一
-馬斯克引用 @pathofexile（Path of Exile 2 幾天後正式推出）說 PoE2 是史上最好的遊戲之一。
-[馬斯克這則](https://x.com/elonmusk/status/2129747607430009111)
+### 2026-12-08 09:19（台北）｜Neuralink 紀錄片與意念控制機械手臂
+轉推 @shivon 感謝 @LIFE 報導 Neuralink 受試者，以及 @LIFE 的兩集紀錄片〈The Merge〉本週三首播；09:22 引用 @neuralink 影片，說「只靠思考就能控制機械手臂」。
+[轉推 @shivon](https://x.com/elonmusk/status/2130110021279338778)、[轉推 @LIFE](https://x.com/elonmusk/status/2130110032834617370)、[馬斯克這則](https://x.com/elonmusk/status/2130110790514749931)、[引用 @neuralink](https://x.com/neuralink/status/2130056273714696468)
 
-- 另有 1 則類似：[轉推 @Teslarati 談 Lewis Hamilton](https://x.com/elonmusk/status/2129739652106215476)
+- 另有 2 則類似：[轉推 @jgebbia 😂](https://x.com/elonmusk/status/2130060511383568688)、[回覆 @growing_daniel 自嘲「那個 Elon 很難搞」](https://x.com/elonmusk/status/2130122440768733588)

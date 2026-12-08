@@ -1,62 +1,74 @@
-# 今日老馬｜2026-12-07 23:00–2026-12-08 05:00（台北）
+# 今日老馬｜2026-12-08 23:00–2026-12-09 05:00（台北）
 
-範圍：2026-12-07 23:00–2026-12-08 05:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 42 則
+範圍：2026-12-08 23:00–2026-12-09 05:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 27 則
 
 **今日重點**
-- 馬斯克說 Starlink 會讓 Cybercab 乘客到處都有高頻寬 WiFi，並引用 Robotaxi 擴大邁阿密服務。
-- Falcon 9 一級火箭第 9 次飛行後降落 LZ-4。
-- 轉推 Similarweb 數據：X 是全球前十大網站中 2026 年 11 月唯一流量成長者。
+- 馬斯克說 Tesla 與 SpaceX 各自朝每年 100GW 的太陽能產能建設，仍遠低於中國約 1500GW/年。
+- 馬斯克解釋「universal epic income」：超級智慧與機器人讓每個人都能過得比今天任何億萬富翁更好，這是 Grok 與 Optimus 的目標。
+- 說 FSD V15 將能以超越人類的安全性做到「送你到機場後自己回家停進車庫」。
 
 ## Tesla
 
-### 2026-12-08 03:11（台北）｜Robotaxi 擴大邁阿密服務；Starlink 給 Cybercab 乘客 WiFi
-馬斯克引用 @robotaxi（擴大邁阿密服務範圍）寫「Robotaxi Miami」；03:17 回覆 @BLKMDL3（在奧斯汀只用 Robotaxi 三天的心得）說 Starlink 會讓 Cybercab 乘客在任何地方都有超高頻寬 WiFi。
-[馬斯克這則](https://x.com/elonmusk/status/2130017394873840005)、[引用 @robotaxi](https://x.com/robotaxi/status/2130010287076180298)、[回覆 @BLKMDL3](https://x.com/elonmusk/status/2130018906727419936)
+### 2026-12-09 00:06（台北）｜Tesla 聖誕特別版軟體很好玩
+馬斯克發文：Tesla Christmas Special 軟體更新「很好玩」。03:35 轉推 @BLKMDL3 說新車主都覺得「早該買」。
+[馬斯克這則](https://x.com/elonmusk/status/2130333190682227171)、[轉推 @BLKMDL3](https://x.com/elonmusk/status/2130385747089957292)
+
+### 2026-12-09 01:27（台北）｜FSD V15 將能送機後自己回家停車
+@0xgaut 希望 Model Y 送他到機場後自己回家停進車庫，馬斯克回「It will」；對方說 FSD 其實已能做到只是沒開，馬斯克回：「我們對安全很偏執，但 FSD V15 將能以超越人類的安全性做到。」
+[回覆 @0xgaut 之一](https://x.com/elonmusk/status/2130353526320877857)、[回覆 @0xgaut 之二](https://x.com/elonmusk/status/2130353864545051050)
+
+### 2026-12-09 03:58（台北）｜建議等 FSD 大版本的第三個點版本
+回覆 @wholemars（FSD 15 比 14 有時更頓）：建議多數人等大版本到第三個重要點版本再用，「那時才真正出色」。
+[回覆 @wholemars](https://x.com/elonmusk/status/2130391638438736246)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-08 00:59（台北）｜Falcon 9 一級第 9 次飛行降落 LZ-4
-轉推 @SpaceX「Falcon 9 一級已降落 Landing Zone 4」，並引用同一則寫「這枚火箭的第 9 次飛行」。
-[轉推 @SpaceX](https://x.com/elonmusk/status/2129984145547768246)、[馬斯克這則](https://x.com/elonmusk/status/2129984226762056089)
+### 2026-12-09 03:37（台北）｜替孩子登記領 SpaceX 股票
+馬斯克引用 @MichaelDell（美國 17 歲以下合資格兒童都能免費成為 SpaceX 股東：SpaceX 送一股「預計很快」，馬斯克個人再送一股...），說「幫孩子登記，就能領 SpaceX 股票和像 Michael Dell 這類慷慨捐贈的其他福利。我們的目標是讓孩子在未來有一份。」
+[馬斯克這則](https://x.com/elonmusk/status/2130386278852198891)、[引用 @MichaelDell](https://x.com/MichaelDell/status/2130355739101180104)
 
 ## xAI／Grok
 
-### 2026-12-07 23:22（台北）｜「Grok Bot is great」
-馬斯克引用 @adeoressi（停用原本的 Hermes agent，15 分鐘把一切搬到 Grok Bot）說「Grok Bot is great」。03:15 回覆 @paulg（建議他轉推前先用自家 AI 查證）「Take this lesson yourself, buddy」。
-[馬斯克這則](https://x.com/elonmusk/status/2129959710019526757)、[引用 @adeoressi](https://x.com/adeoressi/status/2129810045152149540)、[回覆 @paulg](https://x.com/elonmusk/status/2130018257704739131)
+### 2026-12-09 00:15（台北）｜Grok Imagine 在 Vercel 排行登頂
+馬斯克引用 @cb_doge（Grok Imagine 在 Vercel AI Gateway 排行榜的影片生成數與請求數都排第一，領先 Seedance 2.5、Veo 3.1 等），說「Grok Imagine 正在起飛」。
+[馬斯克這則](https://x.com/elonmusk/status/2130335523961233497)、[引用 @cb_doge](https://x.com/cb_doge/status/2130296549888729148)
+
+### 2026-12-09 00:13（台北）｜轉推 Grok Bot 新用途
+轉推 @free_ai_guides（Grok Bot 能像時薪 100 美元的族譜專家追溯家族史，一位用戶追到 1823 年）；00:20 轉推 @bot 的 Pages 依留言修改功能。
+[轉推 @free_ai_guides](https://x.com/elonmusk/status/2130335022427107393)、[轉推 @bot](https://x.com/elonmusk/status/2130336644851171739)
 
 ## AI 與資料中心
 
-### 2026-12-08 01:32（台北）｜轉推 Vitalik 談 AI 數學
-轉推 @VitalikButerin：以次 n log n 乘法演算法為例，說 AI 數學跟人類一樣是組合幾百種已知的「樂高積木」，但人一次能記 5–9 個物件、AI 能記上千個。
-[轉推 @VitalikButerin](https://x.com/elonmusk/status/2129992474999546029)
+### 2026-12-09 00:01（台北）｜2015 年曾向歐巴馬要求設 AI 安全監管機構
+馬斯克引用 @ezraklein（歐巴馬回憶 2015 年與馬斯克談 AI 的會面），說他當年見歐巴馬，就是要求成立 AI 安全監管機構；02:17 轉推 @EvaFox 同主題；23:31 回覆 @yunta_tsai 說描述不了實際情況的名稱與縮寫「很蠢」。
+[馬斯克這則](https://x.com/elonmusk/status/2130332001689292905)、[引用 @ezraklein](https://x.com/ezraklein/status/2130317957096149020)、[轉推 @EvaFox](https://x.com/elonmusk/status/2130366045424910742)、[回覆 @yunta_tsai](https://x.com/elonmusk/status/2130324288817275120)
+
+### 2026-12-09 02:21（台北）｜轉推：SpaceXSI 資料中心出資孟菲斯修屋計畫
+轉推 @cb_doge：SpaceXSI 資料中心出資 200 萬美元的孟菲斯房屋修繕計畫，每戶最多 25,000 美元，4 天內超過 800 名居民申請。
+[轉推 @cb_doge](https://x.com/elonmusk/status/2130367125546295480)
+
+- 另有 2 則類似：[轉推 @sundarpichai Nano Banana 3](https://x.com/elonmusk/status/2130368718480052406)、[轉推 @satyanadella 談兩種前沿模型](https://x.com/elonmusk/status/2130368854308348218)
 
 ## 政治時事
 
-### 2026-12-08 00:18（台北）｜DOGE 與援外資金
-轉推 @cb_doge 片段（馬斯克說「DOGE 切斷非洲兒童食物錢」完全不實）；01:33 引用 @firesidealpha 片段（DOGE 只要求提供最終受款人聯絡方式）寫「Lazy fraudsters!」；01:58 轉推 @cb_doge 同主題片段；03:05 轉推 @cb_doge 片段（政府浪費與詐欺至少一到兩兆美元，約等於整個赤字）。
-[轉推 @cb_doge 談非洲](https://x.com/elonmusk/status/2129973749931758026)、[引用 @firesidealpha](https://x.com/elonmusk/status/2129992819083448719)、[轉推 @cb_doge 談受款人](https://x.com/elonmusk/status/2129999015294976258)、[轉推 @cb_doge 談兆元浪費](https://x.com/elonmusk/status/2130015868096761938)
+### 2026-12-08 23:32（台北）｜USAID 檔案持續發酵
+轉推 @mtaibbi 將提 FOIA 要求公開 USAID 檔案；00:15 轉推 @TheJadeWarwick、00:20 轉推 @MikeBenzCyber 批評以「人命風險」為由封鎖 USAID 檔案。
+[轉推 @mtaibbi](https://x.com/elonmusk/status/2130324537329770675)、[轉推 @TheJadeWarwick](https://x.com/elonmusk/status/2130335589429883275)、[轉推 @MikeBenzCyber](https://x.com/elonmusk/status/2130336733308858857)
 
-### 2026-12-08 01:02（台北）｜「我們活在官僚體制，不是民主」
-馬斯克引用 @cb_doge 片段寫「We live in a bureaucracy, not a democracy」；01:59 回覆 @scottmcnealy「真希望是寡頭政治，那都比官僚統治好」；01:00 引用 @FareedZakaria 談處理不平等寫「Well said」。
-[馬斯克這則](https://x.com/elonmusk/status/2129984789730177421)、[回覆 @scottmcnealy](https://x.com/elonmusk/status/2129999258031948117)、[引用 @FareedZakaria](https://x.com/elonmusk/status/2129984506786652504)
+### 2026-12-09 01:33（台北）｜「美國城市的亂象是選擇」
+轉推並回覆 @thatsKAIZEN（在東京或杜拜待幾天就知道美國城市的犯罪與髒亂不是必然，而是選擇）「💯」；04:00 回覆 @Alice_Weidel「恭喜！」。
+[轉推 @thatsKAIZEN](https://x.com/elonmusk/status/2130355037310210213)、[回覆 @thatsKAIZEN](https://x.com/elonmusk/status/2130355053286371340)、[回覆 @Alice_Weidel](https://x.com/elonmusk/status/2130392156548604152)
 
-### 2026-12-08 03:44（台北）｜呼籲各國退出歐洲人權公約
-馬斯克引用 @visegrad24（丹麥民主黨成為首個主張退出 ECHR 的丹麥既有政黨）說 ECHR 體系被濫用到災難程度，所有國家都應退出。
-[馬斯克這則](https://x.com/elonmusk/status/2130025618704421222)、[引用 @visegrad24](https://x.com/visegrad24/status/2130001098194727267)
-
-- 另有 21 則類似：多為轉推或一兩字回應，主題包括 7.3 億美元醫療詐欺案（[轉推 @WhiteHouse](https://x.com/elonmusk/status/2130003891542732878)、[轉推 @libsoftiktok](https://x.com/elonmusk/status/2130015300695507175)）、治安案件（[回覆 @EndWokeness](https://x.com/elonmusk/status/2130015964477448388)、[轉推 @ClownWorld](https://x.com/elonmusk/status/2130017026793972129)）、挪威移民（[回覆 @TRobinsonNewEra](https://x.com/elonmusk/status/2130000533075402867)）、Lewis Hamilton 財富（[引用 @Big_Picture_89](https://x.com/elonmusk/status/2130002262634434794)）、紐約稅負（[轉推 @Geiger_Capital](https://x.com/elonmusk/status/2130000501626560605)）、性別議題（[引用 @KonstantinKisin](https://x.com/elonmusk/status/2129954467730571467)）等
-
-## X 平台與資訊辨別
-
-### 2026-12-08 01:31（台北）｜X 是 11 月全球前十大唯一流量成長網站
-轉推並引用 @teslaownersSV 引述的 Similarweb 數據：2026 年 11 月 X 流量成長 1.53% 至 44.46 億次造訪，全球第六，其他前十大網站下滑 0.39%–3.45%。同時引用 @durov 嘲諷「獨立媒體」寫「True」。
-[轉推 @teslaownersSV](https://x.com/elonmusk/status/2129992227409805617)、[馬斯克這則](https://x.com/elonmusk/status/2129992308913225769)、[引用 @durov](https://x.com/elonmusk/status/2129992160548446663)
-
-- 另有 2 則類似：[轉推 @SteveKBark 整理時間軸](https://x.com/elonmusk/status/2130002442838475065)、[轉推並回覆 @Asmongold 社群還有沒有效](https://x.com/elonmusk/status/2130036478432395762)
+- 另有 1 則類似：[轉推 @VigilantFox 談共產主義](https://x.com/elonmusk/status/2130335814643061071)
 
 ## 其他
 
-### 2026-12-08 03:42（台北）｜迷因與遊戲
-馬斯克引用 @ybhrdwj 的 AI 大佬惡搞歌影片寫「We're so BACK!! 🤣🤣」，01:27 引用 @PsyopAnime 寫「Good one」，01:32 回覆 @Mekuna 談 PoE2「Yeah」。
-[馬斯克這則](https://x.com/elonmusk/status/2130025175446159395)、[引用 @PsyopAnime](https://x.com/elonmusk/status/2129991219065352367)、[回覆 @Mekuna](https://x.com/elonmusk/status/2129992529244205269)
+### 2026-12-09 03:40（台北）｜太陽能：Tesla、SpaceX 各朝 100GW/年產能
+馬斯克引用 @XFreeze（2026 年前 9 個月中國新增太陽能裝置容量近美國 5 倍），說「中國真的很厲害！美國在很多方面都要加把勁，太陽能尤其關鍵。Tesla 和 SpaceX 各自朝每年 100GW 的產能建設，仍遠低於中國約 1500GW/年，但是...」
+[馬斯克這則](https://x.com/elonmusk/status/2130387112579182788)、[引用 @XFreeze](https://x.com/XFreeze/status/2130335111786930595)
+
+### 2026-12-09 03:56（台北）｜「universal epic income」的意思
+馬斯克發文：他說超級智慧與機器人帶來 universal epic income，意思是每個人都能過得比今天任何億萬富翁更好；「這就是我們做 Grok 與 Optimus 的目標：打造你會喜愛的未來」。
+[馬斯克這則](https://x.com/elonmusk/status/2130391088187982112)
+
+- 另有 3 則類似：[回覆 @Mekuna 「Now do hardcore」](https://x.com/elonmusk/status/2130357636436746426)、[續回 @Mekuna](https://x.com/elonmusk/status/2130357912383959339)、[轉推 @XFreeze 談億萬富翁捐款](https://x.com/elonmusk/status/2130385870029201891)

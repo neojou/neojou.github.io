@@ -1,54 +1,70 @@
-# X 財經日報 昨日 18:00–24:00（2026-12-07）
+# X 財經日報 昨日 18:00–24:00（2026-12-08）
 
-時間範圍：2026-12-07 18:00–24:00（台北時間，半開區間）
+時間範圍：2026-12-08 18:00–24:00（台北時間，半開區間）
 來源帳號：後藤達也 @goto_finance、日本経済新聞 @nikkei、ブルームバーグニュース @BloombergJapan、Emin Yurumazu @yurumazu、シカウチ @fx_musashi、にこそく @nicosokufx、Julia Love @byJuliaLove、Davey Alba @daveyalba、Nick Timiraos @NickTimiraos、Forbes JAPAN @forbesjapan（原創與引用，不含回覆與純轉發）。
-本時段共 44 則。
+本時段共 49 則。
 
 ## 1. 美元日圓利率匯率相關
 
-- Bloomberg：摩根士丹利稱本週 FOMC 將成新的多頭材料，年底前行情看漲；Nick Timiraos：Warsh 上任六個月夾在他想要的 Fed 與實際的 Fed 之間，Logan 稱「至少再升息兩次」、Waller 提到若 1 月前無訊號可能升息 50 個基點，週三官員不僅表決是否升息，也表決如何說明下一步（[@BloombergJapan 18:45](https://x.com/BloombergJapan/status/2129889950195646563)；[@NickTimiraos 19:23](https://x.com/NickTimiraos/status/2129899670260383861)）
+- Bloomberg：日圓兌美元在 160 圓台前段，介入警戒根深且 FOMC 前調整，債券看漲；Nick Timiraos：Fed 預計週三升息，華爾街將細看利率預測點陣圖（明年至少再升息兩次或三次的官員人數），並聽聲明或記者會是否暗示 1 月升息；Bloomberg：美國升息會否再現股價急跌，情勢與 2018 年極為相似，差別在景氣底子較穩（[@BloombergJapan 19:15](https://x.com/BloombergJapan/status/2130260007274848461)；[@NickTimiraos 20:06](https://x.com/NickTimiraos/status/2130272807917347021)；[@BloombergJapan 23:15](https://x.com/BloombergJapan/status/2130320271928176989)）
+
+## 2. 資產價格與市場情緒
+
+- 日經：比特幣有跌破底部風險，帳面虧損 320 億美元，持有企業態度轉變（[@nikkei 18:23](https://x.com/nikkei/status/2130246865786433881)）
+
+## 3. 日本總體金融
+
+- Bloomberg：高市首相指示片山財務相在明年春天前擬定活化公司債市場的計畫（[@BloombergJapan 19:30](https://x.com/BloombergJapan/status/2130263786040807906)）
+
+## 4. 日銀與日本政策
+
+- 後藤達也引用節目預告：20:00 起播出與日銀前總裁黑田東彥的 ReHacQ 對談，內容包括突然被安倍任命、十年任期的脫離通縮、異次元金融緩和的真心話（[@goto_finance 18:42](https://x.com/goto_finance/status/2130251573901291816)）
 
 ## 6. 美股 SpaceX
 
-- SpaceX 與 Tesla 合併協議破局：Bloomberg、日經：雙方因條件談不攏而中止經營統合協議；yurumazu 引用路透報導並質疑「馬斯克是在和自己協議嗎」；nicosokufx：Tesla 盤後 -8.4%、SpaceX +0.9%，Tesla 特別委員會解散；日經：美國 Tesla 股一度跌 13%、SpaceX 跌 4%，市場嫌棄統合告吹（[@BloombergJapan 20:00](https://x.com/BloombergJapan/status/2129908834437042606)；[@nikkei 20:25](https://x.com/nikkei/status/2129915278356025674)；[@yurumazu 21:11](https://x.com/yurumazu/status/2129926885681590470)；[@nicosokufx 22:16](https://x.com/nicosokufx/status/2129943221702902107)；[@nikkei 23:29](https://x.com/nikkei/status/2129961584042615264)）
+- 日經：董事會對馬斯克帝國喊停，SpaceX 與 Tesla 統合破局原因；Tesla 股上漲而 SpaceX 股跌 1 成，仰賴馬斯克構想力、未展現綜效，若強行推進有股東訴訟風險（[@nikkei 18:31](https://x.com/nikkei/status/2130248880402977266)）
 
 ## 12. 其他 AI 相關財經新聞
 
-- 輝達：Bloomberg：黃仁勳與商務部長 Lutnick 是政府主要窗口（議會證詞）；nicosokufx：盤後半導體股續賣，SMH -2.3%、DRAM -3.7%、NVDA -4.1%（內部統制疑慮）；nicosokufx：輝達盤後 -5.5%，司法部與 FBI 新調查報導、花旗目標價由 240 美元降至 190 美元、季度報告延後與內部統制重大缺失、AI 晶片出口管制加強疑慮，本週 12 月 9 日為季度報告期限；nicosokufx 引用該則：若輝達跌破，日本也可能跟跌，自 12/7 回升高點約跌 23%（[@BloombergJapan 18:15](https://x.com/BloombergJapan/status/2129882407486591058)；[@nicosokufx 19:50](https://x.com/nicosokufx/status/2129906392169644368)；[@nicosokufx 21:35](https://x.com/nicosokufx/status/2129932775012585598)；[@nicosokufx 21:50](https://x.com/nicosokufx/status/2129936565665407361)）
-- Bloomberg：Jane Street 對 AI 雲端大廠 CoreWeave 追加出資 30 億美元；Bloomberg：高盛股票策略師稱超大規模雲端業者是「防禦型」投資標的（[@BloombergJapan 22:15](https://x.com/BloombergJapan/status/2129942803731935293)；[@BloombergJapan 23:15](https://x.com/BloombergJapan/status/2129957905151541532)）
+- Bloomberg：JPMorgan 將韓國股目標水準下修 42%，因 AI 投資疑慮轉變態度，KOSPI 預估 7200；Bloomberg：美股 23 小時交易獲亞洲投資人好評，第 2 天仍由 AI 相關股帶動成交；nicosokufx：盤前 AI、半導體回補持續、幾乎全面上漲，那斯達克期貨 +0.6%、SMH +1.8%、NVDA +1.8% 但前景不明；Bloomberg：市場出現察覺 AI 熱潮高峰的跡象，美銀建議防禦股；日經：NY 道瓊以反彈開出，AI 相關一角有買盤，NVIDIA 股持平（[@BloombergJapan 18:15](https://x.com/BloombergJapan/status/2130244890114109937)；[@BloombergJapan 18:30](https://x.com/BloombergJapan/status/2130248668259250301)；[@nicosokufx 19:38](https://x.com/nicosokufx/status/2130265756751605896)；[@BloombergJapan 21:00](https://x.com/BloombergJapan/status/2130286293347164243)；[@nikkei 23:31](https://x.com/nikkei/status/2130324376906084793)）
 
 ## 13. 其他 AI 相關科技新聞
 
-- 日經：LINE 在 SNS 正式導入 AI 代理人，與美國科技業爭奪「入口」；Forbes JAPAN：潛在顧客會向 AI 詢問「你」，優化回答的 5 個方法（[@nikkei 18:07](https://x.com/nikkei/status/2129880549405720894)；[@forbesjapan 22:12](https://x.com/forbesjapan/status/2129942164096647437)）
+- 日經社論：威脅網路的 AI，官民應加快轉向次世代加密；Bloomberg：微軟要求限制 AI 的危險用途，限制使用破解加密的技術；Bloomberg：AI 會否左右選民判斷，法國總統馬克宏在明年春天總統大選前示警（[@nikkei 18:27](https://x.com/nikkei/status/2130247872419418348)；[@BloombergJapan 22:15](https://x.com/BloombergJapan/status/2130305247029391402)；[@BloombergJapan 22:45](https://x.com/BloombergJapan/status/2130312711326106047)）
 
-## 未列入主題（29 則）
+## 未列入主題（34 則）
 
-- 18:00 @BloombergJapan：Bloomberg：美國拒絕日本在國內增產愛國者飛彈的請求，優先自國生產與庫存（[原文](https://x.com/BloombergJapan/status/2129878627307196904)）
-- 18:07 @nikkei：日經：麻生混凝土的不正混凝土用於福岡縣市 18 件工程，含中小學（[原文](https://x.com/nikkei/status/2129880427062001877)）
-- 18:15 @nikkei：日經：高齡者醫療，政府與執政黨研擬擴大 3 成負擔對象、下修年收基準（[原文](https://x.com/nikkei/status/2129882562780688809)）
-- 18:15 @nikkei：日經：所得連動給付「年收上限 480 萬日圓」，對象 3400 萬人，首相表明（[原文](https://x.com/nikkei/status/2129882564168921196)）
-- 18:35 @nikkei：日經社論：日本版 DBS，多層次保護兒童（[原文](https://x.com/nikkei/status/2129887601091838339)）
-- 18:35 @nikkei：日經：丸紅自巴布亞紐幾內亞長期採購 LNG，年 90 萬噸供應日本（[原文](https://x.com/nikkei/status/2129887602467553654)）
-- 18:37 @nikkei：日經社論：JR 赤字地方路線，地方政府應深化守護地方交通的討論（[原文](https://x.com/nikkei/status/2129888100482474413)）
-- 18:37 @nikkei：日經：SNS 誹謗對策，不配合法院提供命令者可處罰鍰（總務省案）（[原文](https://x.com/nikkei/status/2129888101581426874)）
-- 18:49 @nikkei：日經：美股 23 小時交易開始，Anthropic 與半導體 ETF 買賣活躍（[原文](https://x.com/nikkei/status/2129891119181787490)）
-- 18:53 @nikkei：日經：以色列在野主導新政權將付信任投票，尼坦雅胡去留受關注（[原文](https://x.com/nikkei/status/2129892126058074417)）
-- 18:53 @nikkei：日經：支援發行外食折扣券，首相表明對農家給付銷售額的 5.4%（[原文](https://x.com/nikkei/status/2129892128020898252)）
-- 18:57 @nikkei：日經：消費減稅結束後給付達 2 兆日圓台，公明與國民民主稱「稅痛感升高」（[原文](https://x.com/nikkei/status/2129893133244588498)）
-- 19:00 @BloombergJapan：Bloomberg：歐盟擬提出減少對中依賴的新通商防衛措施，也考慮「緊急停止開關」（[原文](https://x.com/BloombergJapan/status/2129893780153122912)）
-- 19:02 @nikkei：日經：御手洗糰子的原點是否為京都下鴨神社（[原文](https://x.com/nikkei/status/2129894189361934704)）
-- 19:49 @nikkei：日經：諾貝爾獎得主談「化學家能做出有趣物質」（[原文](https://x.com/nikkei/status/2129906219179540707)）
-- 19:59 @nikkei：日經：國際刑事法院決議設置與非締約國的談判團，目標解除美國制裁（[原文](https://x.com/nikkei/status/2129908735367631350)）
-- 19:59 @nikkei：日經：西武 HD 會員網站個資外洩，姓名住址等約 286 萬人（[原文](https://x.com/nikkei/status/2129908736802136189)）
-- 19:59 @nikkei：日經：中共由張國清副首相出任上海一把手，前任因違紀疑慮被調查（[原文](https://x.com/nikkei/status/2129908737871696318)）
-- 20:01 @nikkei：日經：中野站南北通道與橋上站房，「Atre 中野」也將開業（[原文](https://x.com/nikkei/status/2129909245243949543)）
-- 20:43 @nikkei：日經：生產費用歸零新制度，醫療機構收入單價約 55 萬日圓（厚勞省案）（[原文](https://x.com/nikkei/status/2129919810406338582)）
-- 20:45 @BloombergJapan：Bloomberg：角屋製油 TOB，三菱商事與三井物產支持對抗陣營，爭奪戰升溫（[原文](https://x.com/BloombergJapan/status/2129920154284745034)）
-- 20:49 @nikkei：日經：山田電機將恢復手機金牌會員，雖有不當存取但無資訊外洩（[原文](https://x.com/nikkei/status/2129921318015422596)）
-- 21:00 @BloombergJapan：Bloomberg：ECB 納格爾稱下週即使升息也「不足為奇」（[原文](https://x.com/BloombergJapan/status/2129923963488743492)）
-- 21:55 @nikkei：日經：經營者保險「節稅」問題浮現，大都會人壽與蘇黎世採取對策（[原文](https://x.com/nikkei/status/2129937927727665354)）
-- 22:34 @nicosokufx：nicosokufx：Bernstein 宣告記憶體市場見頂，DRAM -8%，未來 6–12 個月內見頂、至 2028 年正常化（[原文](https://x.com/nicosokufx/status/2129947693304992126)）
-- 23:26 @nicosokufx：nicosokufx：引用 Bernstein 記憶體見頂報告，Kioxia 目標價由 16,333 日圓降至 8,300 日圓（約 -49%），維持弱勢評等（[原文](https://x.com/nicosokufx/status/2129960757291065516)）
-- 23:29 @nikkei：日經：經營者保險「節稅」問題浮現，大都會人壽與蘇黎世採取對策（另一則）（[原文](https://x.com/nikkei/status/2129961585485439254)）
-- 23:37 @nikkei：日經：《突然身體不舒服》入圍美國金球獎，哥吉拉也入選（[原文](https://x.com/nikkei/status/2129963597061029941)）
-- 23:43 @nikkei：日經：NY 道瓊開盤漲跌互見，消費相關受買，那斯達克續跌（[原文](https://x.com/nikkei/status/2129965106964382166)）
+- 18:00 @BloombergJapan：Bloomberg：ECB 首席經濟學家稱若 12 月決定升息，將採取符合情勢的對應（[原文](https://x.com/BloombergJapan/status/2130241110492459307)）
+- 18:01 @nikkei：日經：公立高中在高中無償化元年摸索「被選擇的學校」，埼玉名門熊谷高校與熊谷女子高校統合案引發波瀾（[原文](https://x.com/nikkei/status/2130241329116385768)）
+- 18:05 @nikkei：日經：自民黨在眾院選後的知事、市區長選舉敗選 3 成，多於上次統一地方選前（[原文](https://x.com/nikkei/status/2130242336063971752)）
+- 18:23 @nikkei：日經：亞瑟士與豐田紡織合作，用預定廢棄的車用座椅材做工作鞋（[原文](https://x.com/nikkei/status/2130246867120173503)）
+- 18:25 @nikkei：日經社論：漁獲不振，應用數據推動智慧化（[原文](https://x.com/nikkei/status/2130247369677472040)）
+- 18:41 @nikkei：日經：先行給付支援金，年收 112 萬日圓也可領 2.5 萬日圓，為因應年收之牆而加給（[原文](https://x.com/nikkei/status/2130251396117049629)）
+- 18:45 @nikkei：日經特報：企業事業出售利益的課稅可遞延 80%，政府與執政黨以成長投資為條件（[原文](https://x.com/nikkei/status/2130252401953079648)）
+- 18:45 @BloombergJapan：Bloomberg：澳洲逮捕一名涉嫌為中國情報機關蒐集資訊的男子，對象包括香港民主活動人士與要人（[原文](https://x.com/BloombergJapan/status/2130252448027582904)）
+- 18:53 @nikkei：日經：白菜、萵苣零售價較平年高 1 至 2 成，農水省調查（[原文](https://x.com/nikkei/status/2130254415508431009)）
+- 18:53 @nikkei：日經：目標讓無法轉嫁價格的中小企業「歸零」，檢討支援架構與成長戰略計畫（[原文](https://x.com/nikkei/status/2130254416687034654)）
+- 18:53 @nikkei：日經：LINE Yahoo 推出地圖新 App，主打與文章、SNS 連動介紹相關資訊（[原文](https://x.com/nikkei/status/2130254417676878064)）
+- 19:00 @BloombergJapan：Bloomberg：法國債今年在主要國家中跌幅最大，總統大選前明年也不透明（[原文](https://x.com/BloombergJapan/status/2130256228366397639)）
+- 19:01 @nikkei：日經：掌心大小迷你書熱潮，96 頁本格推理（[原文](https://x.com/nikkei/status/2130256447690666366)）
+- 19:25 @nikkei：日經：三得利威士忌 8 年來新品牌，鎖定 30 多歲一人飲酒需求（[原文](https://x.com/nikkei/status/2130262468228268530)）
+- 19:39 @nikkei：日經：消費稅減稅下支援發行外食 7% 折價券，每店補助 30 萬日圓（[原文](https://x.com/nikkei/status/2130265992055996503)）
+- 19:45 @BloombergJapan：Bloomberg：伊朗為節約燃料宣布國民假日，美國海上封鎖影響嚴重（[原文](https://x.com/BloombergJapan/status/2130267565041611112)）
+- 20:01 @nikkei：日經：中國首次展示機器人士兵並示範匍匐前進，想定用於爆炸物處理等（[原文](https://x.com/nikkei/status/2130271558006378560)）
+- 20:01 @nikkei：日經：軟銀高速大容量通信「5G SA」全國覆蓋率達 9 成（[原文](https://x.com/nikkei/status/2130271559252062579)）
+- 20:11 @nikkei：日經：新「大阪 Marubiru」進駐 Park Hyatt，梅田南方與東方有高級飯店（[原文](https://x.com/nikkei/status/2130274045295731175)）
+- 20:15 @BloombergJapan：Bloomberg：德國極右政黨 AfD 首次在州層級掌政，獲選東部州首相（[原文](https://x.com/BloombergJapan/status/2130274957540180016)）
+- 20:33 @nikkei：日經：諾貝爾獎得主硤合憲三向年輕人加油，紀念演講「挑戰謎題」（[原文](https://x.com/nikkei/status/2130279581911245089)）
+- 20:41 @nikkei：日經：小學生 8 成感受到漲價、「不去零食賣場」，Benesse 調查（[原文](https://x.com/nikkei/status/2130281594694811961)）
+- 20:51 @nikkei：日經：德國出現戰後首位極右州首相，AfD 為第一大黨的東部州（[原文](https://x.com/nikkei/status/2130284111054942369)）
+- 21:01 @nikkei：日經：手部粗糙等皮膚問題，原因可能是牙周病或蛀牙（[原文](https://x.com/nikkei/status/2130286630497825126)）
+- 21:17 @nikkei：日經：JR 東日本新夜行特急 2027 年 4 月開始運行，品川—青森 3 萬 1000 日圓（[原文](https://x.com/nikkei/status/2130290654810902603)）
+- 21:45 @BloombergJapan：Bloomberg：美國民主黨眾議員 Ocasio-Cortez 有意參選 2028 年參院選舉（[原文](https://x.com/BloombergJapan/status/2130297618160898419)）
+- 22:00 @BloombergJapan：Bloomberg：美國 10 月貿易逆差擴大至 1203 億美元，資本財進口持續急增（[原文](https://x.com/BloombergJapan/status/2130301468028670020)）
+- 22:05 @nikkei：日經：報紙電視欄配送困難，系統故障，可能是勒索攻擊（[原文](https://x.com/nikkei/status/2130302733773078804)）
+- 22:25 @nikkei：日經：川普稱「若政府關門就停止安保支援」，並提到日韓，向在野黨施壓（[原文](https://x.com/nikkei/status/2130307767193743771)）
+- 22:53 @nikkei：日經：俄羅斯法院駁回北海道新聞記者的異議申訴，維持羈押（[原文](https://x.com/nikkei/status/2130314814358458840)）
+- 23:13 @nikkei：日經：皇后生日感想全文，對災區復原盡力者「深感敬佩」（[原文](https://x.com/nikkei/status/2130319846973817237)）
+- 23:30 @BloombergJapan：Bloomberg：紐約市長 Mamdani 提出針對華爾街與富裕層、每年逾 80 億美元的增稅案（[原文](https://x.com/BloombergJapan/status/2130324072194085304)）
+- 23:45 @BloombergJapan：Bloomberg：貝森特財長警告加強對伊朗制裁，若攻擊將「毀滅性報復」（[原文](https://x.com/BloombergJapan/status/2130327850771165648)）
+- 23:51 @nikkei：日經：Porsche 次世代跑車試作「Mission S」亞洲首次公開（[原文](https://x.com/nikkei/status/2130329409823420916)）
