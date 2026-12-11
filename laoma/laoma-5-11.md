@@ -1,37 +1,29 @@
-# 今日老馬｜2026-12-09 05:00–11:00（台北）
+# 今日老馬｜2026-12-10 05:00–11:00（台北）
 
-範圍：2026-12-09 05:00–11:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 6 則
+範圍：2026-12-10 05:00–11:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）、@SpaceXSI 原創；@bot、@grok 本時段無原創貼文｜本時段 5 則
 
 **今日重點**
-- 轉推 Shaun Maguire 稱 Tesla FSD「已超越人類」、數月未介入。
-- 轉推 SpaceX 財務長 Bret Johnsen 在 Wells Fargo TMT Summit 2026 的完整訪談。
-
-## Tesla
-
-### 2026-12-09 09:30（台北）｜轉推：Shaun Maguire 稱 Tesla FSD 已超越人類
-轉推他人貼文：Shaun Maguire 說「Tesla FSD 現在已超越人類，而大家還沒意識到」，他每天用 FSD 開約 60 英里，好幾個月沒有介入。
-[轉推原帖](https://x.com/elonmusk/status/2130475067373174893)
+- @SpaceXSI 發布委託 Forrester 做的 TEI 研究：agentic coding 三年 ROI 405%。
+- 馬斯克轉推並回應加州 Medicaid 自閉症服務詐領 1,200 萬美元的調查報導。
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-09 10:06（台北）｜轉推：SpaceX 財務長 Bret Johnsen 完整訪談
-轉推他人整理的 SpaceX CFO Bret Johnsen 在 Wells Fargo TMT Summit 2026 的完整訪談章節：上市公司生活、與 Tesla 合併談判結束、Starship 回收與重飛、五座發射塔、Starbase Louisiana 與 10,000 次發射、Grok Bot 與 Grok Build、軌道資料中心、明年 10 GW 算力、算力需求與定價、Starlink V3、Starlink 美國無線網路、實體 AI 與機器人等。貼文只列章節，未附各段內容。
-[轉推原帖](https://x.com/elonmusk/status/2130484137098448946)
+### 2026-12-10 05:39（台北）｜@SpaceXSI：Forrester TEI 研究稱 agentic coding 三年 ROI 405%
+@SpaceXSI 原創貼文（非馬斯克）：在整個軟體開發生命週期導入 agentic coding 的公司獲益最高；由 SpaceXSI 委託的 Forrester Consulting TEI 研究顯示三年 ROI 405%、回收期不到 6 個月，以及 30% 的生產力...
+[@SpaceXSI 這則](https://x.com/SpaceXSI/status/2130779503739985970)
 
-## AI 與資料中心
+## 政治時事
 
-### 2026-12-09 10:09（台北）｜轉推：AI 寫程式一年來的進步
-轉推他人貼文：一年前叫 AI 修 bug 會多出三個新 bug；這週有人看著 Gemini 4 Neon 刪掉一半程式碼還讓它變快，「還在引用 2024 年論點的人不知道這些模型現在能做什麼」。
-[轉推原帖](https://x.com/elonmusk/status/2130484944023752749)
+### 2026-12-10 06:11（台北）｜轉推：加州女子涉詐領 Medicaid 自閉症服務 1,200 萬美元
+轉推他人（@christopherrufo）的獨家報導：加州一名女子向 Medicaid 申報 1,200 萬美元自閉症服務費，買了四棟房、十台水上摩托車、一輛勞斯萊斯 Ghost 和一艘遊艇；調查發現沒有辦公室、沒有醫療資格，專家認為具備詐欺的所有警訊。馬斯克另回覆該帖只寫「!」。
+[轉推 @christopherrufo](https://x.com/elonmusk/status/2130787475132162346)｜[馬斯克回覆](https://x.com/elonmusk/status/2130787489019502841)
 
 ## 其他
 
-### 2026-12-09 07:52（台北）｜Neuralink：參與者用意念控制機械手臂自己吃感恩節大餐
-馬斯克引用一則 Neuralink 貼文，只寫「Neuralink」。原帖說參與者 Billy 用意念控制機械手臂，「這是九年來第一個我能自己吃飯的感恩節，我媽也能坐在我旁邊吃她自己的飯，而不是餵我...」
-[馬斯克這則](https://x.com/elonmusk/status/2130450595979080047)、[引用原帖](https://x.com/i/status/2130438418547068966)
+### 2026-12-10 06:11（台北）｜回覆：Diablo 4 頂級配裝靠傷害計算漏洞
+馬斯克回覆 @rob2628：「Rob 的評估很公允」。Rob 原帖（別人的貼文）說 Diablo 4 多數頂級配裝依賴 double dipping、snapshot 與傷害計算 bug，新職業推出時尤其如此，玩家只是照排行榜抄配裝，希望 Diablo 5 能改善。
+[馬斯克這則](https://x.com/elonmusk/status/2130787388985393286)｜[Rob 原帖](https://x.com/i/status/2130769390991757786)
 
-### 2026-12-09 08:28（台北）｜遊戲：稱讚《流亡黯道 2》
-回覆 @ScreamheartTV 推廣 #PathOfExile2 的影片：「這真是很棒的遊戲」。
-[回覆 @ScreamheartTV](https://x.com/elonmusk/status/2130459419851059582)
-
-另有 1 則類似：回覆 @kimbal（Nova Sky Story 為古根漢阿布達比開幕表演）說「Cool」，[回覆 @kimbal](https://x.com/elonmusk/status/2130470744878719300)。
+### 2026-12-10 06:17（台北）｜轉推：Neuralink 紀錄片 vs. 對富人課稅
+轉推他人貼文：「看看這部關於 Elon 的 Neuralink 工作的紀錄片，再拿來和 Commie Madani 的向富人課稅批鬥大會比較...」
+[轉推原帖](https://x.com/elonmusk/status/2130788938759757941)
