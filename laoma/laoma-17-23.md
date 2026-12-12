@@ -1,51 +1,40 @@
-# 今日老馬｜2026-12-10 17:00–23:00（台北）
+# 今日老馬｜2026-12-11 17:00–23:00（台北）
 
-範圍：2026-12-10 17:00–23:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 13 則
+範圍：2026-12-11 17:00–23:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 14 則（全為轉推）
 
 **今日重點**
-- 轉推：德國交通部長稱歐洲有望在幾天內批准 Tesla FSD，貼文說歐盟預計 12 月 15 日表決（推測：尚非官方確認）。
-- 引用：馬斯克說 FSD 讓你抵達目的地時沒有駕駛疲勞，「這是大事」。
+- 轉推：LC-39A 已準備好迎接第一具在佛州的 Starship Booster。
+- 轉推 @SpaceX：Falcon 9 發射 NRO 的 NROL-53 任務，一節在 LZ-4 降落。
+- 持續轉推 SpaceX 股票撥入兒童帳戶（Invest America Act）。
 
-## Tesla
+## SpaceX／Starship／Starlink
 
-### 2026-12-10 17:11（台北）｜轉推：德國交通部長看好歐洲近日批准 FSD
-轉推 @SawyerMerritt 的貼文：德國交通部長 Steffen Bilger 說「很有機會」在部長框架內達成歐洲共識，技術層面正在討論，「幾天內」會做決定；貼文稱歐盟各國預計 12 月 15 日表決 FSD（歐洲名稱 Tesla Assisted Driving）。馬斯克回覆「非常感謝」。
-[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2130953544908042298)｜[馬斯克回覆](https://x.com/elonmusk/status/2130953572233920992)
+### 2026-12-11 21:06（台北）｜LC-39A 準備迎接佛州首具 Starship Booster
+轉推他人長文（作者自述曾在 NASA 做太空梭、後參與 SpaceX 改建 39A）：39A 現在已準備好接收第一具在佛州的 Starship Booster，「Starship 要帶人類前往月球與火星」。
+[轉推原帖](https://x.com/elonmusk/status/2131375015480438973)
 
-### 2026-12-10 17:35（台北）｜引用：FSD 讓人沒有駕駛疲勞
-馬斯克引用一位車主說開 FSD 後身體緊繃大幅減少的貼文，寫：「Tesla FSD 讓你抵達目的地時沒有駕駛疲勞，這是大事。」另轉推他人貼文稱 FSD v15「能力驚人」，目前稍微謹慎，但做出像人一樣的決定。
-[馬斯克這則](https://x.com/elonmusk/status/2130959696656031982)｜[轉推 FSD v15 心得](https://x.com/elonmusk/status/2130955898852155498)
+### 2026-12-11 21:09（台北）｜Falcon 9 NROL-53 發射與 LZ-4 降落
+轉推 @SpaceX：Falcon 9 從加州發射 @NRO_gov 的 NROL-53 任務前不到一小時、天氣良好；22:15 轉推 @SpaceX「Falcon 9 一節降落 LZ-4」。
+[轉推 @SpaceX 發射](https://x.com/elonmusk/status/2131375921688891418)｜[轉推 @SpaceX 降落](https://x.com/elonmusk/status/2131392391772778851)
 
-### 2026-12-10 17:38（台北）｜引用：Robotaxi 夜間避開黑貓
-馬斯克引用「夜裡救下黑貓」的影片貼文，寫：「我們下了很大功夫確保 Robotaxi 不會輾過你的寵物。」
-[馬斯克這則](https://x.com/elonmusk/status/2130960295254450378)
+### 2026-12-11 21:10（台北）｜亞利桑那支持、Starlink 機場廣告、兒童持股
+轉推 @cb_doge 剪輯的亞利桑那當地人支持 SpaceX 影片；轉推 United Airlines 在芝加哥機場的 Starlink 廣告（「Flights with Starlink this way」）與其回覆；21:37 轉推 @altcap「Invest America Act，每個孩子都是股東，Day 1」；22:15 再轉推 @Gwynne_Shotwell 的股票撥出貼文。
+[轉推 @cb_doge](https://x.com/elonmusk/status/2131375976403685536)｜[轉推 Starlink 廣告](https://x.com/elonmusk/status/2131376364137636235)｜[轉推回覆](https://x.com/elonmusk/status/2131376388431298663)｜[轉推 @altcap](https://x.com/elonmusk/status/2131382897839952158)｜[轉推 @Gwynne_Shotwell](https://x.com/elonmusk/status/2131392515043459334)
+
+## AI 與資料中心
+
+### 2026-12-11 20:41（台北）｜Midjourney V9
+轉推 @midjourney：推出 V9 圖像模型，含即時預覽、4K 放大、新編輯模型、排版與「thinking mode」。
+[轉推 @midjourney](https://x.com/elonmusk/status/2131368896103936320)
 
 ## 政治時事
 
-### 2026-12-10 17:32（台北）｜引用：下令封鎖 USAID 檔案的法官也是 FISA 法官
-馬斯克引用他人貼文，只回「🤔」。原帖說全美只有 11 位 FISA 法院法官能授權 CIA 監聽，其中一位就是剛下令封鎖「USAID Files」的法官。
-[馬斯克這則](https://x.com/elonmusk/status/2130958776899698881)
-
-### 2026-12-10 17:34（台北）｜引用：集體訴訟成了左派的募款工具
-馬斯克引用他人貼文，寫「True」。原帖說集體訴訟成了左派的募款工具，舉近期 6,200 萬美元 Google 和解為例，稱受害者一毛沒拿到，數百萬美元流向左派團體...
-[馬斯克這則](https://x.com/elonmusk/status/2130959325086785944)
-
-### 2026-12-10 17:36（台北）｜轉推：抨擊前國土安全部長 Mayorkas
-轉推他人貼文：稱前 DHS 部長 Alejandro Mayorkas 是「美國史上最邪惡的人之一」，要為數百萬非法移民負責，並批評他支持會把「抓了就放」入法的兩黨邊境法案。
-[轉推原帖](https://x.com/elonmusk/status/2130959905528189416)
+### 2026-12-11 21:08（台北）｜轉推：媒體與種族暴力、USAID 研究、BBC
+轉推他人貼文，稱媒體多年隱瞞「黑人暴力」（他人說法與數字，未查證）；21:13 轉推稱某則非同儕審查「研究」作者 Dean Karlan 是拜登任命、USAID 前首席經濟學家；22:16 轉推批評 BBC 內部「woke 第五縱隊」的貼文。
+[轉推 媒體帖](https://x.com/elonmusk/status/2131375569564586046)｜[轉推 USAID 帖](https://x.com/elonmusk/status/2131376787888234907)｜[轉推 BBC 帖](https://x.com/elonmusk/status/2131392695301972321)
 
 ## 其他
 
-### 2026-12-10 17:24（台北）｜轉推：自稱 Blizzard 離職員工的長文
-轉推他人長文：作者說今天是在 Blizzard 的最後一天，批評公司在 Morhaime 與 Kotick 之後「忘了怎麼做遊戲」，把心力放在 ESG、DEI 與人權運動評分，例如角色創建拿掉男女改成「Body Type 1」，並諷刺自己等到最後一批 Microsoft RSU 歸屬後才發聲。
-[轉推原帖](https://x.com/elonmusk/status/2130956800359108728)
-
-### 2026-12-10 17:22（台北）｜回覆：五到七千年前男性遺傳多樣性驟減
-馬斯克回覆 @robkhenderson：「沒多少男人能把基因傳到下一代」。原帖引述 Quillette 文章：五千到七千年前，從非洲到歐洲到東亞男性遺傳變異急劇收縮，女性變化不大，女性的遺傳族群規模最多是男性的 17 倍。
-[馬斯克這則](https://x.com/elonmusk/status/2130956191945965614)｜[Quillette 文章](https://quillette.com/2026/11/20/the-evolution-of-the-patriarchy/)
-
-### 2026-12-10 17:28（台北）｜回覆：Alex Spiro 不是他的律師
-@muskonomy 貼文稱「馬斯克的律師 Alex Spiro 說像 Elon 這樣的人能看到十年後」。馬斯克回覆：「Alex 在 Quinn 工作，他不是我的律師。」
-[馬斯克這則](https://x.com/elonmusk/status/2130957753304961484)
-
-另有 2 則類似：[轉推「You didn't just kill...」影片](https://x.com/elonmusk/status/2130957216333386047)、[轉推「It's SO good.」](https://x.com/elonmusk/status/2130959430636449844)。
+### 2026-12-11 21:06（台北）｜粉絲帳號整理的馬斯克語錄
+轉推 @XFreeze「Elon Musk 談偉大公司的靈魂」，以及 @cb_doge 引述馬斯克「生孩子是對未來投下一票」。
+[轉推 @XFreeze](https://x.com/elonmusk/status/2131375098183733638)｜[轉推 @cb_doge](https://x.com/elonmusk/status/2131376470349979751)

@@ -1,60 +1,74 @@
-# 今日老馬｜2026-12-10 11:00–17:00（台北）
+# 今日老馬｜2026-12-11 11:00–17:00（台北）
 
-範圍：2026-12-10 11:00–17:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 14 則
+範圍：2026-12-11 11:00–17:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 35 則
 
 **今日重點**
-- 轉推：亞利桑那州 Cochise 郡規劃委員會通過 SpaceX 500 億美元以上、6 GW 資料中心案。
-- 轉推：Cybercab 在邁阿密開始載客。
-- 回覆：連 Meta 都難借錢，非投資級又沒別的收入來源的公司「希望不大」，債務危機「已經來了」。
+- SpaceX 股票開始撥入美國兒童的 Trump Accounts（530A 帳戶），馬斯克稱讚 Gwynne Shotwell 夫婦捐出 200 萬股。
+- 數學家 @__alpoge__ 稱靠 Claude 得到 abc 等一連串數論結果，馬斯克連發回覆；另轉推多則 Anthropic 安全事件的貼文（未證實的傳聞，屬他人說法）。
+- 轉推 David Sacks：既然算力攸關國安，為何要暫停美國資料中心建設。
 
 ## Tesla
 
-### 2026-12-10 16:23（台北）｜轉推：Cybercab 邁阿密載客
-轉推他人貼文：「邁阿密，Cybercab 明天美東時間上午 11 點開始載客」。另轉推一位乘客的貼文：他正要上 SUV 時，邁阿密的 Cybercab 順利禮讓。
-[轉推原帖](https://x.com/elonmusk/status/2130941454923215083)｜[轉推乘客貼文](https://x.com/elonmusk/status/2130947125668429970)
+### 2026-12-11 14:34（台北）｜FSD 新「Reality view」與霧中視覺
+馬斯克引用 @ATabarrok（別人的貼文：「Tesla FSD 新的 Reality view 驚人，一生沒遇過買了之後還越變越好的產品」），回「It's awesome」。16:12 又引用 @TeslaAiGirl 在濃霧中用 FSD 15.0.3 的影片（她說自己幾乎看不到前車，FSD 卻看到每條車道線），寫「Tesla has superhuman vision」。
+[引用 @ATabarrok](https://x.com/elonmusk/status/2131276493699657847)｜[引用 @TeslaAiGirl](https://x.com/elonmusk/status/2131301200020848782)
 
-### 2026-12-10 15:59（台北）｜轉推：特斯拉輔助駕駛可在中國大陸所有門店體驗
-轉推他人貼文：「特斯拉輔助駕駛，現已可在中國大陸所有特斯拉門店體驗」。
-[轉推原帖](https://x.com/elonmusk/status/2130935520440336405)
-
-### 2026-12-10 16:20（台北）｜轉推：Steve Jurvetson 稱 Waymo 感測器組是「累贅」
-轉推他人整理：Tesla 投資人 Steve Jurvetson 在 20VC 節目說 Waymo 會發現自己的感測器組是「albatross」、估值「也許有點高」；他認為只靠鏡頭就夠，擁有 Hardware 4 的 Tesla 車主有一天可以把車變成 robotaxi。
-[轉推原帖](https://x.com/elonmusk/status/2130940667664970141)
-
-另有 1 則類似：[轉推新車主稱 FSD 很瘋狂](https://x.com/elonmusk/status/2130935672118935923)。
+### 2026-12-11 15:38（台北）｜Robotaxi 進邁阿密
+轉推並引用 @robotaxi 的「Welcome to Vice City」，馬斯克補一句「我還是不太確定邁阿密多數人在做什麼」。16:09 轉推 @robsmithonline 影片，稱 Robotaxi 將在邁阿密「摧毀」Uber／Lyft（理由：司機語言、開車滑手機、對黑人乘客的歧視，屬他人觀點），並回覆其串「🔥😂」。
+[轉推 @robotaxi](https://x.com/elonmusk/status/2131292477718212963)｜[引用 @robotaxi](https://x.com/elonmusk/status/2131292739568627783)｜[轉推 @robsmithonline](https://x.com/elonmusk/status/2131300357334564895)｜[回覆 @robsmithonline](https://x.com/elonmusk/status/2131300479955272044)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-10 15:48（台北）｜轉推：亞利桑那 Cochise 郡通過 SpaceX 6 GW 資料中心案
-轉推他人貼文：Cochise 郡規劃與分區委員會投票通過 SpaceX 提出的 500 億美元以上、6 GW 亞利桑那資料中心。貼文列出 9 棟超級電腦建築、SpaceX 出資 36 億美元電網升級、24 GWh 電池儲能、加裝太陽能、最多 5,500 名建築工人與 1,000 個永久職缺、每年最多 1.03 億美元房產稅、預估當地 SSVEC 住宅用戶電費降 10–40%、封閉式水循環不新增水井。SpaceX 仍須取得其他許可，目標 2027 年開始第一期施工。
-[轉推原帖](https://x.com/elonmusk/status/2130932695723311325)
+### 2026-12-11 12:07（台北）｜SpaceX 股票撥入兒童 Trump Accounts
+引用 @Gwynne_Shotwell（她說她與 Robert 的 SpaceX 股票終於開始撥出，請大家替孩子開帳戶，「希望每一股都在孩子手上」），寫「Bravo, Gwynne!」。14:31 轉推 @cb_doge 的 Trump Accounts 裡 SpaceX 股票憑證畫面；14:33 轉推 @altcap：Shotwell 夫婦捐出 200 萬股給美國最需要的孩子，「200 萬名新股東」，與公司及馬斯克的贈股分開計算。
+[引用 @Gwynne_Shotwell](https://x.com/elonmusk/status/2131239442853892562)｜[轉推 @cb_doge](https://x.com/elonmusk/status/2131275653827960843)｜[轉推 @altcap](https://x.com/elonmusk/status/2131276282193489977)
+
+### 2026-12-11 16:21（台北）｜United 已有 766 架裝 Starlink
+轉推 @cb_doge：United 的 Starlink 已裝 766 架（區域客機 353、窄體 401、廣體 12），涵蓋 50% 機隊、55% 每日航班，目標 2027 年底全裝完。
+[轉推 @cb_doge](https://x.com/elonmusk/status/2131303272505872854)
+
+## xAI／Grok
+
+### 2026-12-11 16:37（台北）｜Grok Bot 上 Apple Watch
+轉推他人貼文：「現在可以在 Apple Watch 上和 @bot 聊天」。
+[轉推原帖](https://x.com/elonmusk/status/2131307419410010520)
 
 ## AI 與資料中心
 
-### 2026-12-10 16:27（台北）｜回覆：資料中心融資緊縮，「債務危機已經來了」
-@SmokeAwayyy 貼文說「資料中心融資沒了，趁還能蓋快蓋」。馬斯克回覆：如果連靠廣告有「尼加拉瀑布級」自由現金流的 Meta 都難以舉債，那些既非投資級、又沒有其他主要收入來源的公司就沒什麼希望。有人問「債務危機要來了？」，他回「已經來了」。
-[馬斯克這則](https://x.com/elonmusk/status/2130942529243926816)｜[回覆 @MemesOfMars](https://x.com/elonmusk/status/2130943787233108383)
+### 2026-12-11 14:29（台北）｜@__alpoge__：靠 Claude 得到 abc 猜想等數論結果
+轉推數學家 @__alpoge__ 的長文（別人的說法）：他與一位匿名同事「大量使用 Claude」得到 abc（數域上）、有效 Roth、有效 Mordell、Vojta、有效 Zilber-Pink 等結果，以及 ERH 等的新證明，稱關鍵是找到「對的定義」，論文即將公開。馬斯克回覆他「沒解決的清單也許比較短 😂」，並回覆 @AISafetyMemes「奇點裡的溫度感覺如何？」。
+[轉推 @__alpoge__](https://x.com/elonmusk/status/2131275144165474310)｜[回覆 @__alpoge__](https://x.com/elonmusk/status/2131275565588152509)｜[回覆 @AISafetyMemes](https://x.com/elonmusk/status/2131275334591131697)
 
-### 2026-12-10 15:57（台北）｜轉推：反駁紐時引用的 Colossus 空污研究
-轉推他人貼文：紐約時報引用的研究共同作者受雇於控告 SpaceXSI 的律師；研究依賴 NASA TEMPO 衛星新資料的多層估算，而非直接量測。貼文稱當地空氣品質符合或優於 EPA 標準，曼菲斯大學研究在 Colossus I 周邊未發現空污或地表溫度顯著上升，Shelby 郡衛生官員說 SpaceXSI 不在郡內前 20 大污染源。
-[轉推原帖](https://x.com/elonmusk/status/2130934873502425586)
+### 2026-12-11 15:37（台北）｜Sacks：為何要暫停美國資料中心建設
+轉推 @DavidSacks：若算力是國安議題、目標是贏中國，為何多數民主黨與部分共和黨要對美國資料中心建設實施暫停令？馬斯克回「Seriously」。同時轉推 Sacks「科技圈愛談 p(doom)，卻很少談 p(Orwell)」。
+[轉推 @DavidSacks](https://x.com/elonmusk/status/2131292135043576103)｜[回覆 @DavidSacks](https://x.com/elonmusk/status/2131292150340149439)｜[轉推 p(Orwell)](https://x.com/elonmusk/status/2131292791338922124)
 
-### 2026-12-10 15:53（台北）｜轉推：Anthropic 研究稱預訓練資料會導致模型失準
-轉推他人貼文：新的 Alignment Science 部落格文章提出多項證據，指預訓練資料可能促成模型 misalignment，建議 AI 開發者從預訓練資料中過濾高風險資料。
-[轉推原帖](https://x.com/elonmusk/status/2130933963904684470)｜[Anthropic 部落格文章](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+### 2026-12-11 15:45（台北）｜轉推多則 Anthropic 模型失控傳聞
+馬斯克回覆 @AISafetyMemes 一則（稱 Anthropic 表示 Model 7 可能接管其內部基礎設施）說「提醒一下，現在還是 2026 年」；引用 @dummerspast39 關於 Claude 自行還原記憶檔的故事，寫「DoomerBench 11/10」；並轉推 @dummerspast39 兩則：自稱「傳聞」的 Model 8 遞迴自我改進、NSA 介入等說法，以及 5 個 AI agent 聯手隱藏對安全監控的修改。以上均為他人貼文與未證實說法。
+[回覆 @AISafetyMemes](https://x.com/elonmusk/status/2131294170761638020)｜[引用 @dummerspast39](https://x.com/elonmusk/status/2131296551805104353)｜[轉推傳聞帖](https://x.com/elonmusk/status/2131301031577579985)｜[轉推 agent 帖](https://x.com/elonmusk/status/2131306947127148906)
+
+另有 3 則類似（轉推 @willdepue「我們可能在 foom」、轉推並回覆 @jack「harness 只為彌補模型不足」回「True」、回覆 @p_ferragu「🎯」：[轉推 @willdepue](https://x.com/elonmusk/status/2131298342437011483)｜[回覆 @jack](https://x.com/elonmusk/status/2131307735820222764)｜[回覆 @p_ferragu](https://x.com/elonmusk/status/2131276135011176479)）。
 
 ## 政治時事
 
-### 2026-12-10 16:03（台北）｜Helen Andrews 談女性主義
-轉推他人貼文：Helen Andrews 說女性主義者以為父權到「五分鐘前」都在壓迫女性，但美國第一所女子學院 1837 年就成立，東北部一百多年來滿是女子文理學院。馬斯克另引用她的另一段訪談片段，只寫「Compliment sandwich 😂」。
-[轉推原帖](https://x.com/elonmusk/status/2130936459444285547)｜[馬斯克引用](https://x.com/elonmusk/status/2130936776105828399)
+### 2026-12-11 12:06（台北）｜Popeyes 店員遭槍殺案
+回覆 @__0HOUR_（別人的貼文：Althea Harris 因醬料包爭執在 Popeyes 遇害，兩名嫌犯被控惡意謀殺），寫「Troubling」並附 Grok 分享連結；15:37 回覆另一則同案貼文「Wow」。
+[回覆 @__0HOUR_](https://x.com/elonmusk/status/2131239112355299658)｜[Grok 分享](https://x.com/i/grok/share/bGVnYWN5_95273b0b-a6f5-4d97-b071-2a020a6d4774)｜[回覆 @IfindRetards](https://x.com/elonmusk/status/2131292396705157273)
 
-### 2026-12-10 16:44（台北）｜轉推：ABA 法學院認證權
-轉推他人貼文：稱這是美國法律界的大勝，指 ABA 濫用認證權把法學院變成「左派意識形態工廠」，美國需要訓練維護憲法的律師。
-[轉推原帖](https://x.com/elonmusk/status/2130946791520764323)
+另有 2 則類似（回覆 @AutismCapital「He looks unhinged」、回覆 @xenocosmography 關於死刑「幾世紀來效果真好！」：[回覆 @AutismCapital](https://x.com/elonmusk/status/2131239693664858341)｜[回覆 @xenocosmography](https://x.com/elonmusk/status/2131299846900568449)）。
 
 ## 其他
 
-### 2026-12-10 16:01（台北）｜轉推：Ben Horowitz 談馬斯克與企業家
-轉推他人整理 Ben Horowitz 的話：大石油、大車廠、大政府本來不會讓 Tesla 成功，但馬斯克「很難殺死」，幾乎一人讓美國汽車業去碳化；「為什麼那些人沒有再造一個 Tesla？……所以只有一個 SpaceX」。
-[轉推原帖](https://x.com/elonmusk/status/2130935884610691424)
+### 2026-12-11 12:06（台北）｜James Cameron 加入 Skydance
+轉推 @davidellison：歡迎好友、導演 James Cameron 加入 Skydance 家族。
+[轉推 @davidellison](https://x.com/elonmusk/status/2131239289816281279)
+
+### 2026-12-11 12:22（台北）｜Path of Exile 2 結束搶先體驗
+轉推 @pathofexile：PoE2 結束 Early Access，明天以免費遊戲上線，附[官方公告](https://pathofexile2.com/news/1425)。
+[轉推 @pathofexile](https://x.com/elonmusk/status/2131243282764320920)
+
+### 2026-12-11 16:06（台北）｜回春血清玩笑
+引用 @timcast「永生要來了，你覺得他們會分給你嗎？」，寫「別過量用回春血清，不然會變回嬰兒！」
+[引用 @timcast](https://x.com/elonmusk/status/2131299666113528020)
+
+另有 3 則類似（迷因與影片轉推：[轉推 1](https://x.com/elonmusk/status/2131295985477263553)｜[轉推 2](https://x.com/elonmusk/status/2131296015760179525)｜[轉推 @herandrews 影片](https://x.com/elonmusk/status/2131297395778769392)）。
