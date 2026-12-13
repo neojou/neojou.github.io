@@ -1,53 +1,38 @@
-# 昨日X財經-18-24 日報（2026-12-11）
+# 昨日X財經 18–24（2026-12-12）
 
-時間範圍：2026-12-11 18:00–24:00（台北時間，含起點不含終點）
+時間範圍：2026-12-12 18:00–24:00（台北時間，含起點不含終點）
 來源帳號：@goto_finance、@nikkei、@BloombergJapan、@yurumazu、@fx_musashi、@nicosokufx、@byJuliaLove、@daveyalba、@NickTimiraos、@forbesjapan（只收原創與引用，不含回覆與純轉發）
-
-## 1. 美元日圓利率匯率相關
-
-- @BloombergJapan：歐股出現 3 月以來大幅下跌，受 AI 疑慮與 FRB 升息觀測擴大拖累（[@BloombergJapan 19:06](https://x.com/BloombergJapan/status/2131344882178396216)）
+本時段共 22 則新貼文。
 
 ## 2. 資產價格與市場情緒
 
-- 原油：@BloombergJapan 稱原油一度跌破 85 美元，為 8 月以來低點，因中東供給堅調；IEA 下修明年石油供給展望（受中東與烏克蘭情勢影響）；@nikkei 開盤報導稱原油下跌至 76 美元台（[@BloombergJapan 19:22](https://x.com/BloombergJapan/status/2131348796097327510)、[@BloombergJapan 18:21](https://x.com/BloombergJapan/status/2131333538209235139)、[@nikkei 23:57](https://x.com/nikkei/status/2131418109835694500)）
-- @nikkei：市場「恐懼與貪婪」指數掉到極端水準，再度對 AI 警戒（[@nikkei 19:43](https://x.com/nikkei/status/2131354161690091584)）
+- 18:58 日經平均波動：約六成營業日振幅逾 1,000 日圓，平均振幅 1,263 日圓、約為去年 2.4 倍（資料至 12/11；振幅為當日高點減低點）；作者後續補充，以變動率看今年波動同樣突出（引用他人貼文提到平均高低幅率 2.05%）。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2131705121474310489)、[@nicosokufx 原文](https://x.com/nicosokufx/status/2131742273356570655)）
+- 22:00 彭博：美國財長貝森特表示，伊朗對中國的原油出口因封鎖事實上被截斷。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131750965682323707)）
 
-## 4. 日銀與日本政策
+## 3. 日本總體金融
 
-- @BloombergJapan 引述知情人士：日銀即使在 12 月會議升息，仍將維持金融環境「寬鬆」的判斷（[@BloombergJapan 19:37](https://x.com/BloombergJapan/status/2131352575161008329)）
+- 19:31 日經：房貸若一知半解有損失風險，5 年規則、連帶貸款、50 年還款。（[@nikkei 原文](https://x.com/nikkei/status/2131713549894295678)）
 
-## 5. 資金流與部位
+## 13. 其他 AI 相關科技新聞
 
-- @nikkei 日經特報：JT 向英國 Imperial Brands 提出收購提案，規模逾 5 兆日圓（[@nikkei 18:03](https://x.com/nikkei/status/2131328996189028588)）
+- 20:31 MIT 調查：八成數學專攻研究生因 AI 發展而「考慮改變出路」。（[@nikkei 原文](https://x.com/nikkei/status/2131728629281288546)）
 
-## 12. 其他 AI 相關財經新聞
+## 未列入主題（17 則）
 
-- @BloombergJapan：高盛考慮因 AI 運用削減投資銀行部門初階招募 10% 以上（[@BloombergJapan 23:15](https://x.com/BloombergJapan/status/2131407430516928536)）
-- @nicosokufx：美股 AI・半導體盤後整理，半導體反彈、neocloud 續跌（SOX +1.01%、DRAM -0.10%、FANG+ +0.51%、MAGS -0.26%）（[@nicosokufx 23:14](https://x.com/nicosokufx/status/2131407203924058462)）
-
-## 未列入主題（24 則）
-
-- 12-11 18:01（台北）@nikkei：職棒太平洋聯盟投手球速創新高但直球比例創新低 [原文](https://x.com/nikkei/status/2131328499759665317)
-- 12-11 18:06（台北）@BloombergJapan：比特幣反彈無力，流動性下降且股市下跌拖累，價格波動劇烈 [原文](https://x.com/BloombergJapan/status/2131329757350400112)
-- 12-11 18:05（台北）@nikkei：樂天證券社長：外洩規模大、記者會耗時，一問一答 [原文](https://x.com/nikkei/status/2131329499434262801)
-- 12-11 19:07（台北）@nikkei：樂天證券社長一問一答（重複刊出） [原文](https://x.com/nikkei/status/2131345102610055676)
-- 12-11 18:05（台北）@nikkei：社論：德國極右勢力崛起，默茨政權須盡速重整 [原文](https://x.com/nikkei/status/2131329502106034385)
-- 12-11 18:13（台北）@nikkei：愛媛外海疑似小型機墜落，3 名訓練飛行者失蹤 [原文](https://x.com/nikkei/status/2131331512737952155)
-- 12-11 18:17（台北）@nikkei：抱布偶的獼猴「Punch」死亡，千葉市川市動植物園 [原文](https://x.com/nikkei/status/2131332519152820478)
-- 12-11 18:35（台北）@nikkei：安保有識者：財源不足應考慮由全體國民負擔 [原文](https://x.com/nikkei/status/2131337049076543499)
-- 12-11 18:36（台北）@BloombergJapan：全銀協為逾 12 萬人個資可能外洩道歉，調查影響範圍 [原文](https://x.com/BloombergJapan/status/2131337321492488210)
-- 12-11 18:43（台北）@nikkei：食品消費稅減稅法案下週一參院本會議表決，特別委員會已否決 [原文](https://x.com/nikkei/status/2131339062808018977)
-- 12-11 18:51（台北）@BloombergJapan：印尼副總統由農業部長 Amran 出任，為新興財閥首腦的堂兄弟 [原文](https://x.com/BloombergJapan/status/2131341101898269026)
-- 12-11 19:01（台北）@nikkei：「適合育兒的城市」神戶、品川居首 [原文](https://x.com/nikkei/status/2131343702308069880)
-- 12-11 19:05（台北）@nikkei：東芝 Tec 公布過去循環交易，9 億日圓損失被「組織性隱蔽」 [原文](https://x.com/nikkei/status/2131344603022340454)
-- 12-11 19:31（台北）@nikkei：東海道新幹線 2027 年 3 月改點，希望號時段擴大 [原文](https://x.com/nikkei/status/2131351142705611187)
-- 12-11 19:52（台北）@BloombergJapan：收購 Kakaku.com 之爭 EQT 占優，LINE Yahoo・Bain 方案終止檢討 [原文](https://x.com/BloombergJapan/status/2131356354866462971)
-- 12-11 20:01（台北）@nikkei：仙台地鐵東西線平日乘客首破 8 萬人 [原文](https://x.com/nikkei/status/2131358695623676285)
-- 12-11 20:31（台北）@nikkei：千葉松戶市補助雙薪家庭讓孩子上幼稚園，每月最高 3 萬日圓 [原文](https://x.com/nikkei/status/2131366250517262401)
-- 12-11 21:01（台北）@nikkei：首相表示防衛費 5 年 66.3 兆日圓，研議法人稅增稅 [原文](https://x.com/nikkei/status/2131373794832884198)
-- 12-11 21:15（台北）@BloombergJapan：法國量化基金 CFM 時隔 10 年以上重新開放 35 億美元規模基金 [原文](https://x.com/BloombergJapan/status/2131377224133570652)
-- 12-11 21:30（台北）@BloombergJapan：高市首相將 5 年防衛費大幅增至 66.3 兆日圓（現行 43 兆） [原文](https://x.com/BloombergJapan/status/2131381024948978124)
-- 12-11 21:57（台北）@nikkei：諾貝爾獎得主談受獎意義，希望年輕人有憧憬 [原文](https://x.com/nikkei/status/2131387904119156768)
-- 12-11 22:15（台北）@nikkei：社論：防衛費 5 年 66 兆日圓，須重點化與穩定財源 [原文](https://x.com/nikkei/status/2131392414434644346)
-- 12-11 23:45（台北）@BloombergJapan：比特幣創始人中本聰的資產要凍結還是放置，業界因量子耐性意見分歧 [原文](https://x.com/BloombergJapan/status/2131414974438281464)
-- 12-11 23:57（台北）@nikkei：高市首相 13 至 17 日訪美出席 G20，議題含經濟與能源 [原文](https://x.com/nikkei/status/2131418111643353549)
+- 18:05 @nikkei：日經：中小企業加薪減稅將不立即廢止，但要件趨嚴（政府、執政黨）。（[@nikkei 原文](https://x.com/nikkei/status/2131691886930755862)）
+- 18:19 @nikkei：日經社論：入管收容者死亡，國家應自覺對人命的責任。（[@nikkei 原文](https://x.com/nikkei/status/2131695411240825006)）
+- 18:21 @nikkei：日經社論：以色列新政權應遏止軍事行動以緩和中東緊張。（[@nikkei 原文](https://x.com/nikkei/status/2131695913852633271)）
+- 19:01 @nikkei：實驗發現：狗為人幫忙，貓為自己。（[@nikkei 原文](https://x.com/nikkei/status/2131706039850398195)）
+- 19:13 @nikkei：西班牙加泰隆尼亞獨立運動領袖、前首長普伊格蒙特因特赦返國。（[@nikkei 原文](https://x.com/nikkei/status/2131709000848691420)）
+- 19:13 @nikkei：荒川區：為縮小差距，通勤者外流多的自治體增加保育員薪資財源。（[@nikkei 原文](https://x.com/nikkei/status/2131709002182463488)）
+- 19:30 @BloombergJapan：彭博：塞爾維亞工廠爆炸，數百人受傷。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131713195995803889)）
+- 20:01 @nikkei：憂鬱症治療用「迷幻藥」：美國公司與大塚製藥進行臨床試驗，作用機制未解。（[@nikkei 原文](https://x.com/nikkei/status/2131721081253732797)）
+- 20:52 @nicosokufx：引用他人貼文：投資如同開車，要親身經歷「○○衝擊」才學會資金管理與停損。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2131734018320486710)）
+- 21:01 @nikkei：星野度假村代表：北海道的訪日旅客將減少，焦點是自然觀光。（[@nikkei 原文](https://x.com/nikkei/status/2131736189430374573)）
+- 21:31 @nikkei：JR 東日本新夜行特急 2027 年 4 月開跑，品川—青森 3 萬 1000 日圓。（[@nikkei 原文](https://x.com/nikkei/status/2131743739097886928)）
+- 21:41 @nikkei：塞爾維亞首都貝爾格勒近郊軍需工廠爆炸，7 人死亡、逾 1000 人受傷。（[@nikkei 原文](https://x.com/nikkei/status/2131746245790065015)）
+- 21:47 @nikkei：島田麻央首次出賽花式滑冰 GP 總決賽即奪冠，日本選手首度包辦頒獎台。（[@nikkei 原文](https://x.com/nikkei/status/2131747756305682441)）
+- 22:02 @nikkei：終活：「遺贈捐款」成為選項。（[@nikkei 原文](https://x.com/nikkei/status/2131751449801412792)）
+- 22:30 @BloombergJapan：比利時首相德韋弗因預算協商僵局請辭。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131758502137700596)）
+- 23:21 @nikkei：北韓反彈日本在北海道部署飛彈，警告「列為重要目標」。（[@nikkei 原文](https://x.com/nikkei/status/2131771411903447238)）
+- 23:21 @nikkei：中國約談美國通用汽車等，警告美國禁售中國車法案。（[@nikkei 原文](https://x.com/nikkei/status/2131771413690273835)）
