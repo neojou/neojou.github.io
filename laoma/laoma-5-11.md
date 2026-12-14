@@ -1,84 +1,53 @@
-# 今日老馬｜2026-12-12 05:00–11:00（台北）
+# 今日老馬｜2026-12-13 05:00–11:00（台北）
 
-範圍：2026-12-12 05:00–11:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 28 則
+範圍：2026-12-13 05:00–11:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 15 則
 
 **今日重點**
-- 馬斯克回覆「SpaceX 需年增 80%」的質疑：只成長 80% 會令人失望。
-- Starlink Mini 2（內建電池、IP67）開始出貨，馬斯克引用推廣。
-- 回覆電力擴充話題：「極幸運」可在發電端新增 20GW，至少 10GW 機率高。
+- 連轉多則 Cybercab 影片：視障乘客說「找回了行動力」、邁阿密 Cybercab 上路；對「Cybercab 被貓擋住」回「改進即將到來」。
+- 回覆 Diamandis：認為「2025–2035 的進步等於 1925 至今」的說法還低估了。
 
 ## Tesla
 
-### 2026-12-12 05:01（台北）｜轉推：內華達出現 53 輛新 Tesla Semi
-轉推 @SawyerMerritt 的貼文（別人的貼文）：在內華達州看到 53 輛新的 Tesla Semi 卡車。
-[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2131494491840229440)｜[原帖](https://x.com/SawyerMerritt/status/2131202658601967660)
+### 2026-12-13 05:05（台北）｜Cybercab：視障乘客、被貓擋路、邁阿密上路
+轉推 @mindfullmoods24（別人的貼文）：自稱全盲的乘客分享搭乘 Tesla Cybercab 的影片，說「truly life-changing. I have my mobility back」。05:21 馬斯克回覆 @Barket「Cybercab held hostage by a cat」影片：「🤣 Improvements are coming」。10:45 轉推 @Cyber_Trailer：引述 CBS Miami 報導（2026-12-10）邁阿密 Cybercab「Gold Rush」，稱邁阿密 Robotaxi 市場會很大。
+[轉推 @mindfullmoods24](https://x.com/elonmusk/status/2131857958380151148)｜[原帖](https://x.com/mindfullmoods24/status/2131851801020236236)｜[回覆 @Barket](https://x.com/elonmusk/status/2131861946332745994)｜[轉推 @Cyber_Trailer](https://x.com/elonmusk/status/2131943565068566576)
 
-### 2026-12-12 09:31（台北）｜轉推兩則：純視覺自駕 vs. 光達
-轉推 @brivael 長文（別人的貼文）：主張馬斯克早看懂 scaling laws，純攝影機便宜、可大量部署取得資料，光達車昂貴難擴張；另轉推 @StephenFleming 承認「Elon 在光達／感測融合上完全正確，我完全錯了」，馬斯克回「❤️」。
-[轉推 @brivael](https://x.com/elonmusk/status/2131562543344697851)｜[轉推 @StephenFleming](https://x.com/elonmusk/status/2131584186163068975)｜[回覆 @StephenFleming](https://x.com/elonmusk/status/2131584203816919455)
-
-## SpaceX／Starship／Starlink
-
-### 2026-12-12 05:11（台北）｜回覆：SpaceX 只成長 80% 會令人失望
-@totristaokkj 發文（別人的貼文）稱 $SPCX 多頭情境需要從 2027 年約 1,000 億美元營收、到 2033 年 3.5 兆美元，等於連續六年每年約 80% 複合成長。馬斯克回：「If SpaceX only achieved 80% growth, that would be a disappointment」。
-[馬斯克這則](https://x.com/elonmusk/status/2131497072415199668)｜[@totristaokkj 原帖](https://x.com/i/status/2131051098526162957)
-
-### 2026-12-12 09:37（台北）｜Starlink Mini 2 開始出貨
-馬斯克引用 @Starlink：「Starlink Mini 2 靠內建電池讓你隨處上網」。Starlink 原帖稱 Mini 2 材質更耐用、外殼重新設計、IP67 防護，預購已開始出貨；訂 Residential Max 可預購並附一年 Roam Unlimited。馬斯克之後又轉推自己這則與原帖。
-[馬斯克這則](https://x.com/elonmusk/status/2131564147037114842)｜[轉推自己](https://x.com/elonmusk/status/2131569983473991818)｜[轉推 @Starlink](https://x.com/elonmusk/status/2131569994278261058)
-
-### 2026-12-12 10:09（台北）｜轉推：Booster 23 靜態點火
-轉推 @RGVaerialphotos 的影片（別人的貼文）：「Booster 23 Static Fire!」
-[轉推 @RGVaerialphotos](https://x.com/elonmusk/status/2131572162364678625)｜[原帖](https://x.com/RGVaerialphotos/status/2131501605635965157)
-
-另有 1 則類似（轉推 Starbase 空拍影片：[轉推](https://x.com/elonmusk/status/2131496103128281500)）。
-
-## xAI／Grok
-
-### 2026-12-12 05:12（台北）｜轉推：Grok Bot 在 Google Play 突破 500 萬下載
-轉推 @Napoleon__Bon（別人的貼文）：Grok Bot 在 Google Play 下載破 500 萬；11 天 10 萬、33 天 100 萬、100 天 500 萬。
-[轉推 @Napoleon__Bon](https://x.com/elonmusk/status/2131497426242462164)
+### 2026-12-13 05:25（台北）｜轉推：FSD V15「next level」、歐洲長者搭 FSD
+轉推（別人的貼文）一則稱「Tesla FSD V15 is next level」；10:38 轉推 @Rustavi：一對長者夫婦搭 FSD，說「The car's smarter than I am」，並稱歐洲長者還沒有這種自由（標 #FSDEurope #RDW）。
+[轉推 FSD V15](https://x.com/elonmusk/status/2131863081869607057)｜[轉推 @Rustavi](https://x.com/elonmusk/status/2131941751589876048)
 
 ## AI 與資料中心
 
-### 2026-12-12 09:40（台北）｜回覆：發電端新增 20GW 是「極幸運」情境
-@xdNiBoR 貼文（別人的貼文）稱「Elon 說明年底可達 20GW 不是開玩笑」。馬斯克回：極幸運的情境是在發電端新增 20GW，但這讓至少 10GW 的機率很高。原帖未說明是哪個專案。
-[馬斯克這則](https://x.com/elonmusk/status/2131564920412266606)｜[@xdNiBoR 原帖](https://x.com/xdNiBoR/status/2131531977992073394)
+### 2026-12-13 05:30（台北）｜轉推：「AI 會找到多少扇門？」
+轉推 @SwiftOnSecurity（別人的貼文）：「How many doors is AI going to find?」附圖。
+[轉推 @SwiftOnSecurity](https://x.com/elonmusk/status/2131864277266874424)｜[原帖](https://x.com/SwiftOnSecurity/status/2131788958728335839)
+
+### 2026-12-13 05:49（台北）｜奇點：馬斯克稱「還低估了 2035 年前的進步」
+轉推 @PeterDiamandis（別人的貼文）：Kurzweil 說 2025–2035 的進步將等於 1925 至今。馬斯克回覆：「If anything, that understated the progress that will happen by 2035」，並說好奇 1035 年的人會怎麼看現代文明。
+[轉推 @PeterDiamandis](https://x.com/elonmusk/status/2131869081183674446)｜[馬斯克回覆](https://x.com/elonmusk/status/2131869628229988478)｜[原帖](https://x.com/PeterDiamandis/status/2131472830382354602)
+
+### 2026-12-13 10:41（台北）｜轉推：AI 影片「WHAT COULD GO RIGHT」
+轉推 @anabology（別人的貼文）：自稱用 Claude 製作的影片「WHAT COULD GO RIGHT」，主張這次一切可能會順利。
+[轉推 @anabology](https://x.com/elonmusk/status/2131942663574237395)｜[原帖](https://x.com/anabology/status/2131887744930427029)
 
 ## 政治時事
 
-### 2026-12-12 05:01（台北）｜引用：批 Bill Gates 付錢買正面報導
-@XFreeze（別人的貼文）批評 Gates 捐 5 億美元以上給 CNN、NPR、BBC 等媒體是買聲量。馬斯克引用寫「Gates pays them off for positive press」，另回覆 @ray4tesla 批 Gates 的貼文「🎯」。
-[馬斯克這則](https://x.com/elonmusk/status/2131494613324120068)｜[回覆 @ray4tesla](https://x.com/elonmusk/status/2131496296737329535)
+### 2026-12-13 05:05（台北）｜閱讀教育：回「Corruption of education」
+轉推 @JohnStossel（別人的貼文）：孩子閱讀能力差，閱讀 app 設計者 @NeilsHoven 說教法「不是火箭科學」。馬斯克回覆：「Corruption of education」。
+[轉推 @JohnStossel](https://x.com/elonmusk/status/2131858120293142711)｜[回覆 @JohnStossel](https://x.com/elonmusk/status/2131858660032970960)｜[原帖](https://x.com/JohnStossel/status/2131512097410269200)
 
-### 2026-12-12 06:30（台北）｜轉推並回覆 Ted Cruz：一年繳稅 110 億美元
-@tedcruz（別人的貼文）稱馬斯克一年就繳了 110 億美元稅，比 15 個州的總稅收還多。馬斯克轉推並回「True」。
-[轉推 @tedcruz](https://x.com/elonmusk/status/2131517073646088640)｜[回覆 @tedcruz](https://x.com/elonmusk/status/2131517061411356812)
+### 2026-12-13 05:18（台北）｜轉推：布魯克林家事法庭案
+轉推 @JayChengSF（別人的貼文）：稱布魯克林家事法庭法官拒絕把殺害 Jacky Liang 的 13 歲少年安置於封閉式少年拘留所，批評決定荒謬。
+[轉推 @JayChengSF](https://x.com/elonmusk/status/2131861375504777265)｜[原帖](https://x.com/JayChengSF/status/2131291670323015783)
 
-### 2026-12-12 07:52（台北）｜轉推兩則 Trump Accounts 捐贈
-轉推（別人的貼文）感謝 @NotTomBrown 與 @_vltn 承諾透過 @TrumpAccounts 讓近 2,000 萬名兒童持有 Anthropic 股份；另轉推一則稱 Trump accounts 與直接捐贈文化將重塑社會。
-[轉推 1](https://x.com/elonmusk/status/2131537584627335365)｜[轉推 2](https://x.com/elonmusk/status/2131562806700839095)
-
-另有 1 則類似（回覆 @christopherrufo 關於 HR 部門的貼文「Grim」：[回覆 @christopherrufo](https://x.com/elonmusk/status/2131515120668803421)）。
-
-## X 平台與資訊辨別
-
-### 2026-12-12 05:07（台北）｜轉推 X 高層：使用時間增近 40%
-轉推 @Monique_X（別人的貼文）：X 使用時間多出近 40%；美國約五分之一發文帳號主要談體育；成年 Z 世代在 X 上追體育大事的機率高 65%，三分之一先來 X 看趨勢。
-[轉推 @Monique_X](https://x.com/elonmusk/status/2131496187001761896)
+### 2026-12-13 05:53（台北）｜回覆批評 @paulg
+@karenforsterx 回 @paulg，稱對其他族裔男性犯下的性侵暴力沉默的男人可疑（別人的貼文）。馬斯克回：「Exactly. What a cuck.」
+[回覆 @karenforsterx](https://x.com/elonmusk/status/2131870076634599775)
 
 ## 其他
 
-### 2026-12-12 10:53（台北）｜Boring Company 拉斯維加斯再加兩站
-馬斯克引用 @boringcompany：「Boring Company 在 Vegas 再加兩站！」原帖稱 Prufrock-1 完成第 8 條隧道貫通，開通後 Vegas Loop 增加 2 站，包括第一座 UNLV 校內站。
-[馬斯克這則](https://x.com/elonmusk/status/2131583150673322473)｜[@boringcompany 原帖](https://x.com/boringcompany/status/2131578918113354158)
+### 2026-12-13 09:17（台北）｜轉推：紐約郵報稱馬斯克五年注入美國經濟約 3,400 億美元
+轉推 @nypostopinion 相關貼文（別人的貼文）：引述「一項估計」，近五年馬斯克直接注入美國經濟近 3,400 億美元，舉例 Tesla 今年 7 月與 Samsung 的 165 億美元德州造晶片合約。
+[轉推](https://x.com/elonmusk/status/2131921518128967840)｜[紐約郵報評論](https://twitter.com/nypostopinion/status/2131555166075724260)
 
-### 2026-12-12 09:34（台北）｜轉推：談友誼與 Ron Baron
-轉推一則馬斯克語錄影片（別人的貼文）：「友誼的考驗是在低谷時誰支持你……Ron [Baron]，你就是。」
-[轉推](https://x.com/elonmusk/status/2131563326933233825)
-
-### 2026-12-12 10:06（台北）｜轉推並回覆 @EvaLovesDesign 支持貼
-轉推「We stand with you Elon」並回「❤️」，另回覆同帳號「America’s warrior」貼文「❤️🇺🇸」。
-[轉推](https://x.com/elonmusk/status/2131571251357618586)｜[回覆 1](https://x.com/elonmusk/status/2131571267430240451)｜[回覆 2](https://x.com/elonmusk/status/2131572402014331382)
-
-另有 3 則類似（轉推：感謝書籍與孩子摘要的貼文、談未來人類追求喜悅與有意義痛苦、「2027 會是最瘋狂的一年」：[轉推 1](https://x.com/elonmusk/status/2131499692186021999)｜[轉推 2](https://x.com/elonmusk/status/2131501018383065475)｜[轉推 3](https://x.com/elonmusk/status/2131558631950909578)）。
+另有 1 則：05:55 回覆 @helixbase 圖片「😂」（[回覆](https://x.com/elonmusk/status/2131870612683657703)）。

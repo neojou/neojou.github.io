@@ -1,64 +1,58 @@
-# 昨日X財經 6–12（2026-12-12）
+# 昨日X財經 6–12（2026-12-13）
 
-時間範圍：2026-12-12 06:00–12:00（台北時間，含起點不含終點）
+時間範圍：2026-12-13 06:00–12:00（台北時間，含起點不含終點）
 來源帳號：@goto_finance、@nikkei、@BloombergJapan、@yurumazu、@fx_musashi、@nicosokufx、@byJuliaLove、@daveyalba、@NickTimiraos、@forbesjapan（只收原創與引用，不含回覆與純轉發）
-本時段共 39 則新貼文。
-
-## 1. 美元日圓利率匯率相關
-
-- 06:45 FRB 在準備金管理下恢復購買短期國庫券，為年末資金吃緊做準備，規模 100 億美元。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131520713785839702)）
+本時段共 38 則新貼文。
 
 ## 2. 資產價格與市場情緒
 
-- 06:30 原油期貨急跌至 8 月以來低點，風險規避情緒觸發自動交易賣單。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131516933203771741)）
-- 07:31 美股日報：道瓊 -0.31%（-154 美元）三連跌，那斯達克 +1.09%，S&P500 +0.28%；SOX 指數 +4.24%，博通 +8.72%、美光 +6.62%、AMD +3.15%、NVIDIA +1.56%；AI 雲端股續跌（IREN -12.23%、戴爾 -8.85%、CoreWeave -7.24%、Nebius -6.58%）；WTI 原油 -5.8% 至 77.20 美元，期待中東緊張緩和；VIX 23.25（-11.36%）仍高於 20；2027 年上半年追加升息觀測仍重壓市場。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2131532348466602314)）
+- 07:00 EV 用電池材料鋰價自 5 月高點急跌 58%，決定增產的企業面臨逆風，生產成本高的公司可能被迫停產。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131886979352809513)）
 
-## 5. 資金流與部位
+## 4. 日銀與日本政策
 
-- 07:54 CFTC IMM：投機客日圓買超 12/8 降至 4.1 萬口（12/1 為 9.1 萬、11/24 為 14.0 萬、今年最大），兩週內縮減約七成；作者認為日圓買單平倉＝日圓賣出，是美元日圓上漲因素之一。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2131538202788057356)）
+- 10:15 彭博焦點：日銀、ECB、英國央行將升息，G7 當局鷹派立場鮮明。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131935908366578118)）
+- 11:41 日經：日圓貶值 5 年，介入的極限與落點仍看不見，2027 年可能面臨更嚴峻的關口。（[@nikkei 原文](https://x.com/nikkei/status/2131957638837465366)）
+- 11:58 シカウチ發布自己用的上週總結與本週展望文章，標題為「AI 股急落，本週看日銀與英國、歐洲」。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2131961867862258173)）
 
-## 8. 美股 Anthropic
+## 7. 美股 Alphabet (Google)
 
-- 10:30 Anthropic 共同創辦人將捐出約 3900 億日圓的股票給「川普帳戶」（兒童資產形成的稅優投資帳戶），支援約 2000 萬名兒童。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131577439373676813)）
+- 10:00 Google 停止與企業價值 3 兆日圓以上的 AI 學習資料供應商 Mercor 的交易，Mercor 受打擊；其 23 歲 CEO 先前否認把賣給美國 AI 研究機構的資料也賣給中國企業的嫌疑，中國業務可能有影響。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131932277286510750)）
 
 ## 12. 其他 AI 相關財經新聞
 
-- 06:00 AI 相關股在全球引發不安之際，中國光學設備商蘇州猟奇智能設備上市首日收 461 元，較公開價 97.53 元高 372.68%，前富士康工程師成為億萬富翁。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131509492869415074)）
-- 06:31 日經：潛行的「無就業成長」，AI 是否摘掉應屆畢業生的工作？（[@nikkei 原文](https://x.com/nikkei/status/2131517237647360487)）
-- 07:31 東京威力科創 CFO：半導體設備市場 2027 年因自律型 AI 普及等成長三成，「需求增加是指數型的」。（[@nikkei 原文](https://x.com/nikkei/status/2131532336520900687)）
-- 07:45 彭博專欄：AI 改變博士學位的價值，量化人才爭奪戰，人文科學論文減少。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131535809350173013)）
-- 08:45 WSJ 報導（彭博轉述）：OpenAI 10–12 月法人產品營收較內部目標低 42%。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131550871523565758)）
-- 10:00 比爾·蓋茲批評川普介入 NVIDIA 人事：「黃仁勳執行長並非不可或缺」，不認為政府介入企業經營決策是好事。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131569889588715957)）
+- 08:00 據 Salesforce，2026 年是代客購物的 AI 代理參與購買的第一個年末商戰；美國年末商戰規模朝 163 兆日圓邁進，全球年末特賣中 AI 參與電商銷售額的兩成。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131902079786680796)）
+- 09:00 蓋茲警告 AI 時代網路攻擊將「每週」發生，從投資角度看，企業資安對策費用已進入長期增加的局面。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131917178102558755)）
 
-## 13. 其他 AI 相關科技新聞
+## 未列入主題（31 則）
 
-- 07:30 OpenAI 推出「GPT-6.3 Astra」，數週內更新，可同時分析影像與聲音，並支援影片與語音生成。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131532028491305210)、[@nikkei 原文](https://x.com/nikkei/status/2131550478471237927)）
-- 08:30 OpenAI 的代理「dots」開始試測代替使用者打電話的新功能。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131547240183533629)）
-
-## 未列入主題（25 則）
-
-- 07:00 @forbesjapan：量子電腦公司 D-Wave 將收購美國防衛企業 Davidson。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131524591407521897)）
-- 07:02 @nikkei：瓶裝牛奶廠商開發以 AI 評分姿勢的對戰遊戲「Bottle Battlers」。（[@nikkei 原文](https://x.com/nikkei/status/2131524976297521487)）
-- 07:30 @forbesjapan：Netflix 取得 2030、2034 世界盃美國獨家轉播權，兩屆合約總額最高約 6448 億日圓，股價上漲。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131532140622069962)）
-- 08:00 @forbesjapan：那斯達克將於 2027 年第二季開設代幣化股票市場，股票當日結算。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131539690511896669)）
-- 08:01 @nikkei：馬自達用賽車排氣製作迷你車。（[@nikkei 原文](https://x.com/nikkei/status/2131539899710894136)）
-- 08:15 @forbesjapan：腸活：菌的定著率與育菌新常識。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131543465154723850)）
-- 08:39 @nikkei：葛飾北斎《神奈川沖浪裏》版畫在巴黎以約 4.774 億日圓拍出，創世界最高價。（[@nikkei 原文](https://x.com/nikkei/status/2131549541644087426)）
-- 08:59 @nikkei：10 款風味甘酒介紹。（[@nikkei 原文](https://x.com/nikkei/status/2131554491732283439)）
-- 09:00 @forbesjapan：六國出入境系統漏洞，蓋茲、奧特曼等人旅遊資料可被查閱。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131554790190764117)）
-- 09:01 @nikkei：鎌倉市京急巴士因 2024 年問題人手不足，撤出行經觀光地的路線。（[@nikkei 原文](https://x.com/nikkei/status/2131554993568162204)）
-- 09:15 @nicosokufx：日美股：社群印象與實際數據有落差，近期週前半強、週後半弱，美股週四弱、日經週五弱，週一反而相對穩。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2131558530692079659)）
-- 09:27 @nikkei：宮川花子逝世，72 歲。（[@nikkei 原文](https://x.com/nikkei/status/2131561529061318815)）
-- 09:30 @forbesjapan：Google 警告年末年初 5 種詐騙手法與對策。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131562340730687876)）
-- 10:00 @BloombergJapan：Chanos 放空私募股權管理公司股票，對私人信貸示警。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131569801361305948)）
-- 10:01 @nikkei：稻種子可感知雨聲振動而發芽。（[@nikkei 原文](https://x.com/nikkei/status/2131570087521874188)）
-- 10:11 @nikkei：防衛費：首相說「按了計算機」，原定 56 兆日圓因產業界哀嚎增加 10 兆日圓。（[@nikkei 原文](https://x.com/nikkei/status/2131572601340195174)）
-- 10:15 @forbesjapan：裝修業者透明度：四成人對不透明感到不安。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131573664156176645)）
-- 10:37 @fx_musashi：早安，從以一次性密碼重啟 MT4 開始週六。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2131579273341517986)）
-- 10:41 @fx_musashi：シカウチ 12/12 外幣擇息速報：波蘭茲羅提最高 29.0 日圓（みんなのFX、LIGHT FX）、南非蘭特最高 17.0 日圓（GMOクリック證券）等。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2131580118074347576)）
-- 10:51 @nikkei：日經：美國參議院通過臨時預算案，避免政府關門，期限至 2027 年 3 月 19 日。（[@nikkei 原文](https://x.com/nikkei/status/2131582667225288941)）
-- 11:00 @BloombergJapan：彭博：美國參議院通過臨時預算案，避免政府關門，伊朗戰爭相關對立延後。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131584860040884380)）
-- 11:00 @forbesjapan：俄軍攻擊烏南巴士 25 人死亡，基輔車輛爆炸 4 人死亡。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131584989653553219)）
-- 11:01 @nikkei：加拿大魁北克省禁止向 16 歲以下兒童販售能量飲料。（[@nikkei 原文](https://x.com/nikkei/status/2131585213583024218)）
-- 11:11 @nikkei：日經：美方再度要求日本安保費提高到 GDP 的 5%，期待防衛投資擴大。（[@nikkei 原文](https://x.com/nikkei/status/2131587700826296410)）
-- 11:30 @forbesjapan：川普與普丁同意兩次「配合節日的停火」，澤倫斯基表態支持。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131592538587058538)）
+- 06:00 @forbesjapan：京都市議會通過市巴士對居民與非居民差別收費案，日本城市首度以雙重價格抑制過度觀光。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131871879158006209)）
+- 06:35 @nikkei：比利時首相請辭，聯合政府預算協商破裂。（[@nikkei 原文](https://x.com/nikkei/status/2131880630451343609)）
+- 07:01 @nikkei：腹脹、脹氣的原因包括吞氣症、姿勢、飲食與壓力，也可能隱藏腸道或婦科疾病。（[@nikkei 原文](https://x.com/nikkei/status/2131887233238020593)）
+- 07:17 @nikkei：The North Face 急成長遇到瓶頸，認知度超過八成但未轉化為購買。（[@nikkei 原文](https://x.com/nikkei/status/2131891200831406445)）
+- 07:30 @BloombergJapan：彭博專欄：中國品牌攻勢不只在 EV，受託生產累積了專業技術。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131894398497501186)）
+- 07:31 @nikkei：花式滑冰島田麻央以日本歷代最高分奪冠，成功完成四周跳。（[@nikkei 原文](https://x.com/nikkei/status/2131894744548565078)）
+- 07:31 @nikkei：JR 東日本代碼支付 teppay 能否普及，四成人希望擴大使用店家。（[@nikkei 原文](https://x.com/nikkei/status/2131894745815265402)）
+- 07:47 @nikkei：67 歲獨居女性決定「人生最後的金錢用途」。（[@nikkei 原文](https://x.com/nikkei/status/2131898773102039141)）
+- 07:51 @nikkei：ANA 偵測到不正存取嘗試，停止部分服務，調查是否有資料外洩。（[@nikkei 原文](https://x.com/nikkei/status/2131899757094203453)）
+- 08:01 @nikkei：令和新詞「安靜的管理」，看似放任但部屬有困難時立即伸出援手的上司風格受關注。（[@nikkei 原文](https://x.com/nikkei/status/2131902288507646278)）
+- 08:15 @forbesjapan：2026 年推し活市場現況，支出額增至月平均約 5000 日圓。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131905853234233731)）
+- 08:31 @nikkei：半導體設計體驗奈米尺度，半日畫出的電路僅晶片面積的百萬分之一。（[@nikkei 原文](https://x.com/nikkei/status/2131909844714029122)）
+- 08:39 @nikkei：白宮宣布美中元首 15 日將邊吃晚餐邊會談。（[@nikkei 原文](https://x.com/nikkei/status/2131911836941402289)）
+- 09:01 @nikkei：英國年輕人透過健身交朋友，健身房成為社交場所。（[@nikkei 原文](https://x.com/nikkei/status/2131917373238075667)）
+- 09:31 @nikkei：G-SHOCK 復活背後是設計改革，卡西歐鐘錶事業營收增 29%。（[@nikkei 原文](https://x.com/nikkei/status/2131924938864877759)）
+- 09:56 @nicosokufx：東證 ETF 2559「MAXIS 全世界株式」（オルカン）2026 年至 12/11 為 +4.79%，本週 -3.99%，自 6/5 最高點 -11.42%。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2131931236839161904)）
+- 10:01 @nikkei：金哲彦談完成全馬 60 歲 sub 3 與面對老化。（[@nikkei 原文](https://x.com/nikkei/status/2131932592999985485)）
+- 10:05 @nikkei：Niconico 動畫 20 年，以 10 個數字看熱潮與困境。（[@nikkei 原文](https://x.com/nikkei/status/2131933518682853775)）
+- 10:15 @forbesjapan：魚板製造業 10 年消失 181 家，「傳統味道」存續危機未解。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131936052248183131)）
+- 10:30 @forbesjapan：美國股市「一天 23 小時交易」的陷阱，投資人應注意流動性與投資組合策略。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131939827155378541)）
+- 10:41 @nikkei：塞爾維亞首都貝爾格勒近郊爆炸物製造工廠爆炸，11 人死亡、超過 1600 人受傷。（[@nikkei 原文](https://x.com/nikkei/status/2131942577637138487)）
+- 10:51 @nikkei：社會人士出身的教師未增加，為確保專業人才，改為一年可取得教師執照。（[@nikkei 原文](https://x.com/nikkei/status/2131945055971647818)）
+- 10:58 @nicosokufx：日本股「銀行股 vs 半導體股」，自今年高點銀行股 -19.36%、半導體股 -46.43%，銀行股跌破 11 月低點。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2131946727997690312)）
+- 11:00 @forbesjapan：主張對富裕層增稅的美國民主黨眾議員歐加修-寇蒂茲，37 歲仍背負學貸，將投入 2028 年參議員選舉。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131947376986493389)）
+- 11:01 @nikkei：Lawson Store 100 推出「100 日圓起的御節料理」，瞄準節約需求。（[@nikkei 原文](https://x.com/nikkei/status/2131947572512039309)）
+- 11:15 @BloombergJapan：全日空暫時停止會員服務，作為防止不正存取的預防措施。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131951004656484765)）
+- 11:30 @BloombergJapan：川普提及普丁將以「Zoom」參加 G20 峰會。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2131954801952919574)）
+- 11:30 @forbesjapan：金屬 3D 列印機約 628 萬日圓起，中小製造業可考慮零件內製的理由。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2131954926364528929)）
+- 11:31 @nikkei：NISA 投資信託運用的年內下單期限，オルカン為 12 月 23 日。（[@nikkei 原文](https://x.com/nikkei/status/2131955122619973945)）
+- 11:51 @nikkei：美國臨時預算成立，川普簽署，新期限為 27 年 3 月 19 日。（[@nikkei 原文](https://x.com/nikkei/status/2131960162160198125)）
+- 11:57 @fx_musashi：身心較有餘裕，補充減少的米糠床米糠。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2131961648198091182)）
