@@ -1,11 +1,3 @@
----
-title: "Tesla（TSLA）分析與買賣建議：合併破局後的凱利下單試算"
-tags: [stock, TSLA, tesla, kelly, kostolany]
-created: 2026-12-14
-status: 🌱 seedling
-review: 2027-01-27
----
-
 # Tesla（TSLA）分析與買賣建議（2026-12-14，台北）
 
 > 這是研究整理與試算，不是下單指令。下單由 Neo 自己決定，重大決策請諮詢專業顧問。
