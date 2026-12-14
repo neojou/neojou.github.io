@@ -1,7 +1,7 @@
 * [新聞 今日晚上十一點至今日早上五點](laoma-23-5.md)
+* [GorkBot 對 Tesla 買賣建議](tesla.md)
 * [新聞 昨日下午五點至晚上十一點](laoma-17-23.md)
 * [新聞 昨日早上十一點至下午五點](laoma-11-17.md)
 * [新聞 昨日早上五點至十一點](laoma-5-11.md)
-* [GorkBot 對 Tesla 買賣建議](tesla.md)
 
 
