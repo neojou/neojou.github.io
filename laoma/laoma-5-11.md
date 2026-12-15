@@ -1,53 +1,66 @@
-# 今日老馬｜2026-12-13 05:00–11:00（台北）
+# 今日老馬｜2026-12-14 05:00–11:00（台北）
 
-範圍：2026-12-13 05:00–11:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 15 則
+範圍：2026-12-14 05:00–11:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 27 則
 
 **今日重點**
-- 連轉多則 Cybercab 影片：視障乘客說「找回了行動力」、邁阿密 Cybercab 上路；對「Cybercab 被貓擋住」回「改進即將到來」。
-- 回覆 Diamandis：認為「2025–2035 的進步等於 1925 至今」的說法還低估了。
+- 引用 Jesse Peltan：「Cybercab V1 是把每英里全成本極致最佳化；所有 AI4 車都能當 Robotaxi」。
+- 邁阿密 Cybercab 事故報導：馬斯克引用稱「More fake news」，並附和 Timcast「是皮卡的錯」。
+- Starship Super Heavy 助推器抵達 Florida（甘迺迪太空中心），馬斯克引用 SpaceX 貼文。
 
 ## Tesla
 
-### 2026-12-13 05:05（台北）｜Cybercab：視障乘客、被貓擋路、邁阿密上路
-轉推 @mindfullmoods24（別人的貼文）：自稱全盲的乘客分享搭乘 Tesla Cybercab 的影片，說「truly life-changing. I have my mobility back」。05:21 馬斯克回覆 @Barket「Cybercab held hostage by a cat」影片：「🤣 Improvements are coming」。10:45 轉推 @Cyber_Trailer：引述 CBS Miami 報導（2026-12-10）邁阿密 Cybercab「Gold Rush」，稱邁阿密 Robotaxi 市場會很大。
-[轉推 @mindfullmoods24](https://x.com/elonmusk/status/2131857958380151148)｜[原帖](https://x.com/mindfullmoods24/status/2131851801020236236)｜[回覆 @Barket](https://x.com/elonmusk/status/2131861946332745994)｜[轉推 @Cyber_Trailer](https://x.com/elonmusk/status/2131943565068566576)
+### 2026-12-14 05:01（台北）｜FSD V15：霧中影像、偵測快於畫面、15.1.1 假期更新
+引用 @Cyber_Trailer 的 V15 霧中行駛影片，寫「Tesla Super Vision」。05:07 轉推 @AsherWeisberger（別人的貼文）：用 V15 FSD 的 Model Y 車主說車子在螢幕顯示前就先偵測到鹿、辨識卡車載貨與救護車。08:52 轉推 @DirtyTesLa：FSD 15.1.1 假期更新下載中，新增 Home Garage 到達選項。
+[引用 @Cyber_Trailer](https://x.com/elonmusk/status/2132219277780328545)｜[轉推 @AsherWeisberger](https://x.com/elonmusk/status/2132221013584646267)｜[轉推 @DirtyTesLa](https://x.com/elonmusk/status/2132277440063971438)
 
-### 2026-12-13 05:25（台北）｜轉推：FSD V15「next level」、歐洲長者搭 FSD
-轉推（別人的貼文）一則稱「Tesla FSD V15 is next level」；10:38 轉推 @Rustavi：一對長者夫婦搭 FSD，說「The car's smarter than I am」，並稱歐洲長者還沒有這種自由（標 #FSDEurope #RDW）。
-[轉推 FSD V15](https://x.com/elonmusk/status/2131863081869607057)｜[轉推 @Rustavi](https://x.com/elonmusk/status/2131941751589876048)
+### 2026-12-14 05:20（台北）｜Consumer Reports 車主滿意度第一、自駕論述
+引用 @niccruzpatane（別人的貼文）：Tesla 在 Consumer Reports 2027 車主滿意度排名第一、86% 車主會再買，馬斯克寫「Tesla makes great cars」。05:25 轉推自己舊回覆：「手動開燃油車會像一邊騎馬一邊用折疊手機」，完全自駕電動車將占行駛里程約 100%。同時轉推並回覆 @FutureJurvetson（別人的貼文：各項突破曾被稱為不可能）「🤔 😂」。
+[引用 @niccruzpatane](https://x.com/elonmusk/status/2132224206087577651)｜[轉推自己舊回覆](https://x.com/elonmusk/status/2132225387103125523)｜[轉推 @FutureJurvetson](https://x.com/elonmusk/status/2132225455117992167)｜[回覆 @FutureJurvetson](https://x.com/elonmusk/status/2132225481130856872)
+
+### 2026-12-14 07:07（台北）｜Cybercab 邁阿密：網紅評測、「Cyber Miami」、每英里成本
+轉推 @RobotaxiRadar（別人的貼文）：Jordan Egbert 的 Cybercab 評測在 Instagram 達 460 萬次觀看。08:43 引用 @robotaxi「Thanks for welcoming us Miami」寫「Cyber Miami」。08:58 引用 @JessePeltan：「Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi.」
+[轉推 @RobotaxiRadar](https://x.com/elonmusk/status/2132251198115770621)｜[引用 @robotaxi](https://x.com/elonmusk/status/2132275169418952805)｜[引用 @JessePeltan](https://x.com/elonmusk/status/2132279060260642980)
+
+另有 2 則類似：[轉推 @tnertz 通勤列車與叫車司機數量](https://x.com/elonmusk/status/2132224133543100521)、[轉推一則回覆歐盟執委會、引用 Tesla Europe 的貼文「Ready to contribute」](https://x.com/elonmusk/status/2132265622243537070)。
+
+## SpaceX／Starship／Starlink
+
+### 2026-12-14 05:25（台北）｜Starlink：大韓航空機上 Wi-Fi
+轉推 @cb_doge（別人的貼文）：大韓航空 777-300ER 機上 Starlink 同時播四路影片、平均下載 94.07 Mbps、各艙等免費；大韓航空目標 2027 上半年前裝備大部分機隊（含韓亞）。
+[轉推 @cb_doge](https://x.com/elonmusk/status/2132225544561299954)
+
+### 2026-12-14 05:27（台北）｜Super Heavy 助推器抵達 Florida
+轉推 @SawyerMerritt（附 @NASASpaceflight 影片）：Starship Super Heavy 助推器運抵 Florida。08:04 引用 @SpaceX「Super Heavy has arrived at NASA’s Kennedy Space Center, bringing us one step closer to launching Starship from Florida」，寫「Starship’s Super Heavy booster has arrived at the Cape」。
+[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2132225985474879708)｜[引用 @SpaceX](https://x.com/elonmusk/status/2132265538122297585)
 
 ## AI 與資料中心
 
-### 2026-12-13 05:30（台北）｜轉推：「AI 會找到多少扇門？」
-轉推 @SwiftOnSecurity（別人的貼文）：「How many doors is AI going to find?」附圖。
-[轉推 @SwiftOnSecurity](https://x.com/elonmusk/status/2131864277266874424)｜[原帖](https://x.com/SwiftOnSecurity/status/2131788958728335839)
+### 2026-12-14 07:49（台北）｜SoftBank 債務風險
+回覆 @BullTheoryio（別人的貼文：SoftBank CDS 達 585 bps 為 2009 年 8 月以來最高、投資 OpenAI 646 億美元、OpenAI 營收目標落後約 20%）：「Hmm」。
+[回覆 @BullTheoryio](https://x.com/elonmusk/status/2132261591085461866)
 
-### 2026-12-13 05:49（台北）｜奇點：馬斯克稱「還低估了 2035 年前的進步」
-轉推 @PeterDiamandis（別人的貼文）：Kurzweil 說 2025–2035 的進步將等於 1925 至今。馬斯克回覆：「If anything, that understated the progress that will happen by 2035」，並說好奇 1035 年的人會怎麼看現代文明。
-[轉推 @PeterDiamandis](https://x.com/elonmusk/status/2131869081183674446)｜[馬斯克回覆](https://x.com/elonmusk/status/2131869628229988478)｜[原帖](https://x.com/PeterDiamandis/status/2131472830382354602)
-
-### 2026-12-13 10:41（台北）｜轉推：AI 影片「WHAT COULD GO RIGHT」
-轉推 @anabology（別人的貼文）：自稱用 Claude 製作的影片「WHAT COULD GO RIGHT」，主張這次一切可能會順利。
-[轉推 @anabology](https://x.com/elonmusk/status/2131942663574237395)｜[原帖](https://x.com/anabology/status/2131887744930427029)
+### 2026-12-14 08:20（台北）｜物理學與 AI
+引用 @Robotbeat（別人的貼文：物理學家對 AI 興奮，因為物理停滯半世紀、弦論是死胡同）「💯😂」；08:23 回覆另一位用戶：「Physics has objectively been in the slow lane since the 70’s. That said, it is still the best framework for thinking about anything.」
+[引用 @Robotbeat](https://x.com/elonmusk/status/2132269376476741969)｜[回覆 @Schwarzschild2c](https://x.com/elonmusk/status/2132270091249320358)
 
 ## 政治時事
 
-### 2026-12-13 05:05（台北）｜閱讀教育：回「Corruption of education」
-轉推 @JohnStossel（別人的貼文）：孩子閱讀能力差，閱讀 app 設計者 @NeilsHoven 說教法「不是火箭科學」。馬斯克回覆：「Corruption of education」。
-[轉推 @JohnStossel](https://x.com/elonmusk/status/2131858120293142711)｜[回覆 @JohnStossel](https://x.com/elonmusk/status/2131858660032970960)｜[原帖](https://x.com/JohnStossel/status/2131512097410269200)
+### 2026-12-14 05:16（台北）｜NGO 與公共資金
+引用 @brivael（別人的長文：指 Soros、Gates 以基金會撬動政府資金，如 Gavi、WHO）寫「This is how their scam works」。
+[引用 @brivael](https://x.com/elonmusk/status/2132223042386608430)
 
-### 2026-12-13 05:18（台北）｜轉推：布魯克林家事法庭案
-轉推 @JayChengSF（別人的貼文）：稱布魯克林家事法庭法官拒絕把殺害 Jacky Liang 的 13 歲少年安置於封閉式少年拘留所，批評決定荒謬。
-[轉推 @JayChengSF](https://x.com/elonmusk/status/2131861375504777265)｜[原帖](https://x.com/JayChengSF/status/2131291670323015783)
+### 2026-12-14 07:04（台北）｜轉推與引用政治評論
+轉推 @TechEveryDaily（Andreessen 談實驗室外洩說的審查）；08:23 引用 @xfreeze 談群體罪責，寫「Well said!」；09:29 轉推 @hddndoors（「Elon 說君主制可能被低估」的 Asmongold 片段）。
+[轉推 @TechEveryDaily](https://x.com/elonmusk/status/2132250230431134097)｜[引用 @xfreeze](https://x.com/elonmusk/status/2132270276008153198)｜[轉推 @hddndoors](https://x.com/elonmusk/status/2132286880611803300)
 
-### 2026-12-13 05:53（台北）｜回覆批評 @paulg
-@karenforsterx 回 @paulg，稱對其他族裔男性犯下的性侵暴力沉默的男人可疑（別人的貼文）。馬斯克回：「Exactly. What a cuck.」
-[回覆 @karenforsterx](https://x.com/elonmusk/status/2131870076634599775)
+## X 平台與資訊辨別
+
+### 2026-12-14 05:15（台北）｜Cybercab 事故報導：「More fake news」
+引用 @KatieMiller 分享的 NBC6 報導寫「More fake news」。05:26 回覆 @Timcast（別人的貼文：報導本身說是皮卡的錯，「Cybercab did nothing wrong」）：「Yeah」。
+[引用 @KatieMiller](https://x.com/elonmusk/status/2132222880838561898)｜[回覆 @Timcast](https://x.com/elonmusk/status/2132225619459019079)
 
 ## 其他
 
-### 2026-12-13 09:17（台北）｜轉推：紐約郵報稱馬斯克五年注入美國經濟約 3,400 億美元
-轉推 @nypostopinion 相關貼文（別人的貼文）：引述「一項估計」，近五年馬斯克直接注入美國經濟近 3,400 億美元，舉例 Tesla 今年 7 月與 Samsung 的 165 億美元德州造晶片合約。
-[轉推](https://x.com/elonmusk/status/2131921518128967840)｜[紐約郵報評論](https://twitter.com/nypostopinion/status/2131555166075724260)
-
-另有 1 則：05:55 回覆 @helixbase 圖片「😂」（[回覆](https://x.com/elonmusk/status/2131870612683657703)）。
+### 2026-12-14 05:09（台北）｜The Boring Company、迷因
+轉推 @KeithNHumphreys 的「糟糕預測」圖。05:23 引用 @boringcompany（一名工程師同時在 San Antonio 操作 Prufrock-5、在 Las Vegas 操作 Prufrock-3）寫「Humans love mining」。08:43 發圖「Magnificent Magnitude」。
+[轉推 @KeithNHumphreys](https://x.com/elonmusk/status/2132221298927706314)｜[引用 @boringcompany](https://x.com/elonmusk/status/2132225010202738769)｜[馬斯克這則](https://x.com/elonmusk/status/2132275296040558768)
