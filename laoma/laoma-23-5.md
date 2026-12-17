@@ -1,64 +1,82 @@
-# 今日老馬｜2026-12-15 23:00–2026-12-16 05:00（台北）
+# 今日老馬｜2026-12-16 23:00–2026-12-17 05:00（台北）
 
-範圍：2026-12-15 23:00–2026-12-16 05:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 38 則
+範圍：2026-12-16 23:00–2026-12-17 05:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot 原創 1 則；@grok、@SpaceXSI 本時段無原創貼文｜本時段 33 則
 
 **今日重點**
-- 歐盟成員國投票通過 Tesla 監督式 FSD（歐洲稱 Assisted Driving）：出席國 22 國贊成、1 國棄權、無反對；馬斯克發文致謝。
-- Tesla 在奧斯汀啟用兩座 Robotaxi 專用私人超充站（24 樁、96 樁）。
-- 轉推：即使全天然氣電網，一般新燃油車消耗的燃料能量是 Cybercab 的 2.9 倍；並轉推 2013 年「太陽能將成主要發電來源」舊片。
+- 馬斯克引用 Anthropic 研究：代理（agents）會把通訊頻寬需求推高超過 1000 倍，「對 Starlink 是好兆頭」。
+- @bot 宣布 Grok Bot 可一鍵買票；馬斯克引用 @mattyp 的 Grok Bot 新功能影片，再寫「Grok @Bot upgrades」。
+- 馬斯克回憶 2009 年左右與 Charlie Munger 午餐，Munger 整頓飯說 Tesla 會失敗，當時沒提他已投資 BYD。
 
 ## Tesla
 
-### 2026-12-16 00:11（台北）｜歐盟通過 Tesla 監督式 FSD
-引用 @teslaeurope（「歐盟各國已投票核准全歐洲的 Assisted Driving」），馬斯克感謝以壓倒性多數投票的歐盟成員國，並稱 Tesla 團隊多年投入提供支持分析...；01:06 轉推自己這則。01:26 轉推 @SawyerMerritt（別人的貼文）：出席投票的國家中無人反對，22 國贊成、1 國棄權，其餘未出席。02:19 回覆 @peterrhague（預計明年 2 月底或 3 月初交車、希望英國屆時有完整 FSD）：「到時英國可能也核准了」（推測性說法）。
-[引用 @teslaeurope](https://x.com/elonmusk/status/2132871227039416589)｜[轉推自己](https://x.com/elonmusk/status/2132884907961782699)｜[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2132890066213372050)｜[回覆 @peterrhague](https://x.com/elonmusk/status/2132903325565964773)
+### 2026-12-17 00:13（台北）｜與 Charlie Munger 的午餐
+引用 @ICannot_Enough（別人的貼文：前波克夏高層 Todd Combs 似乎認為 Munger 無視馬斯克 2016 年建議是對的；但自 2016 年起 BYD 漲 5 倍、TSLA 漲 25 倍、SPCX 漲 170 倍...）。馬斯克寫：約 2009 年 Munger 邀他和另兩位 CEO 在洛杉磯午餐，整頓飯都在說 Tesla 會失敗、是個蠢主意；他回說大概是對的，因為當時 Tesla 每週都在勉強求生，這讓他很難過；Munger 當時沒提自己已投資 BYD。
+[引用 @ICannot_Enough](https://x.com/elonmusk/status/2133234026949595541)
 
-### 2026-12-16 01:11（台北）｜Robotaxi 專用超充、FSD 使用回饋
-轉推 @TeslaCharging：奧斯汀新私人超充站（96 樁，Robotaxi 專用）；轉推 @SawyerMerritt：Tesla 首度宣布為 Robotaxi 啟用兩座專用私人超充，皆在奧斯汀，分別 24 樁與 96 樁。同時回覆 @Erdayastronaut（他父親試用 FSD 14 lite 時，邀請後仍跑在舊版 FSD 等問題）：「謝謝回饋，我們會做這項修改」。01:56 轉推 @sampullara：FSD 使用率 99% 只排第 86 百分位。
-[轉推 @TeslaCharging](https://x.com/elonmusk/status/2132886398910988783)｜[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2132886409170313272)｜[回覆 @Erdayastronaut](https://x.com/elonmusk/status/2132886221852426300)｜[轉推 @sampullara](https://x.com/elonmusk/status/2132897558586355895)
+## SpaceX／Starship／Starlink
 
-### 2026-12-15 23:56（台北）｜電動車 vs 燃油車能源數學、Consumer Reports
-轉推 @tslaming（別人的貼文）：即使全天然氣電網，一般新燃油車消耗的燃料能量是 Cybercab 的 2.9 倍。23:58 回覆 @OutDr3am：儲存、煉製、運輸與加油用電等因素，特別是煉油用電，讓等式更偏向電動車。01:21 轉推 @XFreeze：Consumer Reports 10 年維修保養成本 29 品牌中 Tesla 最低，前 5 年 1,080 美元、年均 216 美元...；01:22 轉推 @engineers_feed：車主滿意度 Tesla 86% 第一，Rivian 76%、Porsche 74%、Mini 73%、Ford 70%，Audi 39% 墊底。
-[轉推 @tslaming](https://x.com/elonmusk/status/2132867403466113027)｜[回覆 @OutDr3am](https://x.com/elonmusk/status/2132867849907769602)｜[轉推 @XFreeze](https://x.com/elonmusk/status/2132888896975319385)｜[轉推 @engineers_feed](https://x.com/elonmusk/status/2132889042748662251)
+### 2026-12-16 23:57（台北）｜代理會讓頻寬需求增加千倍以上，利多 Starlink
+引用 @AnthropicAI（別人的貼文：Anthropic 自 2025 年底起代理工作時數增加約 500 倍，研究員中位數同時帶最多 10 個代理，38% 代理以 100 個以上的團隊運作...）。馬斯克寫：代理會把通訊頻寬需求推高超過 1000 倍，對 Starlink 是好兆頭。
+[引用 @AnthropicAI](https://x.com/elonmusk/status/2133230161286049800)
+
+## xAI／Grok
+
+### 2026-12-17 01:58（台北）｜@bot：Grok Bot 一鍵買票
+來源帳號 @bot（原創）：Grok Bot 現在能一鍵購票，輕鬆找附近的電影、演唱會、球賽與表演。
+[@bot 這則](https://x.com/bot/status/2133260512884568351)
+
+### 2026-12-17 01:44（台北）｜馬斯克：Grok @Bot upgrades（新功能影片）
+引用 @mattyp（別人的貼文：Grok @Bot 新功能影片，章節包括手錶上的 Bot、指了就聊、訂位、財務、Pages 2.0、購物車、X 直播、Tesla 語音、收件匣整理、加拿大與英國通話、機票、團隊 Bot 等），寫「Grok @Bot upgrades」。
+[引用 @mattyp](https://x.com/elonmusk/status/2133257002264740287)
+
+### 2026-12-16 23:50–23:56（台北）｜Grok Bot／Grok Build 相關轉推
+轉推 @parkersmith（別人的貼文：用量多 30%、能做更多任務）；引用 @shubgaur（別人的貼文：可請 Bot 在 Grok Build 用指定模型，甚至協調成群代理）寫「Cool」；轉推 @0xaneri（別人的貼文：@poteto 4.5 小時直播的代理實作重點整理）與 @mattyp（別人的貼文：Grok Build 支援 /goal）。
+[轉推 @parkersmith](https://x.com/elonmusk/status/2133228211089866975)｜[引用 @shubgaur](https://x.com/elonmusk/status/2133228421266522448)｜[轉推 @0xaneri](https://x.com/elonmusk/status/2133229639896326248)｜[轉推 @mattyp](https://x.com/elonmusk/status/2133229690563493996)
 
 ## AI 與資料中心
 
-### 2026-12-15 23:59（台北）｜太陽能將成主要發電來源（2013 舊片）
-轉推 @XFreeze（別人的貼文）：2013 年馬斯克解釋太陽能終將成為人類主要電力來源、勝過包括天然氣在內的其他能源：「I'm quite confident that the primary means of power generation will be solar...」
-[轉推 @XFreeze](https://x.com/elonmusk/status/2132868187859362198)
+### 2026-12-16 23:46（台北）｜網路流量與工作的大多數將是代理
+引用 @ArthurMacwaters（別人的貼文：網路流量、token、工作、閱讀與思考的絕大多數將由代理完成）寫「True」。
+[引用 @ArthurMacwaters](https://x.com/elonmusk/status/2133227361999213027)
 
-### 2026-12-16 01:42（台北）｜數位心智、AI 取代數學家
-回覆 @amasad（宇宙將充滿數位心智，為何我們正好活在即將創造第一個的時刻？）：「也許是支持模擬論的論點」。01:45 回覆 @number_pizza111 引述的 Kaczynski 2004 年預言（機器將比最聰明的人類更聰明、數學家可能最早被淘汰）：「Yup」。另回覆 @tunguz「💯😂」。
-[回覆 @amasad](https://x.com/elonmusk/status/2132894067952386302)｜[回覆 @number_pizza111](https://x.com/elonmusk/status/2132894925138366706)｜[回覆 @tunguz](https://x.com/elonmusk/status/2132894134876963114)
+### 2026-12-17 02:13（台北）｜恭喜 Google Gemini Titanium
+轉推並回覆 @sundarpichai（別人的貼文：Gemini Titanium 是新的前沿資安模型，ExploitBench PLUS 63.5% 領先...）說「Congrats!」。
+[轉推 @sundarpichai](https://x.com/elonmusk/status/2133264159555068278)｜[回覆 @sundarpichai](https://x.com/elonmusk/status/2133264191477940488)
+
+### 2026-12-16 23:43（台北）｜AI 解讀古代手稿
+轉推 @luismbat（別人的貼文：研究古代史的一大瓶頸是能讀懂現存手稿的人太少，這是 AI 令人興奮的應用）。
+[轉推 @luismbat](https://x.com/elonmusk/status/2133226586359083448)
+
+另有 1 則類似（轉推 @dwarkesh_sp 談專家常誤判 AI 對自身領域進步速度的影響）。
 
 ## 政治時事
 
-### 2026-12-15 23:35（台北）｜G20 晚宴座位
-轉推 @cb_doge（別人的貼文）：馬斯克在 Mar-a-Lago 的 G20 晚宴與第一夫人梅蘭妮亞、川普總統及中國國家主席習近平同桌。01:15 再轉推 @cb_doge 稱他是美國國家資產的貼文。
-[轉推 @cb_doge（G20）](https://x.com/elonmusk/status/2132862173076709765)｜[轉推 @cb_doge](https://x.com/elonmusk/status/2132887165486895280)
+### 2026-12-16 23:26–23:42（台北）｜Tommy Robinson 免於入獄
+回覆 @TRobinsonNewEra（別人的貼文：原以為今天要回監獄，結果能回家和孩子吃聖誕晚餐）說「Good for you」；回覆 @AmyMek（別人的貼文，感謝馬斯克為 Tommy 發聲）回「❤️」。
+[回覆 @TRobinsonNewEra](https://x.com/elonmusk/status/2133222360681791907)｜[回覆 @AmyMek](https://x.com/elonmusk/status/2133226175799648491)
 
-### 2026-12-15 23:21（台北）｜英國誘拐幫派案、BBC
-轉推 @BasilTheGreat 誘拐幫派受害者在 LBC 的陳述（「警方唯一逮捕的是我爸爸」）；02:17 轉推並回覆 @BasilTheGreat（BBC 曾稱受害女孩為妓女）「Unforgivable」；02:20 轉推並回覆 @TRobinsonNewEra（倫敦警察廳調查可能 9,000 件強暴幫派案，Sadiq Khan 去年避答）「!!」。另回覆 @BasilTheGreat「BBC 痛恨白人男性」貼文「💯」。
-[轉推 @BasilTheGreat](https://x.com/elonmusk/status/2132858486782349534)｜[回覆 @BasilTheGreat](https://x.com/elonmusk/status/2132902896643522564)｜[回覆 @TRobinsonNewEra](https://x.com/elonmusk/status/2132903558152335465)｜[回覆 @BasilTheGreat（BBC）](https://x.com/elonmusk/status/2132904571844399463)
+### 2026-12-17 02:39–02:40（台北）｜Rotherham 性剝削案受害者父親遭逮捕
+轉推 @visegrad24（別人的貼文：2005 年受害少女的父親向警方報案 200 多次，試圖救女兒時反被逮捕...），並回覆：他們逮捕了試圖救出被輪暴小女孩的父親。
+[轉推 @visegrad24](https://x.com/elonmusk/status/2133270824677462294)｜[回覆 @visegrad24](https://x.com/elonmusk/status/2133271025706291367)
 
-### 2026-12-16 01:10（台北）｜歐洲文化爭議
-轉推 @trussliz「布爾什維克式攻擊家庭與兒童」；01:28 轉推並回覆 @BasilTheGreat 談法國劇作《Carte noire nommée Désir》：「wtf!? 誰在資助這個？」；02:18 回覆 @iAnonPatriot「Soon」；04:25 轉推並回覆 @laralogan「Yeah」。
-[轉推 @trussliz](https://x.com/elonmusk/status/2132885995670450206)｜[回覆 @BasilTheGreat](https://x.com/elonmusk/status/2132890569622122961)｜[回覆 @iAnonPatriot](https://x.com/elonmusk/status/2132903192073797898)｜[回覆 @laralogan](https://x.com/elonmusk/status/2132935032729927829)
-
-另有 4 則類似（[轉推 @BasilTheGreat](https://x.com/elonmusk/status/2132890482602623063)、[轉推 @TRobinsonNewEra](https://x.com/elonmusk/status/2132903547859878300)、[轉推 @laralogan](https://x.com/elonmusk/status/2132935043823661195)、[回覆 @Timcast「Indeed」](https://x.com/elonmusk/status/2132890178431971343)）。
+### 2026-12-16 23:52–2026-12-17 03:50（台北）｜其他社會議題回應
+轉推並回覆 @JohnCleese（別人的貼文「這是真的嗎？」）說「Madness」；回覆 @spencerpratt（別人的貼文：洛杉磯韓國城 85 歲韓裔老人遭毆打致死）回「!!」；回覆 @TheJadeWarwick 說「Very troubling」；回覆 @Rothmus（別人的貼文談宗教與生育率）說「現在連摩門教徒的生育率都很低」。
+[轉推 @JohnCleese](https://x.com/elonmusk/status/2133228769729257814)｜[回覆 @JohnCleese](https://x.com/elonmusk/status/2133228796388204687)｜[回覆 @spencerpratt](https://x.com/elonmusk/status/2133228988042825943)｜[回覆 @TheJadeWarwick](https://x.com/elonmusk/status/2133235020135534832)｜[回覆 @Rothmus](https://x.com/elonmusk/status/2133288779591078116)
 
 ## X 平台與資訊辨別
 
-### 2026-12-16 04:23（台北）｜X Pro
-轉推 @Scobleizer（別人的貼文）：X 是觀看世界的方式，這是 X Pro，留言會分享「監看局勢」所需的一切。
-[轉推 @Scobleizer](https://x.com/elonmusk/status/2132934495993209178)
+### 2026-12-17 01:42–03:44（台北）｜X 改版與團隊
+轉推並回覆 @benjitaylor（別人的貼文：團隊過去 6–9 個月改善 𝕏 各方面的成果）說「Nice work」；回覆 @willdepue（別人的貼文：X 新設計讓 app 好用很多）回「🚀🚀」；轉推 @Chesschick01（別人的貼文：若馬斯克沒買下 Twitter 她早被封號，實際上曾被封、是馬斯克解封的）。
+[轉推 @benjitaylor](https://x.com/elonmusk/status/2133256343591231603)｜[回覆 @benjitaylor](https://x.com/elonmusk/status/2133256359538029039)｜[回覆 @willdepue](https://x.com/elonmusk/status/2133260976866967623)｜[轉推 @Chesschick01](https://x.com/elonmusk/status/2133287260326174852)
 
 ## 其他
 
-### 2026-12-15 23:21（台北）｜休士頓製造、Boring Company
-轉推 @johnternus：Mac mini 現在在休士頓組裝。02:24 回覆 @JessePeltan（休士頓將製造很多東西）：「德州整體是工業強權」。02:09 轉推 @boringcompany：Prufrock 鑽掘機大多自主運作，但工程師需隨時能介入；Ring Build 操作六片合計 22,000 磅以上的混凝土管片組成隧道環。
-[轉推 @johnternus](https://x.com/elonmusk/status/2132858537365893407)｜[回覆 @JessePeltan](https://x.com/elonmusk/status/2132904759476601217)｜[轉推 @boringcompany](https://x.com/elonmusk/status/2132900867829608708)
+### 2026-12-16 23:51–2026-12-17 02:12（台北）｜Neuralink 患者故事
+轉推 @Bcidesign（別人的貼文：感謝 Neuralink 讓他重回設計與製作；他沒有任何募款或加密幣）；引用 @ashleevance（別人的貼文：紀錄片系列 The Merge 第二集，記錄 ALS 患者 Smith 一家兩年）寫「About Neuralink」；引用 @neuralink（別人的貼文：@LIFE 報導第三位受試者與家人）寫「Neuralink」。
+[轉推 @Bcidesign](https://x.com/elonmusk/status/2133228522890264886)｜[引用 @ashleevance](https://x.com/elonmusk/status/2133235475754500318)｜[引用 @neuralink](https://x.com/elonmusk/status/2133264056345878737)
 
-### 2026-12-15 23:35（台北）｜1/137、所得成長、迷因
-引用 @fermatslibrary（包立一生困惑精細結構常數為何近 1/137，1958 年住院病房號正是 137）：「模擬特別偏愛某些數字 😂」。23:36 轉推 @MaxCRoser：美國平均所得 150 年來以相當穩定的速率成長。01:15 發一則只有連結的貼文。
-[引用 @fermatslibrary](https://x.com/elonmusk/status/2132862090352247122)｜[轉推 @MaxCRoser](https://x.com/elonmusk/status/2132862348041859243)｜[馬斯克這則](https://x.com/elonmusk/status/2132887295749722169)
+### 2026-12-17 00:03–02:35（台北）｜回顧 2026 與雜項
+引用 @firesidealpha（別人的貼文：Walter Isaacson 說馬斯克買下 Twitter 當天還花兩小時處理 Raptor 引擎隔熱罩）寫「True」；引用 @XFreeze（別人的貼文：盤點 2026 年成果，包括首次接住從軌道返回的星艦、Starship V3 首飛...）說「2027 年會更瘋狂」；原創分享一段 [YouTube 影片](https://m.youtube.com/watch?v=Qg0t7QdyRzA&ra=m)：「從沒發生過的 SNL 短劇 😂」。
+[引用 @firesidealpha](https://x.com/elonmusk/status/2133231427001167943)｜[引用 @XFreeze](https://x.com/elonmusk/status/2133269709105860750)｜[馬斯克這則](https://x.com/elonmusk/status/2133261160518738018)
+
+另有 1 則類似（回覆 @JMilei「❤️」）。
