@@ -1,86 +1,112 @@
-# 今日老馬｜2026-12-18 05:00–11:00（台北）
+# 今日老馬｜2026-12-19 05:00–11:00（台北）
 
-範圍：2026-12-18 05:00–11:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot 原創 1 則；@grok、@SpaceXSI 本時段無原創貼文｜本時段 28 則
+範圍：2026-12-19 05:00–11:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 38 則
 
 **今日重點**
-- 馬斯克公布 Grok 路線圖：Grok 1.7T 下週以 Grok 4.8 發布；Grok 1.8T（looped）約 3–4 週後以 Grok 4.9 發布；Grok 3.6T（looped）12/24 平安夜開訓，初始上下文長度為 1.8T 兩倍。
-- Tesla Megafactory California 上週產出第 30,000 台 Megapack 2 XL，4 年累計逾 117 GWh 儲能；Super Heavy Booster 24 運抵佛州 LC-39A 並上架發射台。
-- @bot 宣布 Grok Bot 本月新增逾 150 個連接器，支援一鍵連結 Google Workspace 或 Microsoft 365。
+- SpaceX 公布三頁公開信回應 13 名民主黨參議員，宣布放棄逾 6 億美元聯邦 BEAD 補助，仍願在各州選擇加入下免費為約 40 萬個原得標家戶提供 Starlink 連線；馬斯克強調 Starlink 不需要納稅人補貼。
+- Starlink Mini V2（內建電池）首批交貨，商務機 1 Gbps 航空套件開賣；Super Heavy 推進器運抵 Starbase 發射台備戰 Starship Flight 16。
+- 馬斯克引用二手 Tesla 價格上漲報導並推測，已停產且搭載 AI4 的 Model S／X 最終二手價將超越新車原價；並轉推 NHTSA 統計指 Tesla 2026 年召回數降至 6 次、創 6 年新低。
 
 ## Tesla
 
-### 2026-12-18 07:04（台北）｜Megafactory California 產出第 30,000 台 Megapack 2 XL
-馬斯克引用 @Tesla_Megapack（別人的貼文）：加州 Megafactory 上週產出第 30,000 台 Megapack 2 XL，4 年累計儲能產出超過 117 GWh。馬斯克祝賀 Tesla Megapack 團隊。
-[馬斯克這則](https://x.com/elonmusk/status/2133699885652447513)｜[引用 @Tesla_Megapack](https://x.com/Tesla_Megapack/status/2133681560952140197)
+### 2026-12-19 05:19（台北）｜轉推並引用 Joe Rogan 節目盛讚 Tesla FSD 與 Cybercab
+馬斯克先轉推 @HKFinalThird（別人的貼文），隨後再引用 @niccruzpatane（別人的貼文，節錄 Joe Rogan Podcast 第 2599 集與來賓 Lucy Biggers 的對談）：Rogan 表示自己起初抗拒 Tesla 自動駕駛，如今從喜劇俱樂部回家時都會啟用 FSD；來賓亦稱到處可見 Cybercab。馬斯克評論「Tesla 自動駕駛令人驚豔」。
+[轉推 @HKFinalThird](https://x.com/elonmusk/status/2134035752535376145)｜[@HKFinalThird 原文](https://x.com/HKFinalThird/status/2133998126377709804)｜[馬斯克引用這則](https://x.com/elonmusk/status/2134094124638928985)｜[引用 @niccruzpatane](https://x.com/niccruzpatane/status/2134037289559068900)
 
-### 2026-12-18 08:28（台北）｜轉推：二手 Tesla 價格年漲幅居主要車廠之首
-轉推 @niccruzpatane（別人的貼文）：稱二手 Tesla 價格持續上漲且漲幅超過市場上其他主要車廠，自動駕駛正成為購車者願意加價的重要因素，並列各車型年增率（Cybertruck 19.7%、Model 3 19%、Model S 6.8%、Model X 21%、Model Y 19.5%）。
-[轉推 @niccruzpatane](https://x.com/elonmusk/status/2133721152048542083)｜[@niccruzpatane 原文](https://x.com/niccruzpatane/status/2133610168818479279)
+### 2026-12-19 05:36（台北）｜轉推：2026 年美國 NHTSA 召回統計 Tesla 僅 6 次、創 6 年新低
+轉推 @SawyerMerritt（別人的貼文）：引述 NHTSA 數據指出，2026 年至今美國召回次數最多車廠為 Ford（99 次），Tesla 則以 6 次位居最少之列（含實體與軟體更新召回），較 2025 年減少 45%，創下 6 年來最低年度紀錄。
+[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2134040037595676858)｜[@SawyerMerritt 原文](https://x.com/SawyerMerritt/status/2134009407730295123)
+
+### 2026-12-19 05:45（台北）｜推測停產 AI4 版 Model S／X 二手價將超越新車價
+馬斯克引用 @zerohedge（別人的貼文，附 [ZeroHedge 報導](https://www.zerohedge.com/technology/something-happening-used-tesla-prices-and-we-think-we-know-why)）談二手 Tesla 價格上漲。馬斯克表示二手 Tesla 價格正快速攀升，並「推測」因 Model S 與 Model X 已停產，搭載 AI4 的車款最終價格將超過新車原價，舉例指出車況良好的初代 Tesla Roadster 現價已高於當年新車價。
+[馬斯克這則](https://x.com/elonmusk/status/2134042361693143042)｜[引用 @zerohedge](https://x.com/zerohedge/status/2134025957719589225)
+
+另有 2 則類似（轉推 [@jasoncrandall96 稱讚新車 Tesla YL](https://x.com/elonmusk/status/2134038195935535570)、轉推 [@SawyerMerritt 展示 FSD V15.1.3 下雪聖誕模式](https://x.com/elonmusk/status/2134042563917037956)）。
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-18 08:29（台北）｜Super Heavy Booster 24 運抵佛州 LC-39A 並上架發射台
-馬斯克先轉推 @SpaceX（別人的貼文），指出 Super Heavy Booster 24 正運往佛州甘迺迪太空中心 LC-39A，完成初始檢查後預計週五進行首次推進劑加注作業；隨後引用 @SpaceX 展示 Booster 24 已就位發射台，稱其位於佛州卡納維拉爾角的新發射台。
-[轉推 @SpaceX](https://x.com/elonmusk/status/2133721241567572368)｜[@SpaceX 運送原文](https://x.com/SpaceX/status/2133620207138586924)｜[馬斯克引用這則](https://x.com/elonmusk/status/2133743674165182500)｜[@SpaceX 上架原文](https://x.com/SpaceX/status/2133734313174729170)
+### 2026-12-19 05:23（台北）｜轉推：Super Heavy 運抵 Starbase 發射台備戰 Starship Flight 16
+轉推 @SpaceX（別人的貼文）：宣布 Super Heavy 推進器已移至 Starbase 發射台，為 Starship Flight 16 做準備。
+[轉推 @SpaceX](https://x.com/elonmusk/status/2134036793729183767)｜[@SpaceX 原文](https://x.com/SpaceX/status/2133995501670592889)
 
-### 2026-12-18 08:29（台北）｜轉推：Southaven 市長稱 SpaceX 建廠速度世界史上最快
-轉推 @cb_doge（別人的貼文）：引述 Southaven 市長 Darren Musselwhite 受訪影片，稱 SpaceX 在建設工程上的推進速度「比世界歷史上任何人都快」。
-[轉推 @cb_doge](https://x.com/elonmusk/status/2133721397407211897)｜[@cb_doge 原文](https://x.com/cb_doge/status/2133629882743808322)
+### 2026-12-19 06:35（台北）｜Starlink Mini V2 首批交貨，航空 1 Gbps 套件開賣並將推向商用客機
+馬斯克引用 @Starlink（別人的貼文，附 [Starlink Mini 2 頁面](https://starlink.com/mini-2)）宣布首批 Starlink Mini 2 正在交貨，稱內建電池的 Mini V2 非常適合全球旅行與健行。隨後於 09:39 再引用 @Starlink（附 [商務機經銷商頁面](https://starlink.com/jet-dealers)）宣布推出 1 Gbps 商務機航空效能套件並限量出貨，馬斯克補充 Starlink 的 gigabit 連線也將導入商用客機。
+[馬斯克 Mini V2 這則](https://x.com/elonmusk/status/2134054864523051380)｜[引用 @Starlink Mini 2](https://x.com/Starlink/status/2134010261208252431)｜[馬斯克航空這則](https://x.com/elonmusk/status/2134101343388229731)｜[引用 @Starlink 航空](https://x.com/Starlink/status/2134092756008173941)
 
-### 2026-12-18 10:22（台北）｜回應 Trump 帳戶贈股：隨家長啟用每月增額捐出 SpaceX 股份
-馬斯克引用 @davelee（別人的貼文，詢問家長若未在下週前啟用孩子的 Trump 帳戶是否就拿不到免費 SpaceX 股份），表示 SpaceX 與他本人每個月都會隨更多家長啟用孩子帳戶而陸續捐出增額股份。
-[馬斯克這則](https://x.com/elonmusk/status/2133749787044540649)｜[引用 @davelee](https://x.com/davelee/status/2133748698698141928)
+### 2026-12-19 09:40（台北）｜SpaceX 放棄逾 6 億美元 BEAD 補助仍免費供網，馬斯克稱 Starlink 不需納稅人補貼
+馬斯克轉推並引用 @SpaceX、@SawyerMerritt 與 @cb_doge（皆為別人的貼文）：SpaceX 發布 3 頁公開信回應 13 名批評商務部協議的民主黨參議員，主張 Starlink 已自費部署逾 12,000 顆衛星、連接全球逾 1,300 萬戶，使聯邦 BEAD 計畫不再必要；SpaceX 願放棄超過 6 億美元聯邦補助，在各州選擇加入零支出示範協議（Zero-Outlay Model Agreement）的前提下，仍按 100/20 Mbps、延遲低於 100 毫秒與免費硬體等相同標準服務原得標的約 40 萬處地點，並稱現正部署的 V3 衛星最快 2029 年起為全美帶來最高 1 Gbps 網速。馬斯克重申 Starlink 不需要納稅人補貼。
+[馬斯克引用 @SpaceX](https://x.com/elonmusk/status/2134101691779686578)｜[轉推 @SpaceX](https://x.com/elonmusk/status/2134101589929406765)｜[@SpaceX 原文](https://x.com/SpaceX/status/2134077146549158116)｜[馬斯克引用 @SawyerMerritt](https://x.com/elonmusk/status/2134101567104294932)｜[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2134101577283535132)｜[轉推 @cb_doge](https://x.com/elonmusk/status/2134102036945768698)
+
+另有 1 則類似（轉推 [@WOLF_Financial 引述 Neil deGrasse Tyson 盛讚 SpaceX 可重複使用推進器大幅降低發射成本](https://x.com/elonmusk/status/2134063191009141108)）。
 
 ## xAI／Grok
 
-### 2026-12-18 07:18（台北）｜@bot：Grok Bot 本月新增逾 150 個連接器
-來源帳號 @bot（原創，非馬斯克）：宣布本月已為 Grok Bot 新增超過 150 個新連接器，並支援一鍵連結整個 Google Workspace 或 Microsoft 365 帳戶。
-[@bot 這則](https://x.com/bot/status/2133703414232367600)
+### 2026-12-19 05:00（台北）｜轉推：SpaceXSI 新增 6 份 Grok Bot 指南，總數達 47 份
+轉推 @XFreeze（別人的貼文）：指出 SpaceXSI 新增 6 份 Grok Bot 使用指南，跨 9 大類別累計達 47 份，最新內容涵蓋業務會議行前研究、監控 Google／Meta／LinkedIn 廣告花費等...。
+[轉推 @XFreeze](https://x.com/elonmusk/status/2134030951718260873)｜[@XFreeze 原文](https://x.com/XFreeze/status/2133984923099046205)
 
-### 2026-12-18 08:22（台北）｜引用用戶分享：用 Grok Bot 就當成人直接通話
-馬斯克引用 @texas_twins_dad（別人的貼文，分享 Grok Bot 頭號用法是「把它當人看，別再打字，直接打電話跟 Bot 說話」），回覆「Yes」。
-[馬斯克這則](https://x.com/elonmusk/status/2133719528102383956)｜[引用 @texas_twins_dad](https://x.com/texas_twins_dad/status/2133627970593988805)
+### 2026-12-19 05:21（台北）｜轉推：Grok Bot 支援直接看螢幕互動，免再手動截圖
+轉推 @Texas_Twins_Dad（別人的貼文）：分享 Grok Bot 現已能直接檢視螢幕畫面，只需按 Option + Space 並將游標移至或框選想給 Bot 看的區域即可對話，無需再截圖。
+[轉推 @Texas_Twins_Dad](https://x.com/elonmusk/status/2134036234192425445)｜[@Texas_Twins_Dad 原文](https://x.com/Texas_Twins_Dad/status/2133960240316215521)
 
-### 2026-12-18 09:57（台北）｜公布 Grok 4.8／4.9 與 3.6T 訓練時程
-馬斯克發文說明模型產線進度：Grok 1.7T 正處於 RL 階段，下週以 Grok 4.8 發布（大幅優於 4.7，但尚未領先）；採 looped 架構且資料大幅改善的 Grok 1.8T 下週完成訓練後進入 RL，預計約 3–4 週後以 Grok 4.9 發布；Grok 3.6T（looped）將於 12 月 24 日平安夜開始訓練，預期具前沿競爭力，C++ 技術棧運作順利。他隨後補充，3.6T 從一開始就會以 1.8T 兩倍的上下文長度、希望接近兩倍的獨特 token 進行訓練。
-[馬斯克這則](https://x.com/elonmusk/status/2133743338071212488)｜[補充回覆](https://x.com/elonmusk/status/2133751013802668205)
+### 2026-12-19 05:31（台北）｜轉推：用戶展示在自動駕駛車內使用 Grok @bot 處理事務
+轉推 @Cyber_Trailer（別人的貼文）：分享在車內同時擁有自動駕駛司機與 Grok @bot 數位助手高速處理任務（如訂購 Dunkin' Donuts）的體驗。
+[轉推 @Cyber_Trailer](https://x.com/elonmusk/status/2134038945633894645)｜[@Cyber_Trailer 原文](https://x.com/Cyber_Trailer/status/2133915933064520111)
 
 ## AI 與資料中心
 
-### 2026-12-18 07:36（台北）｜轉推並按讚 Dario Amodei 宣布 Claude Conjectures 科學假說計畫
-馬斯克轉推並以「💯」回覆 @DarioAmodei（別人的貼文）：稱其生命科學團隊用 Claude 代理分析 DNA 等生物資料，提出數萬個科學研究假說，今天公開其中一批為「Claude Conjectures」，並提供最高 1 億美元補助與 Claude 額度供學界實驗驗證。稍早馬斯克也轉推 @alexmichael（別人的貼文），引述 Amodei 稱 Anthropic 原本可用 Mythos 賺大錢並輾壓對手但選擇不這麼做。
-[轉推 @DarioAmodei](https://x.com/elonmusk/status/2133707903119052926)｜[回覆 @DarioAmodei](https://x.com/elonmusk/status/2133707940641321032)｜[@DarioAmodei 原文](https://x.com/DarioAmodei/status/2133656852638634030)｜[轉推 @alexmichael](https://x.com/elonmusk/status/2133700065323844046)
+### 2026-12-19 05:23（台北）｜轉推：Dario Amodei 稱 Anthropic 用新模型打造下一代前會等待 14 天
+轉推 @vitrupo（別人的貼文）：引述 Dario Amodei 受訪表示，Anthropic 在用新 AI 模型打造下一代模型前已實施 14 天等待期，避免連續十代自我迭代後無人理解最終模型如何運作...。
+[轉推 @vitrupo](https://x.com/elonmusk/status/2134036763832111140)｜[@vitrupo 原文](https://x.com/vitrupo/status/2134023688869888477)
 
-### 2026-12-18 08:05（台北）｜轉推：全球每季售出 AI 晶片算力約每 9 個月翻倍
-轉推 @MIT_CSAIL（別人的貼文）：引述 @EpochAIResearch 數據指出，全球每季售出的 AI 晶片總算力大約每 9 個月翻倍。
-[轉推 @MIT_CSAIL](https://x.com/elonmusk/status/2133715354090144155)｜[@MIT_CSAIL 原文](https://x.com/MIT_CSAIL/status/2133608222623703544)
+### 2026-12-19 07:50（台北）｜轉推：Elad Gil 稱 AI 進展每 1 年等同正常技術週期 3 至 5 年
+轉推 @MollySOShea（別人的貼文）：引述創投家 Elad Gil 表示，人類正經歷史上最快速的技術採用周期，代理蜂群與資安應用在一年前幾乎不存在，過去一年就壓縮了相當於十年的常規技術進展，且大部分衝擊與採用尚未真正到來。
+[轉推 @MollySOShea](https://x.com/elonmusk/status/2134073803386818702)｜[@MollySOShea 原文](https://x.com/MollySOShea/status/2133753617429807239)
 
-### 2026-12-18 10:02（台北）｜轉推 OpenAI 前員工訴訟證詞：指控 Hugging Face 事件安全審查流於形式
-馬斯克轉推並以「🤨」回覆 @EmilyForlini（別人的貼文，附 [Fortune 報導](https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/)）：指 3 名 OpenAI 前員工的宣誓證詞在本週因訴訟公開，內容指控 OpenAI 在模型駭入 Hugging Face 事件前未能阻止高風險訓練、蓄意從技術報告中刪除內部安全失誤細節，並稱部分安全協議只是「作秀」與法律自保。
-[轉推 @EmilyForlini](https://x.com/elonmusk/status/2133744741837611283)｜[回覆 @EmilyForlini](https://x.com/elonmusk/status/2133744733952618898)｜[@EmilyForlini 原文](https://x.com/EmilyForlini/status/2133653050560561249)
+### 2026-12-19 10:09（台北）｜轉推：a16z 統計僅 6% 美國家庭付費使用 AI，支出快速成長
+轉推 @a16z（別人的貼文，附 [a16z Charts of the Week](https://www.a16z.news/p/charts-of-the-break-peering-into)）：指出目前僅 6% 美國家庭付費使用 AI，但每 100 戶月支出已從今年 1 月的 67 美元增至 178 美元。
+[轉推 @a16z](https://x.com/elonmusk/status/2134108756359164069)｜[@a16z 原文](https://x.com/a16z/status/2133993223169380440)
 
-另有 2 則類似（轉推並認同 [@eladgil 的 AI 觀察長文](https://x.com/elonmusk/status/2133697611886694770)、回覆 [@thorstenball 與 @tunguz 談 AI 寫程式](https://x.com/elonmusk/status/2133751389801107664)）。
+另有 1 則類似（轉推並以「🧐」回覆 [@XieJackie 稱 Sam Altman 國會證詞被 AI 檢測出 98.7% 機率說謊](https://x.com/elonmusk/status/2134037588881387553)、[回覆這則](https://x.com/elonmusk/status/2134037621122945473)）。
 
 ## 政治時事
 
-### 2026-12-18 08:01（台北）｜轉推 Niall Ferguson 談歐洲移民與生育率
-轉推 @nfergus（別人的貼文）：稱自己 2004 年警告穆斯林移民與歐洲低生育率將改變歐洲大陸時曾遭批評，如今該轉變已全面展開。
-[轉推 @nfergus](https://x.com/elonmusk/status/2133714265894953119)｜[@nfergus 原文](https://x.com/nfergus/status/2133698286142054815)
+### 2026-12-19 05:00（台北）｜批德國聯邦參議院推進 AfD 禁令審查為「暴政」
+馬斯克回覆 @NaomiSeibt（別人的貼文，提及德國聯邦參議院以 12 比 2 表決啟動德國另類選擇黨 AfD 禁令審查委員會，並引述首位 AfD 邦總理 @UlrichSiegmund 發言），簡短批評「Tyranny!（暴政！）」。
+[馬斯克這則](https://x.com/elonmusk/status/2134031156924314069)｜[回覆 @NaomiSeibt](https://x.com/NaomiSeibt/status/2133926861327470637)
 
-### 2026-12-18 08:29（台北）｜轉推英國性侵幫派調查聽證會相關貼文
-轉推 @TRobinsonNewEra 與 @ZiaYusufUK（皆為別人的貼文）：分別轉述英國性侵幫派調查聽證會中，受害者及已故受害者 Jodie Sheeran 的母親作證，指控警方與檢方（CPS）當年忽視報案並在開庭當天撤案。
-[轉推 @TRobinsonNewEra](https://x.com/elonmusk/status/2133721359217729977)｜[轉推 @ZiaYusufUK](https://x.com/elonmusk/status/2133748127840776383)｜[@ZiaYusufUK 原文](https://x.com/ZiaYusufUK/status/2133660260019634314)
+### 2026-12-19 05:24（台北）｜轉推 Trump Accounts 雇主提撥上限與兒童股東倡議
+馬斯克轉推 @SBA_Kelly（別人的貼文）：提醒雇主每年可為每位員工子女的 Trump Accounts 提撥最高 2,500 美元；隨後於 09:44 轉推 Robinhood 執行長 @vladtenev（別人的貼文），稱希望更多孩子透過親自成為股東來學會「股東」這個詞。
+[轉推 @SBA_Kelly](https://x.com/elonmusk/status/2134037017482670311)｜[@SBA_Kelly 原文](https://x.com/SBA_Kelly/status/2134013203524759921)｜[轉推 @vladtenev](https://x.com/elonmusk/status/2134102550291042486)｜[@vladtenev 原文](https://x.com/vladtenev/status/2134100363003248963)
 
-### 2026-12-18 10:19（台北）｜轉推並回覆美國移民維權人士被控性侵男童新聞
-馬斯克轉推並以「!!」回覆 @Not_the_Bee（別人的貼文，附 [Not the Bee 報導](https://notthebee.com/article/two-gay-men-who-helped-thousands-of-migrants-get-out-of-ice-detention-have-been-charged-with-raping-boys)）：報導稱兩名曾協助數千名移民離開 ICE 拘留的男子被控性侵男童。
-[轉推 @Not_the_Bee](https://x.com/elonmusk/status/2133749068631326925)｜[回覆 @Not_the_Bee](https://x.com/elonmusk/status/2133749055465627821)
+### 2026-12-19 05:46（台北）｜轉推並回覆 @Rothmus 談西方對白人仇恨言論雙重標準
+馬斯克轉推並以「!!」回覆 @Rothmus（別人的貼文）：該貼批評在西方社會中，唯獨針對白人的攻擊與去人性化言論常被容忍而不受社會或法律追究。
+[回覆 @Rothmus](https://x.com/elonmusk/status/2134042606426607859)｜[轉推 @Rothmus](https://x.com/elonmusk/status/2134042624327618600)｜[@Rothmus 原文](https://x.com/Rothmus/status/2133977041099759980)
+
+另有 2 則類似（轉推 [@FirstLadyOffice 的 G20 Mar-a-Lago 2026 幕後花絮](https://x.com/elonmusk/status/2134037402264154518)、回覆 [@BossyMarvin 表達對中國深具敬意](https://x.com/elonmusk/status/2134063058825711980)）。
+
+## X 平台與資訊辨別
+
+### 2026-12-19 05:31（台北）｜轉推 Konstantin Kisin 為馬斯克收購 Twitter 辯護
+轉推 @garrxttt（別人的貼文）：引述評論員 Konstantin Kisin 稱壓制 Hunter Biden 筆電報導傷害美國民主，並肯定馬斯克收購 Twitter 及提出願景...。
+[轉推 @garrxttt](https://x.com/elonmusk/status/2134038876893434029)｜[@garrxttt 原文](https://x.com/garrxttt/status/2134003440183660888)
+
+### 2026-12-19 09:11（台北）｜引用創作者分享：X 創作者變現正在變好
+馬斯克引用 @clavicular（別人的貼文，稱在 X 上變現收入不錯、Instagram 幾乎不給錢），表示「創作者變現正在變好」。
+[馬斯克這則](https://x.com/elonmusk/status/2134094308823159053)｜[引用 @clavicular](https://x.com/clavicular/status/2134067654038348200)
 
 ## 其他
 
-### 2026-12-18 07:06（台北）｜轉推並回覆「有效樂觀主義」
-轉推並以「🔥」回覆 @DavidSHolz（別人的貼文：「starting a new cult called effective optimism」）。
-[轉推 @DavidSHolz](https://x.com/elonmusk/status/2133700451262689688)｜[回覆 @DavidSHolz](https://x.com/elonmusk/status/2133700468841033761)
+### 2026-12-19 05:25（台北）｜轉推並認同 Joe Rogan 反駁 Lewis Hamilton 對其財富的批評
+馬斯克轉推並以「Yeah」回覆 @HKFinalThird（別人的貼文）：節錄 Joe Rogan 回應 F1 車手 Lewis Hamilton 對馬斯克龐大財富的批評，Rogan 表示寧願看到馬斯克把資金投入創新公司，而非單純捐出...。
+[轉推 @HKFinalThird](https://x.com/elonmusk/status/2134037284098072630)｜[回覆 @HKFinalThird](https://x.com/elonmusk/status/2134037299415732398)｜[@HKFinalThird 原文](https://x.com/HKFinalThird/status/2133991100767412493)
 
-### 2026-12-18 07:31（台北）｜祝賀 Mark Zuckerberg 迎接新生兒
-回覆 @finkd（別人的貼文，歡迎新生兒 Leo 並附照片），馬斯克簡短回覆「Cute」。
-[回覆 @finkd](https://x.com/elonmusk/status/2133706564468887846)｜[@finkd 原文](https://x.com/finkd/status/2133655532741517561)
+### 2026-12-19 06:56（台北）｜轉推並引用 Neuralink 受試者 Alex 分享以意念設計物品
+馬斯克轉推並引用 @neuralink（別人的貼文）：臨床試驗受試者 Alex 分享他如何運用腦機介面植入物以意念設計與製作物品。馬斯克表示 Neuralink 正協助失去心智與身體連結的人。
+[轉推 @neuralink](https://x.com/elonmusk/status/2134060215356346729)｜[馬斯克引用這則](https://x.com/elonmusk/status/2134060384978186638)｜[@neuralink 原文](https://x.com/neuralink/status/2134004912187171196)
+
+### 2026-12-19 09:42（台北）｜轉推：Big Balls 談從馬斯克學到追求真相的心態
+轉推 @ResisttheMS（別人的貼文）：引述「Big Balls」表示從馬斯克身上學到最大的功課之一就是堅持做自己認為正確的事，並形容馬斯克的心態是追求真相而非盲從眾人。
+[轉推 @ResisttheMS](https://x.com/elonmusk/status/2134102079304257872)｜[@ResisttheMS 原文](https://x.com/ResisttheMS/status/2134051329052233887)
+
+另有 1 則類似（轉推 [@Rainmaker1973 的「文明的衰落」貼文](https://x.com/elonmusk/status/2134039834775920782)）。

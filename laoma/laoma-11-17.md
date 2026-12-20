@@ -1,56 +1,56 @@
-# 今日老馬｜2026-12-18 11:00–17:00（台北）
+# 今日老馬｜2026-12-19 11:00–17:00（台北）
 
-範圍：2026-12-18 11:00–17:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 16 則
+範圍：2026-12-19 11:00–17:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）；@bot、@grok、@SpaceXSI 本時段無原創貼文｜本時段 13 則
 
 **今日重點**
-- Tesla 聖誕更新（FSD V15.1.3）在 Reality View 加入下雪冬季仙境與 Santa Mode 彩蛋（含 Optimus 坐雪橇指方向），馬斯克密集發文與轉推；另讚 Cybercab「非常特別」。
-- 轉推 Apollo 合夥人受訪：在 440 億美元融資後極度看好 SpaceX，稱其 AI 業務如超大規模雲端業者、正建置 1 GW 算力，並提馬斯克 2027 年目標超過 10 GW。
-- 馬斯克分享在海湖莊園 G20 峰會與印度總理莫迪的晚宴合照及幕後花絮，並持續推廣 @Bot 用法。
+- Anthropic 宣布下一代 Opus 起封鎖 Claude 用於 LLM 預訓練研究，並延後自家下次主要預訓練至少六週；馬斯克回覆批評這類「安全護欄」波及過廣（如 Tim Sweeney 做數學研究竟遭停權），恐負面影響所有科技開發。
+- 轉推 @__alpoge__ 長文說明在黎曼猜想（RH／GRH）Lean 形式化證明中遭遇 Claude 密碼學與數論護欄頻頻拒絕的經過。
+- 轉推 Tesla 車內 Grok 簡訊回覆過長問題已修復，以及二手 Cybertruck 近 90 天漲價 21% 並超過新車原價。
 
 ## Tesla
 
-### 2026-12-18 13:13（台北）｜聖誕更新推 Reality View 冬季仙境下雪模式（FSD V15.1.3）
-馬斯克引用並轉推 @Tesla 官方影片，另發文展示聖誕更新中的「Winter wonderland mode」，稱 Tesla Reality View 可把任何場景變成冬季仙境。他並轉推 @SawyerMerritt（別人的貼文，指出 FSD V15.1.3 的 Santa Mode 在 Reality View 加入下雪、紅綠轉向箭頭、火箭推進器雪橇，且 Optimus 會坐在雪橇後方指向轉彎方向）與 @aelluswamy（「Prompt: “Let it snow”」）。
-[馬斯克引用 @Tesla](https://x.com/elonmusk/status/2133792828463489118)｜[轉推 @Tesla](https://x.com/elonmusk/status/2133793074295738419)｜[馬斯克發文](https://x.com/elonmusk/status/2133804453341868472)｜[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2133795777302368552)｜[轉推 @aelluswamy](https://x.com/elonmusk/status/2133807898425700759)
-
-### 2026-12-18 14:02（台北）｜引用 Cybercab 首席工程師訪談：稱 Cybercab 非常特別
-馬斯克引用 @Cyber_Trailer（別人的貼文，附 Cybercab 首席工程師 @EricETesla 在邁阿密啟動前談產品開發歷程的影片），寫道「Cybercab is something special」。
-[馬斯克這則](https://x.com/elonmusk/status/2133805106453770650)｜[引用 @Cyber_Trailer](https://x.com/Cyber_Trailer/status/2133043822787727410)
-
-### 2026-12-18 14:53（台北）｜轉推：車主實測「Hey Grok」語音導航 40 分鐘零接管通勤
-轉推 @Rustavi（別人的貼文，附影片）：車主說出「Hey Grok, take me to work」後，歷時 40 分鐘通勤、零人工接管順利抵達辦公室。
-[轉推 @Rustavi](https://x.com/elonmusk/status/2133817815333519731)｜[@Rustavi 原文](https://x.com/Rustavi/status/2132904289798381575)
+### 2026-12-19 12:30（台北）｜轉推：二手 Cybertruck 近 90 天上漲 21%，成交價已高於原價
+轉推 @niccruzpatane（別人的貼文，呼應馬斯克稍早對二手 Tesla 漲價的發文）：指二手 Tesla Cybertruck 已經以高於新車原價的價格成交，近 90 天二手價上漲 21%。
+[轉推 @niccruzpatane](https://x.com/elonmusk/status/2134144318868767207)｜[@niccruzpatane 原文](https://x.com/niccruzpatane/status/2134093338487775444)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-18 11:16（台北）｜轉推：重申 Trump 帳戶 SpaceX 贈股每月續捐
-轉推 @GuntherEagleman（別人的貼文）：整理馬斯克稍早回應，強調家長不必擔心錯過下週首波就領不到免費 SpaceX 股份，SpaceX 與馬斯克每月都會隨更多孩子帳戶啟用而持續增捐。
-[轉推 @GuntherEagleman](https://x.com/elonmusk/status/2133763329210654819)｜[@GuntherEagleman 原文](https://x.com/GuntherEagleman/status/2133752988091003363)
-
-### 2026-12-18 13:14（台北）｜轉推：Apollo 合夥人稱 440 億美元融資後極度看好 SpaceX
-轉推 @muskonomy（別人的貼文，引述 Yahoo Finance Power Players 影片）：Apollo 合夥人 Reed Rayman 在 SpaceX 完成 440 億美元融資後表示極度看好，稱 SpaceX 的 AI 業務運作如同超大規模雲端業者、正建置 1 GW 算力，並提到馬斯克公開目標是在 2027 年建置超過 10 GW。
-[轉推 @muskonomy](https://x.com/elonmusk/status/2133793022450245835)｜[@muskonomy 原文](https://x.com/muskonomy/status/2133612631802167421)
+### 2026-12-19 15:18（台北）｜轉推：Palantir 執行長 Alex Karp 稱看好馬斯克主導的太空產業
+轉推 @Jawwwn（別人的貼文）：引述 Palantir 執行長 Alex Karp 受訪影片，表示自己支持馬斯克，對「馬斯克加上太空」持看多態度，但對一般的太空題材則沒把握。
+[轉推 @Jawwwn](https://x.com/elonmusk/status/2134186564762927603)｜[@Jawwwn 原文](https://x.com/Jawwwn/status/2133978717487800600)
 
 ## xAI／Grok
 
-### 2026-12-18 12:41（台北）｜推廣 @Bot：引用入門建議並轉推團隊化教學
-馬斯克引用 @texas_twins_dad（別人的貼文，建議新手讓 Grok Bot 存取信箱與簡訊並請它提出提升效率的做法），號召「Try it out! @Bot」；隨後轉推 @akarixbt（別人的貼文，附 [長文指南](https://x.com/i/article/2129037711004614656)，分享如何像管理聰明員工一樣把一個 Grok Bot 變成自動運作的團隊）。
-[馬斯克引用這則](https://x.com/elonmusk/status/2133784622580527429)｜[引用 @texas_twins_dad](https://x.com/texas_twins_dad/status/2133774082684715428)｜[轉推 @akarixbt](https://x.com/elonmusk/status/2133785827058896939)
+### 2026-12-19 12:07（台北）｜轉推：Grok 團隊修正 Tesla 車內傳簡訊回覆過長問題
+轉推 @Teslarati（別人的貼文）：指出由 @aidan_bau 帶領的 Grok 團隊已解決用戶抱怨在 Tesla 車內使用 Grok 傳簡訊時回覆過長的問題，對比影片顯示回覆更快且整體流程更精簡。
+[轉推 @Teslarati](https://x.com/elonmusk/status/2134138645825061239)｜[@Teslarati 原文](https://x.com/Teslarati/status/2134131830034940349)
+
+### 2026-12-19 15:11（台北）｜引用用戶分享：把 Grok Bot 當真人互動回答品質提升十倍
+馬斯克引用 @aura_explora（別人的貼文，稱不再把 Grok Bot 當搜尋欄、改當真人對話後，得到的回答好上十倍），認同回覆「Yes, this is the way」。
+[馬斯克這則](https://x.com/elonmusk/status/2134184809169829960)｜[引用 @aura_explora](https://x.com/aura_explora/status/2134166847956148369)
+
+## AI 與資料中心
+
+### 2026-12-19 11:41（台北）｜轉推 @__alpoge__ 長文：談黎曼猜想 Lean 證明受 Claude 密碼學護欄干擾
+轉推 @__alpoge__（別人的貼文）：作者說明 Claude 近數週在密碼學與相關數論上設有嚴格內外安全護欄，導致整理黎曼猜想（RH／GRH）與新定義相關 Lean 形式化證明時屢遭中斷與拒絕，他一度改用較弱模型倉促產出品質不佳的 Lean 並為此致歉，同時稱同事 Luke Sernau 已克服困難並產出大幅簡化且高品質的 Lean 結果。
+[轉推 @__alpoge__](https://x.com/elonmusk/status/2134131962143215795)｜[@__alpoge__ 原文](https://x.com/__alpoge__/status/2134034224642773475)
+
+### 2026-12-19 12:58（台北）｜評 Anthropic 封鎖 Claude 用於 LLM 預訓練研究：護欄波及範圍過大
+馬斯克回覆 Anthropic 的 @Sam_McCandlish（別人的貼文，附 [Anthropic 公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)，宣布自下一代 Opus 起封鎖 LLM 預訓練研究、自 Fable 5.2 起放慢公開模型在 LLM 研究上的能力增幅，並延後自家下次主要預訓練至少六週）。馬斯克指出，過往這類「安全護欄」的波及範圍過大，連非直接競爭的研究也受影響（例如 @TimSweeneyEpic 做數學研究帳號被停權），未來幾乎所有軟體開發都會用到 AI，若不審慎管理恐衝擊所有科技開發。他隨後於 14:46 回覆 @Dogetothemoon 並自轉，吐槽業界同時講「pre-training」和「post-training」卻不講「training」，主張直接叫「training」更乾淨。
+[馬斯克回覆 @Sam_McCandlish](https://x.com/elonmusk/status/2134151355094782252)｜[@Sam_McCandlish 原文](https://x.com/Sam_McCandlish/status/2134118897267728668)｜[馬斯克吐槽術語](https://x.com/elonmusk/status/2134178619870396676)｜[自轉該則](https://x.com/elonmusk/status/2134178649192698324)
 
 ## 政治時事
 
-### 2026-12-18 11:18（台北）｜海湖莊園 G20 峰會：與印度總理莫迪合影及幕後花絮
-馬斯克先轉推並單獨貼出 @cb_doge（別人的貼文）所發馬斯克與印度總理 Narendra Modi 在 G20 晚宴的合照；隨後引用 @FirstLadyOffice（別人的貼文，「G20 // Mar-a-Lago 2026 Behind the Scenes」四張照片），註明「At the G20」。
-[轉推 @cb_doge](https://x.com/elonmusk/status/2133763707855372603)｜[馬斯克貼圖](https://x.com/elonmusk/status/2133763730282536970)｜[馬斯克引用 @FirstLadyOffice](https://x.com/elonmusk/status/2133783773720330638)
-
-## X 平台與資訊辨別
-
-### 2026-12-18 13:58（台北）｜轉推 John Cleese 批 BBC 新聞選材偏見
-轉推 @JohnCleese（別人的貼文）：稱其所引貼文足以說明 BBC 的可恥偏見，質疑 BBC 刻意挑選新聞以推銷覺醒敘事。
-[轉推 @JohnCleese](https://x.com/elonmusk/status/2133804051833729190)｜[@JohnCleese 原文](https://x.com/JohnCleese/status/2133693958601802002)
+### 2026-12-19 15:14（台北）｜引用 David Sacks 評論巴菲特遺囑外洩與慈善捐贈
+馬斯克引用 @dnapway（別人的貼文，節錄 David Sacks 在節目中稱 Warren Buffett 外洩遺囑並將財產捐給左翼 NGO，是在意《紐約時報》與主流媒體評價的「obituary-maxing」，與卡內基興建圖書館、公園等公共建設的傳統不同），簡短回「Yeah」。
+[馬斯克這則](https://x.com/elonmusk/status/2134185595442270462)｜[引用 @dnapway](https://x.com/dnapway/status/2134107180320035067)
 
 ## 其他
 
-### 2026-12-18 11:19（台北）｜轉推 @beffjezos 提問「誰在打造 love bench？」
-轉推 @beffjezos（別人的貼文，引用 Ilya Sutskever 舊文並問「Who's building love bench?」）。
-[轉推 @beffjezos](https://x.com/elonmusk/status/2133764102711546365)｜[@beffjezos 原文](https://x.com/beffjezos/status/2133488597382648103)
+### 2026-12-19 12:35（台北）｜回覆並轉推 @SirWiseSam 迷因圖
+馬斯克回覆並轉推 @SirWiseSam（別人的貼文，為一張針對馬斯克的配圖），回應「So true 😂」，並於 14:48 在同串再補發一張配圖表示「Also 😂」。
+[回覆 @SirWiseSam](https://x.com/elonmusk/status/2134145654066930059)｜[轉推 @SirWiseSam](https://x.com/elonmusk/status/2134145673268224021)｜[補充配圖](https://x.com/elonmusk/status/2134178951312609679)
+
+### 2026-12-19 15:15（台北）｜轉推 Barrow 神經學研究所稱與 Neuralink 合作
+轉推 @mtlawton（別人的貼文，引用馬斯克稍早關於 Neuralink 的貼文）：表示很高興能在 @BarrowNeuro（Barrow 神經學研究所）與馬斯克及 @neuralink 展開合作。
+[轉推 @mtlawton](https://x.com/elonmusk/status/2134185864645267738)｜[@mtlawton 原文](https://x.com/mtlawton/status/2134082371028992045)
