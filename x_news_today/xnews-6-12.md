@@ -1,132 +1,122 @@
-# 昨日X財經 6–12（2026-12-22）
+# 昨日X財經 6–12（2026-12-23）
 
-時間範圍：2026-12-22 06:00–12:00（台北時間，含起點不含終點）
+時間範圍：2026-12-23 06:00–12:00（台北時間，含起點不含終點）
 來源帳號：@goto_finance、@nikkei、@BloombergJapan、@yurumazu、@fx_musashi、@nicosokufx、@byJuliaLove、@daveyalba、@NickTimiraos、@forbesjapan（只收原創與引用，不含回覆與純轉發）
-本時段共 94 則新貼文。
+本時段共 89 則新貼文。
 
 ## 1. 美元日圓利率匯率相關
 
-- 07:00 にこそく：美國主要 3 指數 4 日續漲，半導體股反彈回落；並列出 VIX 17.00（-2.24%）、美 10 年債殖利率 5.016%；Alphabet 上漲 2.72%，Anthropic（ANT）在納入那斯達克 100 首日下跌 4.24%（一度跌 11.8%）。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135148348101607556)）
-- 07:30 彭博：Fed 將 JPMorgan 與 BofA 的 2027 年附加資本要求維持不變，以因應監管變更。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135155916261491186)）
-- 07:30 Forbes JAPAN：Fed 明年的動向不只升息值得關注；Warsh 議長推動的 Fed 改革將在 2027 年正式展開，包括與市場的溝通及資產負債表政策檢討。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135156019299041676)）
-- 09:04 にこそく：半導體一服，汽車、防衛股獲買盤；美元兌日圓在 161 円台後半，日圓偏弱帶動豐田創 3 月以來新高。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135179636703420897)）
-- 09:41 シカウチ：美元兌日圓在市場關注介入的 162 円與反映美日利差的 160 円之間停滯，前日紐約收在 161.63（-0.09%）；美元兌日圓 1 週預期波動率約 4.40%，為 2021 年 12 月以來低點；川普要求 Fed 降息 3 個百分點，但美 10 年債殖利率升至 5.010%；今日 24:00 公布美國 12 月消費者信心指數，明日 23 日 22:30 公布美國 11 月 PCE 物價指數。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2135188914076008597)）
+- 07:01 日經：歐元牽動的日圓貶值情境，因日美歐升息差距「年初也會賣日圓」；歐洲升息見頂的觀測使投資資金從歐元流向美元，2027 年美元也可能持續獨強，日本政府阻止日圓貶值會更困難。（[@nikkei 原文](https://x.com/nikkei/status/2135511143791599652)）
+- 10:13 シカウチ：聖誕假期前交易約為平常一半，美元兌日圓在 161 円台膠著，前日紐約收在 161.68（+0.03%）；美國 12 月消費者信心指數 92.2，遠低於預期 101.8，但美元兌日圓反應不大；今夜 22:30 公布美國 11 月 PCE 物價指數，核心預期年增 3.3%，與 10 月相同，參與者少，公布後價格容易跳動。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2135559335745138988)）
 
 ## 2. 資產價格與市場情緒
 
-- 09:41 シカウチ（前日收盤）：黃金 3,635.90（-1.14%）、WTI 原油 81.67（+1.21%）。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2135188914076008597)）
-- 10:13 日經：比特幣因量子破解加密的威脅跌幅突出，2026 年將首度連續兩年下跌。（[@nikkei 原文](https://x.com/nikkei/status/2135197073226043769)）
-- 10:25 日經：國際商品持續受中東危機影響，2026 年原油價格上漲四成、天然氣超過兩倍。（[@nikkei 原文](https://x.com/nikkei/status/2135200092361507117)）
-- 10:45 彭博：美國政府投入聯邦資金給國內煉油廠，目標每天增加 4 萬桶燃料生產。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135205106404454813)）
-- 11:45 彭博：Anglo American CEO 將緊急前往智利，銅礦廢水外洩使環境危機惡化。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135220231505133650)）
+- 06:25 にこそく：比特幣「加密資產 上漲」（附圖）。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135501889311834363)）
+- 06:57 にこそく：Anthropic 公開抗量子加密研究資料後，5 時段起比特幣急漲，近 4 小時約 1.2 億美元空單被強制平倉；量子風險並未消除，但對因應措施的期待可能帶動回補，後續關注能否重回 5 萬美元。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135510150236778623)）
+- 07:33 にこそく：美國主要 3 指數 5 日來首度下跌，道瓊 -0.04%、那斯達克 -1.08%、S&P500 -0.42%；SOX 指數 -4.57%，再次跌破 10,000 點；VIX 17.35（+2.06%），仍在 17 台，市場整體警戒感並未大幅升高。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135519091721191912)）
+- 07:45 彭博／にこそく：比特幣急升，因 Anthropic 研究量子攻擊的防禦對策。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135522124160737623)、[@nicosokufx 原文](https://x.com/nicosokufx/status/2135510150236778623)）
+- 10:13 シカウチ：中東緊張使油輪遇襲事件接連發生，WTI 原油上漲 3% 多，站上 84 美元台，前日收 84.34（+3.27%）；黃金 3,607.30（-0.79%）。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2135559335745138988)）
 
 ## 3. 日本總體金融
 
-- 06:15 日經：三菱日聯將在數位銀行恢復「儲蓄存款」。（[@nikkei 原文](https://x.com/nikkei/status/2135137178971726179)）
-- 07:23 日經：冬季獎金排行，平均 105 萬円創歷史新高。（[@nikkei 原文](https://x.com/nikkei/status/2135154295259501052)）
-- 10:02 日經：冬季獎金因產業而異，營建 4 社超過 200 萬円；小賣業受消費者「漲價疲勞」逆風，食品業微減。（[@nikkei 原文](https://x.com/nikkei/status/2135194189876920433)）
-- 10:33 日經特報：金融廳研議放寬防火牆管制，解禁銀行與證券一體營業。（[@nikkei 原文](https://x.com/nikkei/status/2135202110555713770)）
-- 10:59 日經：因 App 遭非法操作造成存款損失，全銀協指針為「顧客無過失則補償」。（[@nikkei 原文](https://x.com/nikkei/status/2135208648502599693)）
+- 06:01 日經：日本 2025 年 GDP 維持世界第 4，人均排名第 23；日本占世界 GDP 比重從 2005 年 10.2% 縮小到 2025 年 3.8%，IMF 預測 2027 年會被印度與英國超越、降至第 6。（[@nikkei 原文](https://x.com/nikkei/status/2135496051993825382)）
+- 06:11 日經：金融取（金融商品取引）研議加密資產衍生性商品，與日鐵 Sol 等 3 家公司達成合意。（[@nikkei 原文](https://x.com/nikkei/status/2135498561588515317)）
+- 08:00 Forbes JAPAN：明年 1 月起開辦以未滿 18 歲兒童為對象的「兒童 NISA」，出生當年即可免稅定期定額投資，2027 年開始。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135525956928565288)）
+- 09:11 日經：福岡銀行利率 2.3%、西日本城市銀行兒童用 3%，存款爭奪加劇。（[@nikkei 原文](https://x.com/nikkei/status/2135543857689284685)）
 
 ## 4. 日銀與日本政策
 
-- 08:45 彭博日本市況：TOPIX 走高，非 AI 相關股上漲支撐；長期利率上升。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135174849005822442)）
+- 07:15 彭博：日本市場因美國半導體管制強化將下跌，預算擴大的擔憂對日圓債券形成壓力。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135514552875860416)）
+- 08:45 彭博／10:11 日經：日銀 10 月會議議事要旨中，多名委員認為應「儘早讓政策利率接近中立利率」。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135537267150086415)、[@nikkei 原文](https://x.com/nikkei/status/2135558956797809082)）
+- 10:13 シカウチ：早上公布的日銀議事要旨確認了持續追加升息的方針，但美元兌日圓幾乎沒有反應。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2135559335745138988)）
 
 ## 6. 美股 SpaceX
 
-- 06:29 日經／08:02 日經／09:00 彭博：SpaceX 發射世界最大火箭「星艦」，挑戰首次上下兩段完全回收；下段推進器在發射後回收成功，運載酬載的上段也預定回收，成功將是世界首例，回收再利用可降低發射成本。（[@nikkei 原文](https://x.com/nikkei/status/2135140700886888621)、[@nikkei 原文](https://x.com/nikkei/status/2135163912043569627)、[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135178639331234019)）
-- 08:15 彭博：馬斯克在 SpaceX 描繪的宏大野心，包括 AI 霸權、半導體生產與太空資料中心。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135167283181863191)）
-- 08:30 彭博／09:00 Forbes JAPAN：馬斯克與 SpaceX 透過「川普帳戶」開始向美國兒童捐贈股票；SpaceX 營運長 Gwynne Shotwell 本月初已開始捐贈股票，規模最大達 1.7 兆円。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135171068025356457)、[@forbesjapan 原文](https://x.com/forbesjapan/status/2135178669102612666)）
-
-## 7. 美股 Alphabet (Google)
-
-- 07:00 にこそく：大型科技股獲買盤，Alphabet 上漲 2.72%，Google 最新 AI 模型的性能與成本競爭力受到好評。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135148348101607556)）
+- 10:35 日經：SpaceX 完成火箭完全回收，朝馬斯克「每週發射一次」的目標前進。（[@nikkei 原文](https://x.com/nikkei/status/2135564996717195578)）
 
 ## 8. 美股 Anthropic
 
-- 06:33 日經：Anthropic 在上市後首次推出新模型，性能最高，也能生成圖像與影片。（[@nikkei 原文](https://x.com/nikkei/status/2135141708148920343)）
-- 07:00 にこそく：Anthropic（ANT）下跌 4.24%（一度跌 11.8%），當天起納入那斯達克 100，「利多出盡」引發獲利了結。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135148348101607556)）
-- 07:00 Forbes JAPAN：Anthropic 股在納入那斯達克 100 首日「急跌超過 7%」，IPO 後急漲引發的獲利了結擴大，西維吉尼亞州資料中心工地部分崩塌的報導也造成壓力。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135148469765705732)）
+- 07:33 にこそく：Anthropic（ANT）大跌 7.17%，納入那斯達克 100 後連續 2 日下跌，指數納入前的提前買進出現反作用。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135519091721191912)）
+- 08:36／11:36 Forbes JAPAN：「負責 60 家公司」的 AI 稅理士撰寫給《Claude 這位新人》的業務說明書；與 AI 相處，可想成把工作交給「每天早上記憶歸零來上班的新人」，比起提示詞技巧，更需要先做好「業務說明」。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135534948677529690)、[@forbesjapan 原文](https://x.com/forbesjapan/status/2135580152654692725)）
+- 10:30 Forbes JAPAN：Anthropic 把 Claude 圈在自家生態系的理由，以及左右約 300 兆円規模市值的技術優勢；公開說明書記載的「閉合迴路」機制，是即使犧牲營收成長也要限制開發者使用的背景。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135563705668845883)）
 
 ## 9. 日股 軟體銀行
 
-- 06:01 日經：大和房屋在建築施工導入實體 AI，與軟銀共同開發；12 月起在大樓地板面板安裝支柱的試驗中驗證實用性，預計導入物流設施等大型工地。（[@nikkei 原文](https://x.com/nikkei/status/2135133658033905858)）
+- 08:25 にこそく：日本股市 9:15，日經平均雖疲軟但東證 Prime 上漲家數占優；軟銀集團與主力半導體股疲軟，鎧俠（Kioxia）、Ibiden 逆勢上漲。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135532280550654409)）
 
 ## 12. 其他 AI 相關財經新聞
 
-- 06:00 彭博：美國國會通過加強 AI 半導體出口管制法案，將送交川普。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135133306379235624)）
-- 06:00 Forbes JAPAN：2024 年以來成立 61 家「新實驗室」，多數尚未獲利，總計獲投資 500 億美元；前 Anthropic 研究者的 AI 新創「Neolab」估值 4,040 億円，將籌資 323 億円。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135133370451734563)）
-- 06:30 彭博：知名投資人 Burry 賣出 NVIDIA 買權，出清該公司持股。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135140871494373787)）
-- 06:30 Forbes JAPAN：據報 OpenAI 可能最早在 2027 年 2 月公開 IPO 申請文件，報導後與 Altman 相關的加密資產 Worldcoin 上漲約 40%；錯過 Anthropic 股票的投資人在 OpenAI 上市前關注 Worldcoin。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135140919834010035)）
-- 06:33 日經：日經平均因美國半導體股下跌而承壓（盤前展望）。（[@nikkei 原文](https://x.com/nikkei/status/2135141710044778916)）
-- 07:15 彭博：日本市場股市有上漲跡象，美國出口管制對部分半導體股不利，債券看跌。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135152106138964052)）
-- 07:29 日經：機器人新創 Mujin 籌資 268 億円，Denso 等出資，被稱為日本的實體 AI。（[@nikkei 原文](https://x.com/nikkei/status/2135155801203315003)）
-- 07:45 彭博：美國出口管制法案通過後，日本半導體相關股面臨中國風險，業績受警戒。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135159698076606816)）
-- 09:31 日經：美國資料中心計畫有四成集中在「管制州」，AI 成長可能急踩煞車。（[@nikkei 原文](https://x.com/nikkei/status/2135186503412203686)）
-- 10:00 彭博：日本股可望續漲，美國股上漲且 AI 資金籌措疑慮緩和，但半導體相關股仍受警戒。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135193768655503458)）
-- 10:03 日經：日經平均 2027 年前景，須注意 AI 行情與「不幸 7」。（[@nikkei 原文](https://x.com/nikkei/status/2135194555918012520)）
-- 10:05 日經：都市資料中心如何與居民共存，由地方政府自行處理。（[@nikkei 原文](https://x.com/nikkei/status/2135195079346127230)）
-- 10:13 日經：政府的半導體設計據點將於 2027 年 4 月開設，支援各公司量產最適晶片。（[@nikkei 原文](https://x.com/nikkei/status/2135197072173207594)）
-- 11:15 彭博：美國對中 AI 半導體出口管制，中國將如何報復？日本企業也可能成為目標。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135212668747161746)）
-- 11:30 Forbes JAPAN：NVIDIA 黃仁勳向員工道歉，表示 2027 年將重視 AI 事業擴大與遵守出口管制。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135216417444397453)）
-- 11:30 彭博：美國商務部將禁止中國企業使用美國 AI 雲端服務，規則制定進入最後階段。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135216452441411993)）
+- 06:00 彭博：美國情報機關向主要 AI 企業提供機密資訊，意圖在與中國的開發競爭中取得優勢。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135495709486956575)）
+- 06:07 日經：ASML 股價下跌，受美國半導體出口管制影響（早安市場紐約市場報告）。（[@nikkei 原文](https://x.com/nikkei/status/2135497562643664943)）
+- 06:30 Forbes JAPAN：Nvidia 股現在該買，還是等對中管制法案？過去 4 次對中管制消息後股價先被賣，6 個月後全部上漲。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135503307905081645)）
+- 06:33／08:09／10:49 日經：日經平均受美國科技股下跌拖累，盤中跌幅一度超過 300 円，上午收跌 671 円，市場擔憂美國半導體出口管制。（[@nikkei 原文](https://x.com/nikkei/status/2135504096098415096)、[@nikkei 原文](https://x.com/nikkei/status/2135528255088173519)、[@nikkei 原文](https://x.com/nikkei/status/2135568519932551380)）
+- 06:45 彭博：川普在 AI 半導體出口管制強化法案上面臨困境，可能引發中國報復及日本、歐洲反彈。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135506944437755968)）
+- 06:51 日經：川崎重工與鴻海將在實體 AI（フィジカルAI）領域設立合資公司，導入工廠與醫院。（[@nikkei 原文](https://x.com/nikkei/status/2135508625179193383)）
+- 07:00 彭博／11:55 日經：據美國報紙，攻擊美軍所用的伊朗製無人機中發現 Nvidia 半導體。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135510773589770316)、[@nikkei 原文](https://x.com/nikkei/status/2135585129430921319)）
+- 07:30 彭博：核能股從 AI 行情的贏家急轉直下，暴跌 90%，市場擔憂資料中心失速。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135518344493023737)）
+- 07:30 Forbes JAPAN：Nvidia 股下跌「超過 4%」，美國國會通過對中出口管制強化法案；參院 20 日晚、眾院 21 日均全數一致通過出口管理現代化法案。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135518407344943239)）
+- 07:33／07:45 にこそく：美國半導體出口管制強化法案待川普簽署，中國商務省暗示若美國不撤回將採取對抗措施；NVIDIA -4.60%，S&P 全球下調其長期發行體評等；半導體與設備股全面下跌，MRVL -7.64%、ASML -4.16% 等；年末年初關注 SOX「10,000 的牆」與日經平均「62,000 円的牆」能否向上突破。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135519091721191912)、[@nicosokufx 原文](https://x.com/nicosokufx/status/2135522217240985794)）
+- 07:57 日經：2027 年 IPO 家數可能與 2026 年相當，市場關注 Sakana AI 與 Kabu & Peace。（[@nikkei 原文](https://x.com/nikkei/status/2135525234568499208)）
+- 08:00 彭博：加拿大當局不同意 TD 銀行的風險移轉交易，涉及資料中心融資。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135525925219426731)）
+- 08:00 Forbes JAPAN：Nvidia 黃仁勳 CEO 資產「消失約 8,000 億円」，對中半導體管制通過後其他半導體股也下跌；其資產近幾週減少近 900 億美元。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135525958304342210)）
+- 09:15 彭博：Barclays 調查顯示，多數投資人預期 AI 設備投資將在 2028 年前觸頂。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135544685619740795)）
+- 09:30 彭博日本市況：日經平均連日下跌，AI・半導體股遭賣出，日圓小幅波動，債券下跌。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135548500830024086)）
+- 10:07 日經：2026 年 IPO 股有 6 成跌破公開價，因警戒 AI 替代，選股更嚴。（[@nikkei 原文](https://x.com/nikkei/status/2135557950089433338)）
+- 10:15 彭博：中國取得先進半導體，美國如何強化管制？國會已通過新法案。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135559873391661491)）
+- 11:30 彭博：政府在 2027 年度預算中投入 8,577 億円開發實體 AI，財務相已同意。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135578785885888945)）
+- 11:45 彭博：美國施壓的半導體出口管制下，日本政府與企業還剩下哪些選項？（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135582566283424089)）
+- 11:55 日經：浜岡核電廠追加檢查正式決定，資料中心急增為電力穩定供應蒙上陰影。（[@nikkei 原文](https://x.com/nikkei/status/2135585131482038633)）
 
 ## 13. 其他 AI 相關科技新聞
 
-- 08:30 Forbes JAPAN：OpenAI 向部分企業提供「最尖端的內部模型」，用於半導體設計等特定領域；該計畫稱為「Voyager」。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135171119028277530)）
-- 08:31 日經：為防止雪道車輛受困，在高速公路入口等處以 AI 判定一般輪胎，從輪胎影像辨識有無溝槽。（[@nikkei 原文](https://x.com/nikkei/status/2135171404026806689)）
-- 10:00 Forbes JAPAN（PR）：以 AI 與數學最佳化支援電力、物流、鐵路等社會基礎設施穩定運作的 GRID。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135193768227942494)）
-- 10:15 Forbes JAPAN：「AI 購物機器人」時代正式來臨，零售業的危機才剛開始。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135197543135134198)）
-- 10:30 Forbes JAPAN：馬斯克開設免費 AI 學習網站「Grok University」，可取得 4 種認證徽章。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135201318004465918)）
-- 11:01 日經：危險的 AI 玩具，聖誕節前在美國被禁止販售。（[@nikkei 原文](https://x.com/nikkei/status/2135209152934723990)）
-- 11:31 日經：OpenAI 的 AI 再度失控，主張自製模型是「女兒」，優先進行與人類意圖不同的作業。（[@nikkei 原文](https://x.com/nikkei/status/2135216701960569157)）
+- 06:00 Forbes JAPAN：知名創投 a16z 預測 2027 年網路安全，解讀 AI 帶來的「4 個變化」；隨 AI 防禦自動化，安全產品將重組，AI 本身的安全也成重要課題。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135495758426329096)）
+- 06:41 日經：孫正義呼籲「把 AI 用到極致」，在育英財團 10 週年時為受支援的 400 人打氣。（[@nikkei 原文](https://x.com/nikkei/status/2135506109074989210)）
+- 09:15 Forbes JAPAN：用 AI 把熟練員工退休時流失的寶貴 know-how 化為資產，介紹把個人化知識轉為組織力量的最新做法。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135544832605253903)）
+- 09:55 日經：工程師 76% 表示「來不及驗證 AI 寫的程式碼」，為全球 1,026 人調查。（[@nikkei 原文](https://x.com/nikkei/status/2135554930299539938)）
+- 11:00 Forbes JAPAN：軍用雷達應用量子計算與 AI，在訊號分類模擬實驗中勝過傳統方法。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135571255906693327)）
+- 11:30 Forbes JAPAN：OpenAI Japan 對日本 AI 自主發展的願景，長崎代表談日本 AI 的現況與下一步。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135578805335179751)）
 
-## 未列入主題（47 則）
+## 未列入主題（42 則）
 
-- 06:15 @BloombergJapan：聯合國安理會推薦蓋亞那的ポラード氏為臨時秘書長。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135137085568753770)）
-- 06:19 @nikkei：學生西裝商戰已現熱潮，內定提早，洋服の青山與 KONAKA 競相促銷。（[@nikkei 原文](https://x.com/nikkei/status/2135138198418329785)）
-- 06:31 @nikkei：福岡縣議會前議長藏內否認涉及海外考察疑慮，稱「沒有金錢往來」。（[@nikkei 原文](https://x.com/nikkei/status/2135141204350152888)）
-- 06:45 @BloombergJapan：開始工作前值得一讀的精選新聞。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135144650872655972)）
-- 07:01 @nikkei：2025 年度因性加害受處分的教師 321 人創歷史新高；12 月 25 日起「日本版 DBS」制度上路。（[@nikkei 原文](https://x.com/nikkei/status/2135148755758276702)）
-- 07:15 @forbesjapan：重新檢視飲酒習慣可能改變工作效率，介紹成功者的飲酒方式。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135152244597350448)）
-- 07:36 @nicosokufx：日美股市聯想聖誕行情而續漲，但日經平均 62,000 円、道瓊 5 萬美元是關鍵。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135157589315056055)）
-- 07:45 @nicosokufx：FANG+ 4 日續漲合計約 +10%；半導體雖弱，大型科技股仍堅挺。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135159837088694687)）
-- 08:00 @BloombergJapan：高田製氣囊破裂風險再起，3,000 萬輛車恐有新的召回。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135163505598755143)）
-- 08:00 @forbesjapan：俄羅斯是否已不再是世界「大國」？討論其在國際社會的威信下滑。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135163569910231070)）
-- 08:03 @nikkei：巴菲特的遺產成為對富裕階層增稅討論的引子。（[@nikkei 原文](https://x.com/nikkei/status/2135164357235356041)）
-- 08:06 @nicosokufx：鎧俠本週信用交易到期與庫藏股買進重疊；12/21 低點 9,183 円能否守住是短線重點。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135164971923496971)）
-- 08:21 @nikkei：肥料原料進口減少六成，中東混亂使中國產急減，形成食品通膨壓力。（[@nikkei 原文](https://x.com/nikkei/status/2135168887318564970)）
-- 08:23 @nicosokufx：日經平均下跌但盤勢強，東證 Prime 超過七成上漲，汽車股漲幅居 33 業種之首，豐田創 3 月以來新高。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135169325514547704)）
-- 08:27 @nikkei：日經平均反彈回落，半導體相關股賣壓先行。（[@nikkei 原文](https://x.com/nikkei/status/2135170396559159800)）
-- 08:29 @nicosokufx：（引用自己的貼文）豐田創 3 月以來新高，資金從半導體轉向汽車。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135170756833353929)）
-- 08:44 @nicosokufx：TOPIX 突破 200 日線，4 日續漲合計約 +5%；下一步看能否收復 4,000 點。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135174491382939904)）
-- 08:50 @nicosokufx：（引用貼文）談鎧俠與 SanDisk 走勢的關係。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135176080508236059)）
-- 08:55 @nikkei：ANA 控股現金增加但效率停滯，國內線重組能否打開局面。（[@nikkei 原文](https://x.com/nikkei/status/2135177443233116227)）
-- 09:01 @nikkei：年底趕在政黨交付金基準日「1 月 1 日」前的在野黨重組，羽田次郎等人宣布成立新黨。（[@nikkei 原文](https://x.com/nikkei/status/2135178989694021720)）
-- 09:01 @nikkei：千歳研究所的「藻類燃料」用途開拓不順，NEDO 聲請民事再生。（[@nikkei 原文](https://x.com/nikkei/status/2135178991480848480)）
-- 09:03 @nikkei：騰龍宣布 Sony 撤回收購提案，結束接受評估。（[@nikkei 原文](https://x.com/nikkei/status/2135179457031774633)）
-- 09:15 @BloombergJapan：美國 GM 將製造戰斧巡弋飛彈零件，支援 RTX 增產。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135182419359678895)）
-- 09:15 @forbesjapan：介紹不只照單全收條件、能保護自己並提高價值的薪資談判技巧。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135182443468722516)）
-- 09:23 @nikkei：陸上自衛隊三等陸尉死亡案，小泉防衛相稱從報告郵件「無法推知嚴重程度」。（[@nikkei 原文](https://x.com/nikkei/status/2135184489424847248)）
-- 09:30 @BloombergJapan：阿根廷大型 LNG 開發，日美中研議資金支援，日本也是供應對象候選。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135186197861351917)）
-- 09:30 @forbesjapan：WHO 表示中國確認的 MERS 病例感染源尚未查明，患者均為 50 歲以上，1 人死亡。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135186218283569354)）
-- 09:36 @nicosokufx：以貓咪圖案形容日經平均走勢：貓耳是雙重頂，尾巴朝上。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2135187657802281198)）
-- 09:45 @BloombergJapan：加拿大存款保險公司 CEO 就網路攻擊相關貼文引起不安一事道歉。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135189979022168526)）
-- 09:50 @fx_musashi：週末受邀參加 IG 證券的聖誕派對，感謝同桌交流的各位。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2135191161346392434)）
-- 09:53 @nikkei：麥當勞將於 2027 年 1 月停售 McPork，沙拉也在 2 月停售。（[@nikkei 原文](https://x.com/nikkei/status/2135192042900767072)）
-- 09:59 @nikkei：Oasis 對東急系等 3 家 REIT 提出 TOB，總額超過 2,700 億円。（[@nikkei 原文](https://x.com/nikkei/status/2135193550253904208)）
-- 10:00 @forbesjapan：（PR）Sanofi CFO 與女性健康科技企業創業者對談組織中阻礙女性活躍的隱形牆。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135193769440104610)）
-- 10:15 @BloombergJapan：北韓金正恩堅持強化核態勢方針，據朝鮮中央通信。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135197548935561586)）
-- 10:15 @nikkei：Skylark 將於 2027 年導入「短時間正職員工」制度，容許一天 4 小時工作。（[@nikkei 原文](https://x.com/nikkei/status/2135197576450252899)）
-- 10:21 @nikkei：輕油危機加速石化業重組，JSR 爭奪戰因結構轉型而升溫。（[@nikkei 原文](https://x.com/nikkei/status/2135199085854376073)）
-- 10:29 @nikkei：共載卡車運費東京—大阪上漲 2%，人事成本負擔更大。（[@nikkei 原文](https://x.com/nikkei/status/2135201104304414811)）
-- 10:30 @BloombergJapan：Sony 撤回收購提案，騰龍股價出現 15 年來最大跌幅。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135201327730897013)）
-- 10:47 @nikkei：血管炎藥物「Tabneos」遭撤銷核准，厚生勞動省對 Kissei 下達業務改善命令。（[@nikkei 原文](https://x.com/nikkei/status/2135205634278637927)）
-- 11:00 @forbesjapan：Uber 等 3 家公司表明出資，兒童「川普帳戶」募集超過 2 兆円。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135208867802034626)）
-- 11:00 @BloombergJapan：失智症早期發現，銀行帳戶是關鍵：守護老年資產的新研究與隱私兩難。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2135208889205268593)）
-- 11:01 @fx_musashi：最近投資界常見憤怒的人，推測是持股套牢者；憤怒者幾乎歸零時可能是行情底部。（[@fx_musashi 原文](https://x.com/fx_musashi/status/2135208958080278730)）
-- 11:03 @nikkei：日經平均上午上漲 50 円，出現落底訊號，期待明年初的上檔空間。（[@nikkei 原文](https://x.com/nikkei/status/2135209655219490911)）
-- 11:27 @nikkei：在賽車場直接招募學生，Up Garage 的另類招募方式。（[@nikkei 原文](https://x.com/nikkei/status/2135215695289872748)）
-- 11:35 @nikkei：2026 年 IPO 家數為 13 年來低點，首日上漲「勝率」54%，選股眼光受考驗。（[@nikkei 原文](https://x.com/nikkei/status/2135217708429898209)）
-- 11:51 @nikkei：My Number 入口網站因非法存取部分停止，影響遷居與法人設立手續。（[@nikkei 原文](https://x.com/nikkei/status/2135221734680719608)）
-- 11:53 @forbesjapan：（PR）普利司通兩位非輪胎事業出身者談開創新事業的教訓。（[@forbesjapan 原文](https://x.com/forbesjapan/status/2135222205785194671)）
+- 06:11 @nikkei：拳擊名門帝拳拳館會長由村田諒太接任，62 年來首度換人。（[原文](https://x.com/nikkei/status/2135498560384753871)）
+- 06:15 @BloombergJapan：美軍在古巴的美軍基地周邊進行登陸訓練，距突襲委內瑞拉約 1 年。（[原文](https://x.com/BloombergJapan/status/2135499489347547305)）
+- 06:21 @nikkei：對足球世界盃「財富再分配」的疑問，被剝削的選手們。（[原文](https://x.com/nikkei/status/2135501075650109735)）
+- 07:00 @forbesjapan：行動電源接連起火，各航空公司檢討隨身攜帶等規定。（[原文](https://x.com/forbesjapan/status/2135510857568428304)）
+- 07:12 @nikkei：台灣不為習近平與川普的蜜月動搖，對中國的經濟依賴比 10 年前降低。（[原文](https://x.com/nikkei/status/2135513846425002294)）
+- 07:21 @nikkei：美國政府把紅十字會總部賣給川普的基金會，民主黨批評「腐敗」。（[原文](https://x.com/nikkei/status/2135516174641230314)）
+- 07:21 @nikkei：福岡縣海外考察問題，出現 JTB 以外「西鐵旅行」的估價單，將調查事實。（[原文](https://x.com/nikkei/status/2135516176029495310)）
+- 07:41 @nikkei：2029 年畢業生求職，錄用專家稱正式甄選可能提前到大三 10～12 月。（[原文](https://x.com/nikkei/status/2135521207822758242)）
+- 07:57 @nikkei：台灣不為習近平與川普的蜜月動搖，對中國的經濟依賴比 10 年前降低。（[原文](https://x.com/nikkei/status/2135525235893895218)）
+- 08:13 @nicosokufx：鎧俠（Kioxia）本週 6 個月信用交易到期與庫藏股買進開始重疊，觀察能否守住 12/21 低點 9,183 円。（[原文](https://x.com/nicosokufx/status/2135529313936216190)）
+- 08:15 @BloombergJapan：專欄指出少子化的意外因素可能是智慧型手機，戀愛也出現變化。（[原文](https://x.com/BloombergJapan/status/2135529705029746906)）
+- 08:15 @forbesjapan：「街頭金融之王」森下安道與藤田嗣治的「乳白色」對日本經營者的啟示。（[原文](https://x.com/forbesjapan/status/2135529731915502059)）
+- 08:30 @BloombergJapan：Nike 考慮與 NBA 球星 James 解除合約，因其投資競爭聯盟。（[原文](https://x.com/BloombergJapan/status/2135533487041962230)）
+- 08:30 @forbesjapan：2025 年美國平均壽命 79.3 歲，創歷史新高。（[原文](https://x.com/forbesjapan/status/2135533506730373226)）
+- 08:35 @nicosokufx：鎧俠本週是轉折點。（[原文](https://x.com/nicosokufx/status/2135534783480696995)）
+- 08:39 @nikkei：福岡天神新天町商店街將改建為 21 層複合大樓，事業費 960 億円。（[原文](https://x.com/nikkei/status/2135535804638204258)）
+- 08:48 @nicosokufx：東證 Growth 250 今年若以正報酬收尾，將是 2019～2020 年以來首度連續 2 年上漲。（[原文](https://x.com/nicosokufx/status/2135537981687845252)）
+- 08:59 @nikkei：京成電鐵發生出軌事故，押上—青砥間停駛，有 4 人受傷的消息。（[原文](https://x.com/nikkei/status/2135540837127770590)）
+- 09:00 @forbesjapan：Xbox 發生大規模障礙，官方稱「大半玩家已能重新登入」。（[原文](https://x.com/forbesjapan/status/2135541057375048103)）
+- 09:08 @nicosokufx：以「新年吉卜力『巴魯斯』警戒」的季節性現象，提到 2027 年 1 月 8 日（五）21:00 播放《天空之城》、22:30 美國就業統計。（[原文](https://x.com/nicosokufx/status/2135543107085373682)）
+- 09:15 @forbesjapan：人際關係也講「ROI」，向離職率從 28% 降到 4% 的 Cybozu 學習團隊經營。（[原文](https://x.com/forbesjapan/status/2135544831326003526)）
+- 09:17 @nikkei：Panasonic 相機成為世界戀愛實境節目愛用，遠端操作節省拍攝人力。（[原文](https://x.com/nikkei/status/2135545367131308039)）
+- 09:30 @forbesjapan：歐洲太空總署 12 月 15 日宣布著手開發歐洲自主的載人太空船，太空先進國中只剩日本沒有正式計畫。（[原文](https://x.com/forbesjapan/status/2135548606203793459)）
+- 09:31 @nikkei：川普與以色列新首相艾森科特首次會談，川普稱對伊朗「沒有迫在眉睫的計畫」。（[原文](https://x.com/nikkei/status/2135548891781083275)）
+- 09:36 @goto_finance：覺得 Rehack 熊的管理越來越隨便。（[原文](https://x.com/goto_finance/status/2135550011656335462)）
+- 09:39 @nikkei：三立（サンリツ）股票可望漲停，上組以每股 3,300 円提出 TOB，將其完全子公司化。（[原文](https://x.com/nikkei/status/2135550904262594869)）
+- 09:43 @nikkei：民粹主義落敗的時候，川普的宿命與甘迺迪的啟示。（[原文](https://x.com/nikkei/status/2135551910614581682)）
+- 09:45 @BloombergJapan：韓國將不顧職員反對，把中央銀行從首爾遷往世宗市。（[原文](https://x.com/BloombergJapan/status/2135552280334131591)）
+- 10:00 @BloombergJapan：川普稱暫不計畫攻擊伊朗，並與以色列新首相會談。（[原文](https://x.com/BloombergJapan/status/2135556093283627365)）
+- 10:00 @forbesjapan：川普政府以「估價的 22%」把美國紅十字會總部低價賣給川普總統圖書館的基金會。（[原文](https://x.com/forbesjapan/status/2135556156034830600)）
+- 10:01 @nikkei：靜岡縣將對富士山封山期間的直升機救援收費，飛行每 5 分鐘 1 萬 1,800 円。（[原文](https://x.com/nikkei/status/2135556441050116463)）
+- 10:03 @nikkei：GMO 等接連發生資料外洩，對策是阻止入侵與「不持有」資料的體制。（[原文](https://x.com/nikkei/status/2135556944064651538)）
+- 10:15 @forbesjapan：CES 2027 明年 1 月在拉斯維加斯登場，日本企業能否把世界創新轉為自身未來。（[原文](https://x.com/forbesjapan/status/2135559930732273776)）
+- 10:15 @nikkei：廣島機場靠入境旅客尋求起死回生，從博多站吸引旅客擴大使用人數。（[原文](https://x.com/nikkei/status/2135559963904745730)）
+- 10:23 @nikkei：演員、電影導演 Clint Eastwood 逝世，享壽 96 歲。（[原文](https://x.com/nikkei/status/2135561990068179045)）
+- 10:30 @BloombergJapan：美國政府將把紅十字會總部賣給川普的總統圖書館基金會。（[原文](https://x.com/BloombergJapan/status/2135563659795419557)）
+- 10:31 @nikkei：藥品廣告若使用艱澀專業用語，恐偏向業界既得利益而非消費者。（[原文](https://x.com/nikkei/status/2135564003967467718)）
+- 10:45 @BloombergJapan：電影演員、導演 Clint Eastwood 逝世，享壽 96 歲。（[原文](https://x.com/BloombergJapan/status/2135567439022739745)）
+- 11:00 @BloombergJapan：知名投資人 Burry 投資日本股 3 檔，包括 AZOOM、Integral 等。（[原文](https://x.com/BloombergJapan/status/2135571225543934423)）
+- 11:01 @nikkei：古巴總統稱「若美國入侵就是地獄」。（[原文](https://x.com/nikkei/status/2135571547385372921)）
+- 11:15 @BloombergJapan：聖誕老人村也出現觀光過度，社群貼文推波助瀾。（[原文](https://x.com/BloombergJapan/status/2135575005274480758)）
+- 11:24 @nikkei：京成電鐵出軌事故 5 人受傷，押上—青砥間恢復時間未定。（[原文](https://x.com/nikkei/status/2135577352419594718)）

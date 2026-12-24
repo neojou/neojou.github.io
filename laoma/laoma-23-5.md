@@ -1,76 +1,70 @@
-# 今日老馬｜2026-12-22 23:00–2026-12-23 05:00（台北）
+# 今日老馬｜2026-12-23 23:00–2026-12-24 05:00（台北）
 
-範圍：2026-12-22 23:00–2026-12-23 05:00（台北）｜來源：@elonmusk（61 則，含回覆、引用、轉發）、@bot（2 則原創／自串）；@grok、@SpaceXSI 本時段無原創貼文｜本時段 63 則
+範圍：2026-12-23 23:00–2026-12-24 05:00（台北）｜來源：@elonmusk（含回覆、引用、轉發）、@bot（原創串文 4 則）；@grok、@SpaceXSI 本時段無原創貼文｜本時段 37 則
 
 **今日重點**
-- Starship Flight 16（Ship 43）在軌約 21 小時後重返大氣層並於德州 Starbase 獲發射塔成功接回，結合稍早接回的 Booster 23，史上首度實現軌道級火箭完整回收（「雙重接回」）。
-- @bot 宣布 Grok Bot 正式登陸 iMessage，支援一對一與群組對話；馬斯克接連引用推廣，並稱只要加入同一個群組即可讓不同用戶的 Bot 協作。
-- 馬斯克宣布 Neuralink Blindsight 已在猴子身上成功運作 5 年並完成首次人體植入準備，僅待 FDA 核准；另透露 Tesla 年產 200 萬輛、Starlink 終端月產將破 200 萬台，Model Y 重奪歐洲最暢銷車款。
+- Tesla 完成首輛 Cybercab 對外部客戶的自動駕駛交付，馬斯克稱其「自然是自己開去交車的」；MKBHD 亦獲配 VIN 預計下週交車，另有報導指德國核准 Tesla 收購機床商 EMAG 部分業務以製造人形機器人等零件。
+- 馬斯克引用數據稱星艦僅憑 3 趟早期量產試飛、半載重量，入軌載重即超越除 Falcon 外的所有火箭；另轉發紅杉合夥人推估 SpaceX 2027 年營收可達 2,880 億美元，以及 SpaceX 澄清烏克蘭 Starlink／Starshield 支援的官方聲明。
+- @bot 宣布 Grok Bot 更新：更主動檢視已連結工具、開放全美 50 州與加英撥打電話及網頁變動監控；馬斯克亦回覆確認 Grok 5 將會非常出色。
 
 ## Tesla
 
-### 2026-12-23 00:35（台北）｜回應製造規模評價：Tesla 年產 200 萬輛，Starlink 終端月產即將破 200 萬台
-馬斯克引用 @cb_doge 轉述傳記作家 Ashlee Vance 稱過去 20 年僅馬斯克旗下公司證明能大規模擴張製造的貼文，補充表示 Tesla 已從零成長至年產 200 萬輛車、SpaceX 承擔全球約 90% 入軌載荷，且 Starlink 相控陣終端月產量即將超過 200 萬台。他隨後亦轉發 @sourceryy（別人的貼文）引述 Ashlee Vance 稱其是唯一在「中國等級規模」推進製造業的評論。
-[引用 @cb_doge](https://x.com/elonmusk/status/2135413992436748494)｜[轉推 @sourceryy](https://x.com/elonmusk/status/2135447387959394533)
+### 2026-12-24 01:07（台北）｜首輛 Cybercab 自動駕駛交付外部客戶，MKBHD 獲配 VIN 下週交車
+馬斯克引用 @MattHolm3（別人的貼文）抵達影片宣布「首輛 Cybercab 交付給外部客戶」，隨後補充回覆「它自然是自己開去交車的」，並轉發 @aelluswamy（別人的貼文）稱此為新時代開端。稍後馬斯克再轉發 @MKBHD（別人的貼文）宣布已取得下週交車的 Cybercab VIN，以及 @cb_doge（別人的貼文）提及 MKBHD 曾表示若 Tesla 在 2027 年前交付低於 3 萬美元的 Cybercab 就上鏡頭剃光頭。
+[馬斯克這則（首輛交付）](https://x.com/elonmusk/status/2135784277367533998)｜[引用 @MattHolm3](https://x.com/3086588857/status/2135781925860110636)｜[馬斯克補充回覆](https://x.com/elonmusk/status/2135785442687795521)｜[轉推 @aelluswamy](https://x.com/elonmusk/status/2135805978595742003)｜[轉推 @MKBHD](https://x.com/elonmusk/status/2135794938126463051)｜[轉推 @cb_doge](https://x.com/elonmusk/status/2135799603706622182)
 
-### 2026-12-23 00:37（台北）｜強調 Model Y 雖比二、三名更貴仍是全球最暢銷車款
-馬斯克引用 @SawyerMerritt（別人的貼文）指出 Tesla Model Y 於 2026 年 11 月在歐洲創下 26,129 輛登錄數（年增 132%），重登 2026 年迄今歐洲最暢銷車款寶座。馬斯克回應稱，儘管 Model Y 售價高於第二與第三名車款，依然是全球最暢銷的汽車。
-[引用 @SawyerMerritt](https://x.com/elonmusk/status/2135414355638563304)｜[@SawyerMerritt 原文](https://x.com/243013409/status/2135395318439027057)
+### 2026-12-24 02:34（台北）｜德國核准 Tesla 收購機床廠 EMAG 部分業務，用於人形機器人等零件製造
+針對 @WOLF_Financial（別人的貼文）報導德國競爭監管機構核准 Tesla 收購德國高精度工廠機床商 EMAG 的部分業務（包含以電力與雷射塑形金屬零件的機床、智慧財產權與員工，未公布交易金額，監管機構指出 Tesla 使用此類機床製造包含人形機器人在內的產品零件），馬斯克回覆「需要許多機器來製造用來製造機器的機器...」。
+[回覆 @WOLF_Financial](https://x.com/elonmusk/status/2135806193591550006)｜[@WOLF_Financial 原文](https://x.com/WOLF_Financial/status/2135696253748953284)
 
-### 2026-12-23 01:07（台北）｜引用育兒 Podcast 稱讚 FSD：強調 Tesla 自動駕駛很棒
-馬斯克引用他人貼文分享 Instagram 育兒 Podcast（twoparentsandapod）稱讚「Tesla FSD 是未來」的片段，並留言表示「Tesla self-driving is awesome」。
-[引用該貼文](https://x.com/elonmusk/status/2135422058850816395)｜[原貼文](https://x.com/87101095/status/2135272972210606195)
+### 2026-12-24 00:27（台北）｜認同「中國正以太陽能取代石油」觀察
+馬斯克引用 @1123808797556920325（別人的貼文）「China is replacing oil with solar.」，簡短回覆「Yup」表示認同。
+[馬斯克這則](https://x.com/elonmusk/status/2135774321775960291)｜[引用原文](https://x.com/1123808797556920325/status/2135763660312023501)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-23 00:12（台北）｜轉發 @SpaceX 反擊亞利桑那州檢察長，重申 500 億美元超級電腦專案
-馬斯克轉發 @SpaceX 貼文，指亞利桑那州檢察長 Kris Mayes 持續針對 SpaceX 擬於 Cochise 郡興建的超級電腦專案誤導當地民眾，並強調該案代表 500 億美元投資、數千個高薪工作機會，以及為當地學校與公共服務帶來的可觀稅收。
-[轉推 @SpaceX](https://x.com/elonmusk/status/2135408235431514258)｜[@SpaceX 原文](https://x.com/34743251/status/2135404936447889785)
+### 2026-12-24 02:30（台北）｜星艦三趟早期量產試飛入軌載重超越除 Falcon 外所有火箭；續分享雙回收影片與團隊故事
+馬斯克引用 @ApoStructura（別人的貼文）指出，星艦僅靠 3 趟早期量產飛行、約一半標準載重，入軌總載重便已超越除 Falcon 以外的所有火箭。本時段他另引用 @SpaceX 發布的 Super Heavy 與 Starship 43 接回影片並評「在數位超級智慧出現前由人類打造」，對軌道每公斤理論最低成本貼文回覆「True」，並轉發及回覆 @anomsiiwa（別人的貼文）介紹五位來自大學賽車與汽車製造業背景的星艦／猛禽副總裁（稱讚 SpaceX 有許多了不起的人才），同時轉發 @TimBuzza64、@parisingh、@jayplemons（引述 Joe Rogan）對雙回收的讚嘆。
+[馬斯克這則（載重）](https://x.com/elonmusk/status/2135805341401329983)｜[引用 @SpaceX（S43）](https://x.com/elonmusk/status/2135794243004502515)｜[引用 @SpaceX（Super Heavy）](https://x.com/elonmusk/status/2135777174116589917)｜[引用入軌成本分析](https://x.com/elonmusk/status/2135766137745137863)｜[回覆 @anomsiiwa](https://x.com/elonmusk/status/2135804489617834385)｜[轉推 @jayplemons](https://x.com/elonmusk/status/2135826489371431223)（另有 6 則類似雙回收讚譽轉發與回覆）
 
-### 2026-12-23 00:20（台北）｜Trump Accounts 申領暴增 10 倍，馬斯克呼籲通知親友領取兒童 SpaceX 股票
-馬斯克引用他人貼文指跨黨派、全美各州家庭申領兒童免費投資帳戶（內含 SpaceX 股票）激增 10 倍，呼籲大家通知親友；並轉發 @FoxNews 報導 Trump Accounts 設計者 @altcap 稱在馬斯克與 Gwynne Shotwell 協助下已有 1,000 萬名兒童獲配 SpaceX 股票，以及 @RapidResponse47、@teddyschleifer、@iliketeslas、@aaronburnett 與家長 @ALScyborg（皆為別人的貼文）的致謝與打趣互動。
-[轉推 @FoxNews](https://x.com/elonmusk/status/2135410195169726827)｜[引用申領暴增](https://x.com/elonmusk/status/2135411044046835886)｜[回覆 @iliketeslas](https://x.com/elonmusk/status/2135414427990257947)｜[轉推 @iliketeslas](https://x.com/elonmusk/status/2135414445786497310)｜[回覆 @aaronburnett](https://x.com/elonmusk/status/2135420867119108302)｜[轉推 @aaronburnett](https://x.com/elonmusk/status/2135420877458296923)｜[轉推 @RapidResponse47](https://x.com/elonmusk/status/2135444956068372780)｜[轉推 @teddyschleifer](https://x.com/elonmusk/status/2135446259984978210)｜[回覆 @ALScyborg](https://x.com/elonmusk/status/2135446331082826180)
+### 2026-12-24 00:09（台北）｜引用 SpaceX 烏克蘭聲明澄清 Starlink／Starshield 不實資訊
+@SpaceX 發布官方聲明澄清其在烏克蘭的參與與支援，並回應有關 Starlink 與 Starshield 的不實訊息，聲明開頭強調全球沒有任何企業比 SpaceX 為烏克蘭做得更多。馬斯克引用該聲明寫下「戰爭中第一個犧牲品是真相（Truth is the first casualty in war）」，隨後並轉發 @SawyerMerritt 整理全文與 @OPteemyst 相關貼文（皆為別人的貼文）。
+[馬斯克這則](https://x.com/elonmusk/status/2135769855626531288)｜[引用 @SpaceX 聲明](https://x.com/34743251/status/2135767403476734381)｜[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2135776917307744552)｜[轉推 @OPteemyst](https://x.com/elonmusk/status/2135800130087583786)
 
-### 2026-12-23 00:21（台北）｜Starship Flight 16 完成歷史性「雙重接回」，史上首度整枚軌道火箭完整回收
-Starship（Ship 43）在軌運行約 21 小時後離軌重返大氣層，成功飛返德州 Starbase 並由發射塔機械臂接回，連同稍早接回的 Booster 23 完成歷史性「雙重接回（double catch）」。馬斯克於 04:02 發文宣告這是人類史上首次整枚軌道火箭完整回收，飛船與助推器狀況皆良好並將再次飛行，重申完全可重複使用是實現多行星文明的關鍵突破，並回覆 @willdepue 稱此為傑出團隊 24 年努力的成果。馬斯克亦全程分享直播並轉發 @SpaceX、@ShanaDiez、@DJSnM、@ABC、@cspan、@NASASpaceflight、@zerohedge、@SawyerMerritt、@cb_doge 與 @poteto 等多則畫面與報導。
-[馬斯克宣告歷史回收](https://x.com/elonmusk/status/2135465970013499459)｜[馬斯克重返大氣層影片](https://x.com/elonmusk/status/2135458009702666748)｜[馬斯克接回影片](https://x.com/elonmusk/status/2135474433292898325)｜[引用重返直播](https://x.com/elonmusk/status/2135436168946676112)｜[轉推自己重返預告](https://x.com/elonmusk/status/2135436235976143086)｜[轉推 @SpaceX 直播](https://x.com/elonmusk/status/2135436244632953307)｜[轉推 @SpaceX 準備離軌](https://x.com/elonmusk/status/2135446597085352292)｜[轉推 @SpaceX 完整回收](https://x.com/elonmusk/status/2135468295092342931)｜[回覆 @willdepue](https://x.com/elonmusk/status/2135474741268173099)｜[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2135410311121285334)｜[轉推 @cb_doge 16 次發射](https://x.com/elonmusk/status/2135421033389633912)｜[轉推 @DJSnM](https://x.com/elonmusk/status/2135435830412063015)｜[轉推 @ShanaDiez](https://x.com/elonmusk/status/2135445711621890323)｜[轉推 @zerohedge](https://x.com/elonmusk/status/2135460280796602662)｜[轉推 @poteto](https://x.com/elonmusk/status/2135474323435446652)｜[轉推 @ABC](https://x.com/elonmusk/status/2135474617397739889)｜[轉推 @cspan](https://x.com/elonmusk/status/2135474880154136860)｜[轉推 @NASASpaceflight](https://x.com/elonmusk/status/2135474993312264221)｜[轉推 @cb_doge 雙重接回](https://x.com/elonmusk/status/2135475266306691300)
-
-另有 2 則類似（Starlink Mini 內建電池可於地球任何角落發 X：[轉推 @Nate_Esparza](https://x.com/elonmusk/status/2135452281596264616)｜[引用 @Nate_Esparza](https://x.com/elonmusk/status/2135452303075512483)）。
+### 2026-12-24 01:12（台北）｜轉發紅杉合夥人推估 SpaceX 2027 營收達 2,880 億美元；呼籲申領兒童帳戶
+馬斯克轉發紅杉資本合夥人 @shaunmmaguire（別人的貼文，明標為個人推測、非投資建議），其推估 SpaceX 2026 Q4 營收約 250 億美元、2027 年四個季度依序約 380／550／850／1,100 億美元，全年營收約 2,880 億美元、EBITDA 利潤率約 70%（約 2,000 億美元），並指衛星連線回本期約 1 年後 EBITDA 達 99%、地面算力回本期約 1 年後約 80%，推估明年即便投入 2,500 億美元採購 NVIDIA GPU 及 1,000 億美元其他資本支出（共 3,500 億美元），配合 Apollo 授信額度與約 500 億美元現金仍可望不發新股支應。另於 02:39 馬斯克引用 @altcap（別人的貼文）稱過去 48 小時創下 230 萬戶申領紀錄、家長與孩子樂見持有 SpaceX 股票，馬斯克呼籲「務必為你們的孩子申領帳戶！」。
+[轉推 @shaunmmaguire](https://x.com/elonmusk/status/2135785628608733406)｜[@shaunmmaguire 原文](https://x.com/143134601/status/2135777634051383764)｜[馬斯克這則（兒童帳戶）](https://x.com/elonmusk/status/2135807600482742397)｜[引用 @altcap](https://x.com/19082500/status/2135805427036365165)
 
 ## xAI／Grok
 
-### 2026-12-23 02:07（台北）｜【@bot】宣布 Grok Bot 正式登陸 iMessage，支援一對一與群組對話
-來源帳號：@bot。@bot 發布原創貼文宣布 Grok Bot 現已登陸 iMessage，用戶可直接傳訊給自己的 Bot，或讓它加入與朋友的群組對話；隨後在同串補充需更新至最新版本體驗，並提供行動版下載連結。
-[@bot 原創公告](https://x.com/bot/status/2135437161763844393)｜[@bot 同串更新說明](https://x.com/bot/status/2135437279543836762)
+### 2026-12-24 01:20（台北）｜【@bot】Grok Bot 體驗更新：更主動、支援美加英撥打電話與網頁變動監控
+@bot 原創串文（共 4 則）宣布 Grok Bot 多項體驗更新：機器人現在更加主動，會跨已連結工具尋找可代辦工作並在採取行動前先詢問；新增可在全美 50 州、加拿大與英國撥打電話的功能，支援代訂預約、代為線上等候並使用用戶自己的電話號碼撥出；同時支援監控任意網頁變動（如降價、補貨、釋出預約等），並附上 [Grok Bot 產品頁](https://grok.com/product/bot)。
+[@bot 原文（第 1 則）](https://x.com/bot/status/2135787538702860373)｜[@bot 串文（撥打電話）](https://x.com/bot/status/2135787541269709288)｜[@bot 串文（網頁監控）](https://x.com/bot/status/2135787543794975006)｜[@bot 串文（連結）](https://x.com/bot/status/2135787546743333200)
 
-### 2026-12-23 01:04（台北）｜馬斯克推廣 iMessage 版 Grok Bot、回應 Bot 群組協作並轉發用戶實測
-馬斯克引用 @bot 的 iMessage 公告高呼「Text your @Bot!」，並引用與轉發 @JasonBud 及 @milichab（別人的貼文）介紹無須下載即可把 Bot 加入聖誕家庭群組、收發語音訊息與傳送規劃／購物頁面。針對 @BillboardChris 提議讓不同用戶的 Bot 直接互傳任務協作，馬斯克回覆「Add them to a group chat」。他另轉發 @dkmitc 用 Grok Bot 放大股票截圖並套用優惠碼以 0.51 美元送印 $SPCX 證書，以及 @SMB_Attorney 用 Grok Bot 訂拉麵外帶後向日裔店主展示 45 分鐘的實測故事。
-[轉推 @dkmitc](https://x.com/elonmusk/status/2135421267972915544)｜[引用 @bot](https://x.com/elonmusk/status/2135443345250148566)｜[引用 @JasonBud](https://x.com/elonmusk/status/2135444348007301356)｜[轉推 @JasonBud](https://x.com/elonmusk/status/2135444358967218394)｜[轉推 @milichab](https://x.com/elonmusk/status/2135445987028353154)｜[回覆 @BillboardChris](https://x.com/elonmusk/status/2135452831054250171)｜[轉推 @SMB_Attorney](https://x.com/elonmusk/status/2135458092158787834)
+### 2026-12-24 01:51（台北）｜回應對 Grok 5 的期待：它將會非常出色
+針對 @rileybrown（別人的貼文）表示非常希望 Grok 5 會是一款驚豔的模型，馬斯克回覆「It will be」。
+[回覆 @rileybrown](https://x.com/elonmusk/status/2135795523479302383)｜[@rileybrown 原文](https://x.com/rileybrown/status/2135604133994610773)
 
 ## AI 與資料中心
 
-### 2026-12-23 01:15（台北）｜轉發反對參議員 Warren AI 政策並主張聚焦護欄，另轉發資料中心貼文
-馬斯克轉發 @_sholtodouglas（別人的貼文）批評美國參議員 Elizabeth Warren 的主張為不良政策，建議將重心放在 AI 發展護欄與安全進度（如 RSI 部署延遲與模型測試關卡）；隨後亦轉發 @KettlebellDan（別人的貼文）寫著「time to shut down the data centers」的附圖貼文。
-[轉推 @_sholtodouglas](https://x.com/elonmusk/status/2135423945838858249)｜[轉推 @KettlebellDan](https://x.com/elonmusk/status/2135435113030894031)
+### 2026-12-24 02:08（台北）｜轉發 @PeterDiamandis 引述 Ray Kurzweil：未來十年進步或比肩過去百年
+馬斯克轉發 @PeterDiamandis（別人的貼文），內容指出 1925 年出生的人一生見證了從福特 T 型車到星艦試飛的變化，Ray Kurzweil 推測 2025 至 2035 年間就可能出現同等規模的進步，而 Diamandis 更表示如今連十年都開始顯得漫長。
+[轉推 @PeterDiamandis](https://x.com/elonmusk/status/2135799633855352910)｜[@PeterDiamandis 原文](https://x.com/14710129/status/2135790927717273651)
 
 ## 政治時事
 
-### 2026-12-23 01:02（台北）｜譴責南非白人農場遇襲案，並關注英國校園安全與西方文化討論
-馬斯克轉發 @javiernegre10 與 @AdaLluch（別人的貼文），並以「Horrific」回覆 @javiernegre10、以「So many such cases」回覆 @BasilTheGreat，針對影片中三名男子坦承在南非襲擊白人農場、殺害父親並將嬰兒放入烤箱的暴行表達震驚。他另以「!!」回覆 @BasilTheGreat 分享英國女童在校遭言語威脅的貼文，並轉發 @adonispara 引述普魯塔克談西方危機，以及 @JohnCleese 稱多元文化主義並非讓單一文化支配他者的貼文。
-[轉推 @javiernegre10](https://x.com/elonmusk/status/2135420710382428321)｜[回覆 @javiernegre10](https://x.com/elonmusk/status/2135424435691663378)｜[轉推 @adonispara](https://x.com/elonmusk/status/2135421182153249077)｜[轉推 @AdaLluch](https://x.com/elonmusk/status/2135424401340236172)｜[回覆 @BasilTheGreat 英國校園](https://x.com/elonmusk/status/2135445067729183011)｜[回覆 @BasilTheGreat 南非案件](https://x.com/elonmusk/status/2135445798074916961)｜[轉推 @JohnCleese](https://x.com/elonmusk/status/2135449381159780374)
+### 2026-12-24 02:32（台北）｜轉發並回覆南非紀錄短片：這種事在南非天天發生
+馬斯克轉發 @k9_reaper（別人的貼文）稱讚一部關於南非的紀錄短片，並回覆表示「這種事在南非天天發生」。
+[轉推 @k9_reaper](https://x.com/elonmusk/status/2135805643475038436)｜[回覆 @k9_reaper](https://x.com/elonmusk/status/2135805792700035265)
 
 ## X 平台與資訊辨別
 
-### 2026-12-23 02:45（台北）｜轉發 @e_matsyuk 宣布新版 X Calls 上線
-馬斯克轉發 @e_matsyuk（別人的貼文），宣布全新版本 X Calls 正式上線，強調更快、更穩定並提供更多通話功能。
-[轉推 @e_matsyuk](https://x.com/elonmusk/status/2135446549400522759)｜[@e_matsyuk 原文](https://x.com/211917597/status/2135372090694148157)
+### 2026-12-23 23:25（台北）｜轉發 @XFreeze 調侃傳統媒體難得同日正面報導 SpaceX
+馬斯克轉發 @XFreeze（別人的貼文），調侃馬斯克達成了比接回星艦兩級更困難的壯舉——讓所有傳統媒體在同一天對 SpaceX 寫下正面標題，原來克服物理定律比克服媒體偏見還容易。
+[轉推 @XFreeze](https://x.com/elonmusk/status/2135758690804437309)｜[@XFreeze 原文](https://x.com/XFreeze/status/2135728418432151603)
 
 ## 其他
 
-### 2026-12-23 03:02（台北）｜宣布 Neuralink Blindsight 已準備好進行首次人體植入，正待 FDA 核准
-馬斯克引用並轉發 @sourceryy 引述 Ashlee Vance 比較 Neuralink 與傳統 Utah Array 的貼文，強調 Neuralink 遠遠領先其他腦機介面技術，設計上與頭骨齊平、採無線感應充電且外觀完全隱形。他隨即引用該則貼文宣布，能讓完全失明者恢復視力的「Neuralink Blindsight」已在猴子身上運作 5 年，目前已做好首次人體植入準備，僅待 FDA 核准。
-[引用 @sourceryy](https://x.com/elonmusk/status/2135450804199043284)｜[馬斯克宣布 Blindsight 就緒](https://x.com/elonmusk/status/2135451845967634938)｜[轉推 @sourceryy](https://x.com/elonmusk/status/2135475456463757361)
-
-### 2026-12-23 01:16（台北）｜轉發友人評價、聖誕祝賀與多則趣味互動
-馬斯克轉發 @AntonioGracias 稱讚其為好人、好友與好父親的貼文、@BillyM2k 諷刺「56 億美元終結世界飢餓」並拿巴菲特 1,600 億美元慈善遺產對比的貼文、薩爾瓦多總統 @nayibbukele 的聖誕祝賀與 @PsyopAnime 影片，並以「😂」回覆 @JohnCleese 與 @Mooseman905。
-[轉推 @AntonioGracias](https://x.com/elonmusk/status/2135424254489612599)｜[轉推 @BillyM2k](https://x.com/elonmusk/status/2135424348509065598)｜[回覆 @JohnCleese](https://x.com/elonmusk/status/2135435792399155321)｜[回覆 @Mooseman905](https://x.com/elonmusk/status/2135445249707151700)｜[轉推 @nayibbukele](https://x.com/elonmusk/status/2135445955600056570)｜[轉推 @PsyopAnime](https://x.com/elonmusk/status/2135452980912828433)
+### 2026-12-24 00:46（台北）｜轉發 @hubermanlab 讚揚 Neuralink 讓盲人恢復視覺感知成真
+馬斯克轉發 @hubermanlab（別人的貼文），表示過去數十年視覺與再生醫學研討會總在爭論分子療法或工程裝置誰會率先讓盲人重見光明，如今很高興看到 @neuralink 正準備讓恢復人類視覺感知成為現實。
+[轉推 @hubermanlab](https://x.com/elonmusk/status/2135779173285454338)｜[@hubermanlab 原文](https://x.com/4416456732/status/2135778226836570272)（另有 3 則雜項轉發與回覆）
