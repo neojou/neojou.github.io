@@ -1,61 +1,60 @@
-# 今日老馬｜23:00–05:00（台北）｜2026-12-27／28
+# 今日老馬｜23:00–05:00（台北）｜2026-12-28→2026-12-29
 
-時間範圍：2026-12-27 23:00–2026-12-28 05:00（台北）｜來源：@elonmusk（另查 @bot、@grok、@SpaceXSI 原創，此時段無）｜共 18 則
+時間範圍：2026-12-28 23:00–2026-12-29 05:00（台北）｜來源：@elonmusk（另查 @bot、@grok、@SpaceXSI 原創，此時段無）｜共 14 則
 
 **今日重點**
-- 馬斯克說最新結果顯示 Grok 1.8T 在真實晶片設計上達到或超過所有公開可用的前沿模型。
-- 馬斯克說 FSD 對鐵路平交道「too paranoid」，修正進行中。
+- 馬斯克說約 3、4 年後，Starship 一天送上軌道的酬載將超過地球其他所有發射一年的總量。
+- 馬斯克轉推 Cybercab 體驗文：奧斯汀 10 英里車程約 20 美元，比計程車與叫車便宜。
+- 馬斯克提議在月球背面設大型光子計數器。
 
 ## Tesla
 
-### 2026-12-28 00:19（台北）｜FSD 平交道太保守，修正中
-@DavidMoss 測了 107 次 FSD v15.2 停車、6 小時以上市區駕駛，提到卡在平交道。馬斯克回覆：「FSD is too paranoid about railway crossings. Fix is in work.」
-[回覆 @DavidMoss](https://x.com/elonmusk/status/2137221857002590488)
+### 2026-12-29 00:09（台北）｜轉推：懷疑自駕者愛上 Cybercab；瑞典開始推送
+馬斯克轉推 @SawyerMerritt 引述的評論（別人的貼文）：作者在奧斯汀搭了幾次 Cybercab，12 月 19 日一段 10 英里、塞車近 45 分鐘的車程約 20 美元，比計程車或其他叫車便宜，車上可和 Grok 聊天，曾即時閃避逆向車。同分鐘他也轉推 @teslaeurope 的「🇸🇪 Rollout starts now」（附圖，推送內容未在文字中說明）。
+[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2137581722019508548)｜[轉推 @teslaeurope](https://x.com/elonmusk/status/2137581798716535277)
 
-### 2026-12-28 02:25（台北）｜認同用超擬真遊戲訓練 Optimus
-@agno_three 說若能做出超擬真遊戲，就能用來訓練 Optimus...，馬斯克回「Exactly」。未提量產或時程數字。
-[回覆 @agno_three](https://x.com/elonmusk/status/2137253439830982699)
+### 2026-12-29 03:38（台北）｜轉推：修車廠稱 FSD「next level」
+馬斯克轉推 @blueskykites 的影片貼文，稱 Full Circle Garage 的 Jarred 說 Tesla FSD 是「next level sh*t」（這是別人的貼文），並回 🎯。
+[轉推 @blueskykites](https://x.com/elonmusk/status/2137634214472499559)｜[回覆 @blueskykites](https://x.com/elonmusk/status/2137634281724002569)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-28 00:21（台北）｜Starlink：偏遠地區高頻寬低延遲
-馬斯克引用網友在往 Key West、離岸 50 英里處的 Starlink 測速貼文：「Starlink gives you high bandwidth and lowest latency in the most remote regions of Earth」。
-[馬斯克這則](https://x.com/elonmusk/status/2137222271701803141)｜[引用的網友貼文](https://x.com/i/status/2137199653154410783)
+### 2026-12-29 00:07（台北）｜月球背面的大型光子計數器
+馬斯克回覆自己前一則 Starship 貼文：「Big photon counters on the backside of the Moon (shielded from Earth transmissions) would tell us a lot」。
+[馬斯克這則](https://x.com/elonmusk/status/2137581132069699832)｜[原 Starship 貼文](https://x.com/elonmusk/status/2137538405051535698)
 
-### 2026-12-28 01:55（台北）｜「Lab」只是子集合
-回覆 @as400495 的「最好玩的實驗室」貼文：SpaceX（和其他公司一樣）是公司，有實驗室，在很多領域做大量研究，「Lab」只是子集合用詞。
-[回覆 @as400495](https://x.com/elonmusk/status/2137246025354248476)
+### 2026-12-29 00:29（台北）｜Starship 3–4 年後一天酬載超過全球一年
+@jeb2jeb22 貼出太空競賽 70 年軌道質量占比：1969 年美國 62%、1980 年蘇聯 77.5%、2026 年 SpaceX 發射全部軌道質量的 85.2%（這是別人的貼文）。馬斯克引用並說：「There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year」。
+[馬斯克這則](https://x.com/elonmusk/status/2137586762100748749)｜[引用 @jeb2jeb22](https://twitter.com/jeb2jeb22/status/2137478914322886689)
 
-## xAI／Grok
-
-### 2026-12-28 02:24（台北）｜Grok 1.8T 晶片設計表現追平前沿模型
-回覆 @XFreeze：「Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design」。另回覆 @tetsuoai（他說 1.8T 在某排行榜排第 6）說 1.8T 應能很快做出 Quake 引擎類東西，xAI 目前專注調整模擬與遊戲的美感與真實感。
-[回覆 @XFreeze](https://x.com/elonmusk/status/2137253348294434837)｜[回覆 @tetsuoai](https://x.com/elonmusk/status/2137217981189173338)｜[回覆 @tstorm](https://x.com/elonmusk/status/2137209672721432779)
-
-### 2026-12-28 01:57（台北）｜Grok @Bot 可以用 Grok Build；一週 27 項更新
-馬斯克引用網友推薦 Grok Bot 搭 Grok Build 能端到端建置與託管的貼文：「Grok @Bot can use Grok Build」。並轉推「Grok Bot just got 27 new updates in a single week」，最大更新是會主動盯已連接工具、發現待辦並先徵詢再行動（別人的貼文）。
-[馬斯克這則](https://x.com/elonmusk/status/2137246492700094800)｜[轉推：27 項更新](https://x.com/elonmusk/status/2137249346693566474)
+### 2026-12-29 03:40（台北）｜家長感謝女兒收到 SpaceX 股份
+@CaseyWilson256 說專程開 X 帳號感謝馬斯克，女兒收到了 SpaceX 股份（這是別人的貼文）。馬斯克回 ❤️。
+[回覆 @CaseyWilson256](https://x.com/elonmusk/status/2137634898349265197)
 
 ## AI 與資料中心
 
-### 2026-12-28 00:34（台北）｜本地模型玩笑與 Anthropic 員工開源立場轉變
-馬斯克回覆並轉推一則「寧願當本地執行的微調模型也不當雲端…」的玩笑；另回覆 @chiefofautism（整理某位加入 Anthropic 的人從「open source ai is the birthright of every human」到後來的立場轉變）說「Quite the journey」。
-[回覆 @Andr3jH](https://x.com/elonmusk/status/2137225620320932054)｜[轉推](https://x.com/elonmusk/status/2137225682128138493)｜[回覆 @chiefofautism](https://x.com/elonmusk/status/2137230630719000692)
+### 2026-12-29 00:25（台北）｜學術界多是無關緊要的論文
+@Big_Picture_89 問 Yann LeCun 曾說只有同儕審查才算科學，在 AI 審稿時代會如何（這是別人的貼文）。馬斯克回覆「The academic world is mostly filled with irrelevant papers, only sometimes with fraud」。
+[回覆 @Big_Picture_89](https://x.com/elonmusk/status/2137585642984870162)
 
 ## 政治時事
 
-### 2026-12-28 03:47（台北）｜轉推並回「True」：奴隸貿易歷史論述
-馬斯克轉推並回覆 @amuse 的貼文（回「True」）。該貼文稱教師工會讓學生不知道被北非人奴役的歐洲白人比運到美國的還多（這是 @amuse 的說法）。
-[轉推 @amuse](https://x.com/elonmusk/status/2137274216571347294)｜[回覆 @amuse](https://x.com/elonmusk/status/2137274228583875035)
+### 2026-12-29 00:03（台北）｜轉推 WSJ 評論：學術界少數族裔聘任
+馬斯克轉推 @WSJopinion：一項學術界研究發現少數族裔以較不亮眼的資歷取得較有聲望的職位（這是別人的貼文）。
+[轉推 @WSJopinion](https://x.com/elonmusk/status/2137580129929073005)
 
-## X 平台與資訊辨別
+### 2026-12-29 00:11（台北）｜明尼蘇達育兒補助支出增、服務人數減
+馬斯克轉推並回覆 @Rothmus（別人的貼文）：明尼蘇達州育兒補助計畫支出較 2019 年增 65%，2026 財年達 4.128 億美元，服務兒童人數卻減少 23%。馬斯克回「Wow」。
+[轉推 @Rothmus](https://x.com/elonmusk/status/2137582333876212023)｜[回覆 @Rothmus](https://x.com/elonmusk/status/2137582356592820279)
 
-### 2026-12-28 01:25（台北）｜指某帳號貼出已被駁斥的假分析
-馬斯克回覆一串討論說：「That account is posting a known-false, fake analysis, which has already been refuted」，並附連結。另轉推一則談「先看證據再下結論」與「先下結論再找證據」差別的貼文。
-[回覆 @ProsectorPath](https://x.com/elonmusk/status/2137238373488341373)｜[轉推：證據與結論](https://x.com/elonmusk/status/2137235552470712657)
+### 2026-12-29 00:30（台北）｜北賽普勒斯教堂遭破壞
+@Rothmus 說 1974 年土耳其占領北賽普勒斯後約 500 座教堂與禮拜堂遭劫掠或破壞、77 座改為清真寺（這是別人的貼文），馬斯克回「!!」。
+[回覆 @Rothmus](https://x.com/elonmusk/status/2137587071833256043)
+
+另有 1 則類似：00:29 馬斯克轉推自己回覆 @JohnCleese 的「Shaka Zulu」貼文（已寫在 17–23 時段）。[轉推自己](https://x.com/elonmusk/status/2137586866769539353)
 
 ## 其他
 
-### 2026-12-28 02:11（台北）｜轉推：未來重要的是愛美、愛真理、愛人
-馬斯克轉推一則貼文：被日本年輕創業者問未來什麼重要，回答「a love of beauty, a love of truth, and a love for people」。另以 😂 回覆 @henryzhang 的「X 像 Slack」貼文。
-[轉推](https://x.com/elonmusk/status/2137250135520194936)｜[回覆 @henryzhang](https://x.com/elonmusk/status/2137253568021156118)
+### 2026-12-29 03:43（台北）｜把地球知識保存到月球與火星：「Yes」
+@KanekoaTheGreat 整理馬斯克訪談（別人的貼文）：談羅馬忘記如何建水道、Asimov《基地》啟發他把人類知識保存在太空、君士坦丁堡卷軸促成文藝復興，以及要在下一個黑暗時代前前往星際。馬斯克回覆「Yes」。
+[回覆 @KanekoaTheGreat](https://x.com/elonmusk/status/2137635549255278662)

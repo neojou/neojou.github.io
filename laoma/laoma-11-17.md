@@ -1,57 +1,54 @@
-# 今日老馬｜11:00–17:00（台北）｜2026-12-27
+# 今日老馬｜11:00–17:00（台北）｜2026-12-28
 
-時間範圍：2026-12-27 11:00–17:00（台北）｜來源：@elonmusk（另查 @bot、@grok、@SpaceXSI 原創，此時段無）｜共 21 則
+時間範圍：2026-12-28 11:00–17:00（台北）｜來源：@elonmusk（另查 @bot、@grok、@SpaceXSI 原創，此時段無）｜共 13 則
 
 **今日重點**
-- 馬斯克說 Grok 4.8 在部分基準贏過 Gemini Neon，但要追上 Neon 2 可能得靠訓練中的 3.6T 模型；3.6T「clearly be much better than the 1.8T」。
-- 馬斯克稱 V14→V15 式的 FSD 進展曲線也會出現在數位超級智慧與人形機器人上。
-
-## Tesla
-
-### 2026-12-27 12:14（台北）｜轉推車主讚 FSD 與電動車
-馬斯克轉推網友說「FSD is under hyped」，以及愛荷華車主說從油車換 Tesla 最大的差別是冬天不用在加油站受凍，晚上插 Wall Connector、早上 6 點 Model Y L 已暖車除霜（都是別人的貼文）。
-[轉推：FSD under hyped](https://x.com/elonmusk/status/2137039457601884165)｜[轉推：Iowa 車主](https://x.com/elonmusk/status/2137039736057590042)
-
-### 2026-12-27 14:20（台北）｜轉推 V15 體驗：「VERY LARGE step forward」
-馬斯克轉推一位開了 4590 英里的車主說 V14 到 V15 是很大的進步，類似 V11 到 V12；另轉推網友說幾乎不用給脈絡、和車對話它就懂。
-[轉推：4590 英里心得](https://x.com/elonmusk/status/2137071022192972262)｜[轉推：和車對話](https://x.com/elonmusk/status/2137072818986922239)
-
-### 2026-12-27 15:10（台北）｜FSD 進化曲線也會套用到超級智慧與人形機器人
-馬斯克引用網友整理的 FSD V11 到 V15 評語（V11 sucks…V15 打死也不放手），寫「So it will go with all digital super intelligence and humanoid robots」。未提具體數字或時程。
-[馬斯克這則](https://x.com/elonmusk/status/2137083754195644885)｜[引用的網友貼文](https://x.com/i/status/2137042502645362727)
+- 馬斯克要大家把最難的工作交給 Grok @Bot，「treat it like a super smart employee, not a mere chatbot」。
+- 馬斯克回覆 @naval 的 ASI 單一霸權論：「The speed of light guarantees a vast number of super intelligences」。
+- 馬斯克轉推網友說 Starlink 頻寬是所有對手星系合計的 20 倍。
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-27 12:14（台北）｜兒童帳戶 SpaceX 股份：「millions of kids」
-馬斯克轉推自己早上說會再給晚認領的美國兒童帳戶各 2 股的貼文。有人問還要多少股，他回覆 @teslaownersSV：「I’m told it was millions of kids」。
-[轉推自己的貼文](https://x.com/elonmusk/status/2137039348721713168)｜[回覆 @teslaownersSV](https://x.com/elonmusk/status/2137080980913426658)
+### 2026-12-28 11:55（台北）｜轉推：「SpaceXSI has the mandate of heaven」
+馬斯克轉推 @anabology：「SpaceXSI has the mandate of heaven」（這是別人的貼文）。
+[轉推 @anabology](https://x.com/elonmusk/status/2137396968959946843)
 
-### 2026-12-27 12:21（台北）｜Falcon 9 從加州再送 27 顆 Starlink
-馬斯克引用 Falcon 9 從加州發射 27 顆 Starlink 衛星的貼文：「27 more Starlink satellites added to the constellation」。
-[馬斯克這則](https://x.com/elonmusk/status/2137041213614137374)｜[引用的貼文](https://x.com/i/status/2136975877590450682)
-
-### 2026-12-27 13:09（台北）｜認同「Starship 是現代挪亞方舟」
-馬斯克引用網友稱 Starship 是人類的現代挪亞方舟、多行星未來最大希望的貼文，回「Yes」。另回覆 @ezralevant 嘲諷加拿大 University of Victoria 付錢給 SpaceX 發射廣播土地致謝的衛星（回 😂；說法出自 @ezralevant）。
-[馬斯克這則](https://x.com/elonmusk/status/2137053194534478130)｜[回覆 @ezralevant](https://x.com/elonmusk/status/2137081095585972640)
+### 2026-12-28 12:10（台北）｜轉推：Starlink 頻寬是對手合計 20 倍
+馬斯克轉推 @Big_Picture_89（別人的貼文）：Starlink 頻寬是其他所有星系合計的 20 倍；僅在最近 3 次半載 Starship 測試飛行送上的 76 顆 v3 衛星，總頻寬就是其他星系合計的兩倍，並稱全面運作的 Starship 影響會超乎多數人想像。
+[轉推 @Big_Picture_89](https://x.com/elonmusk/status/2137400792306913324)
 
 ## xAI／Grok
 
-### 2026-12-27 12:31（台北）｜Grok 4.8 vs Gemini Neon；3.6T 訓練中
-回覆 @TimSweeneyEpic：Grok 4.8 在幾項基準贏過 Neon，但若 Neon 2 數字屬實，「we probably need the 3.6T to match Neon 2」；並補上 Artificial Analysis 的上一版基準說之後已有很多改進。回覆網友說「500B Baby Grok」很快；回覆 @ellev3n11 說 3.6T 才訓練幾天，但會明顯比 1.8T 好。
-[回覆 @TimSweeneyEpic](https://x.com/elonmusk/status/2137043760143814680)｜[回覆 @TimSweeneyEpic：AA 基準](https://x.com/elonmusk/status/2137052839180681674)｜[回覆 @toklaxen](https://x.com/elonmusk/status/2137056991436538192)｜[回覆 @ellev3n11](https://x.com/elonmusk/status/2137069071673802935)
+### 2026-12-28 12:06（台北）｜「grok」→「Souper Intelligence」
+馬斯克引用 @stepango 只寫「grok」的貼文，也只回「grok」；13:28 再引用自己這則說「Souper Intelligence」。13:42 有人問「Model souping?」，他回 🎯。（推測：玩「soup」與 super、模型融合 model souping 的諧音梗。）
+[馬斯克這則](https://x.com/elonmusk/status/2137399881270530067)｜[引用 @stepango](https://twitter.com/stepango/status/2137370014374338931)｜[Souper Intelligence](https://x.com/elonmusk/status/2137420498883756352)｜[回覆 @andrewgwils](https://x.com/elonmusk/status/2137423873201324241)
 
-### 2026-12-27 12:15（台北）｜推 Grok @Bot 與 xAI 徵才
-馬斯克轉推「Best agent of 2026: Grok @bot」與「Stop testing Grok @Bot on easy prompts」；引用 xAI 模型工程團隊徵才貼文回「Yeah!」，並轉推一位員工的招募貼文。
-[轉推：Best agent](https://x.com/elonmusk/status/2137039659901370442)｜[轉推：交給 @Bot 難任務](https://x.com/elonmusk/status/2137040763770851711)｜[引用徵才貼文](https://x.com/elonmusk/status/2137039826394497513)｜[轉推員工招募](https://x.com/elonmusk/status/2137040879592382920)
+### 2026-12-28 13:13（台北）｜把最難的工作交給 Grok @Bot
+馬斯克引用 @aaronburnett 的貼文並說「Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot」。原貼（別人的貼文）說家人靠 Grok Bot 找到保險條款，並由它打電話與保險公司辯論，最後對方承認拒賠有誤，省下 900 美元。
+[馬斯克這則](https://x.com/elonmusk/status/2137416651914317937)｜[引用 @aaronburnett](https://twitter.com/aaronburnett/status/2137274981579170274)
 
-## X 平台與資訊辨別
+### 2026-12-28 12:23（台北）｜笑看 Grok 改寫版 NPR 名言
+@BasedMikeLee 貼出用 Grok 改寫 NPR 執行長的話：「our reverence for NPR as a taxpayer-funded institution might have become a bit of a distraction... getting it defunded」（這是別人的貼文），馬斯克回 😂。
+[回覆 @BasedMikeLee](https://x.com/elonmusk/status/2137404050094305617)
 
-### 2026-12-27 12:22（台北）｜轉推「x 也許真是新的 LinkedIn」
-馬斯克轉推網友回覆 @alexandr_wang 的「Maybe x really is the new LinkedIn」。
-[轉推網友](https://x.com/elonmusk/status/2137041310049558887)
+## AI 與資料中心
+
+### 2026-12-28 13:09（台北）｜光速保證會有大量超級智慧
+@naval 主張第一個達到 ASI 者會用它維持唯一，「ASI is a singleton - the One Ring - but there is no Mt. Doom」（這是別人的貼文）。馬斯克回覆「The speed of light guarantees a vast number of super intelligences」，並轉推了自己這則回覆。
+[回覆 @naval](https://x.com/elonmusk/status/2137415621617082675)｜[轉推自己](https://x.com/elonmusk/status/2137415658962919822)
+
+### 2026-12-28 13:43（台北）｜轉推 @Mihonarium「Here are eleven」
+馬斯克轉推並以 😂 回覆 @Mihonarium 的「Here are eleven:」貼文，附連結 [yann.ml](https://yann.ml)（推測與 Yann LeCun 相關；內容未讀到）。
+[轉推 @Mihonarium](https://x.com/elonmusk/status/2137424191162921260)｜[回覆 @Mihonarium](https://x.com/elonmusk/status/2137424216785928336)
+
+## 政治時事
+
+### 2026-12-28 13:11（台北）｜「So dumb and tired」
+@TheRabbitHole 說「It's 2026 and legacy media is still peddling the gender wage gap myth」（這是別人的貼文），馬斯克回「So dumb and tired」。
+[回覆 @TheRabbitHole](https://x.com/elonmusk/status/2137416082793091356)
 
 ## 其他
 
-### 2026-12-27 12:54（台北）｜C++ 玩笑與 Slack 截圖
-馬斯克以表情符號回覆 @jdoliner 的 C++ 玩笑，以及 @aksheyd「Direct from Slack to X」的貼文。
-[回覆 @jdoliner](https://x.com/elonmusk/status/2137049498333384847)｜[回覆 @aksheyd](https://x.com/elonmusk/status/2137069128213250430)
+### 2026-12-28 13:18（台北）｜轉推搞笑影片
+馬斯克轉推 @SuperMariossss 的影片貼文「No idea when this was filmed, I just know I've watched it like five times already 🤣」（這是別人的貼文，影片內容未讀到）。
+[轉推 @SuperMariossss](https://x.com/elonmusk/status/2137417780504756559)｜[影片](https://x.com/SuperMariossss/status/2137330188039970995/video/1)
