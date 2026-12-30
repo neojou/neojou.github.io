@@ -1,63 +1,56 @@
-# 昨日X財經 18–24（2026-12-28）
+# 昨日X財經 18–24（2026-12-29）
 
-時間範圍：2026-12-28 18:00–24:00（台北時間，含起點不含終點）
+時間範圍：2026-12-29 18:00–24:00（台北時間，含起點不含終點）
 來源帳號：@goto_finance、@nikkei、@BloombergJapan、@yurumazu、@fx_musashi、@nicosokufx、@byJuliaLove、@daveyalba、@NickTimiraos、@forbesjapan（只收原創與引用，不含回覆與純轉發）
-本時段共 38 則新貼文。
+本時段共 30 則新貼文。
 
 ## 1. 美元日圓利率匯率相關
 
-- 18:15 彭博：日圓行情已看得到兌美元 163 円，美軍攻擊古巴使買美元增強。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137492530824446390)）
+- 20:00 彭博：美國公債下跌，10 年期殖利率升至 5.1%，古巴攻擊引發財政與通膨疑慮。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137881353102168308)）
+- 23:30 彭博：美股小幅拉鋸，美國公債下跌，焦點是 30 日的 FOMC 議事要旨。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137934218554384405)）
 
 ## 2. 資產價格與市場情緒
 
-- 22:45 彭博：新興市場資產下跌，市場厭惡美國攻擊古巴，以及 AI 半導體管制強化的前景。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137560504453263781)）
-- 23:00 彭博：美國防衛相關股因古巴空襲而上漲，郵輪類股則遭賣出。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137564305356632460)）
-- 23:30 日經：NY 道瓊開低，古巴攻擊使地緣政治風險升高。（[@nikkei 原文](https://x.com/nikkei/status/2137572013514326177)）
+- 19:12 にこそく：日本股收盤，日經平均上漲 1.35%（+808 円），3 日來首次反彈；TOPIX 上漲 1.02%，2 日連漲。受美國半導體股上漲帶動，AI・半導體股出現回補；古巴攻擊對股市影響有限，日圓貶值與期貨買盤使漲幅擴大到收盤。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2137869272320025084)）
+- 19:54 にこそく：盤前 AI・半導體呈「半導體跌、軟體漲」。那斯達克 100 期貨 -0.3%，美國 10 年債殖利率升至 5.10%；SMH -0.71%，IGV +0.64%。川普打算不簽署而讓加強對中 AI 半導體出口管制的法案成立，市場持續擔心業績影響；SK 海力士宣布提前量產次世代 HBM4E。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2137879976569700775)）
+- 21:31 日經：受美國攻擊古巴影響，防衛股上漲，IHI 上漲 5%。（[@nikkei 原文](https://x.com/nikkei/status/2137904298826633548)）
+- 23:27 日經：紐約道瓊開盤一進一退，古巴攻擊風險與利率上升成為負擔。（[@nikkei 原文](https://x.com/nikkei/status/2137933641313395050)）
 
-## 3. 日本總體金融
+## 4. 日銀與日本政策
 
-- 19:31 日經：森知也氏指出東京都心土地價格將從 2050 年代開始下跌，不應再增加住宅總數；東京圈空屋預計從 2023 年的 75 萬戶增至 70 年的 245 萬戶，超過 3 倍，並指出房貸償還期間買方減少，難以用買價賣出。（[@nikkei 原文](https://x.com/nikkei/status/2137511825683951896)）
+- 18:30 彭博：策略師認為，買入日圓的介入很可能會等到日圓進一步貶值才實施。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137858708172337249)）
+- 20:11 シカウチ：「介入しちゃいなよ！」（乾脆介入吧！）（[@fx_musashi 原文](https://x.com/fx_musashi/status/2137884139185729951)）
 
-## 8. 美股 Anthropic
+## 9. 美股 Nvidia
 
-- 22:30 彭博：Anthropic 的 2027 年，如何兼顧股東期待與 AI 安全性。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137556724739391870)）
+- 22:00 彭博：輝達的 2027 年——黃仁勳的向心力動搖，AI 霸權走向如何。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137911582990413832)）
 
 ## 13. 其他 AI 相關財經新聞
 
-- 18:02 日經：三星半導體部門年薪 940 萬円的員工，獎金達 8,400 萬円。（[@nikkei 原文](https://x.com/nikkei/status/2137489301986279866)）
+- 19:31 日經：AI 取代業務持續推進，「成果有 700 倍差距」「創作活動也是」；IT 工程師薪資兩極化、插畫家等收入減少，物流與地方政府則人手不足加劇。（[@nikkei 原文](https://x.com/nikkei/status/2137874100307530216)）
 
 ## 14. 其他 AI 相關科技新聞
 
-- 18:31 日經：羅馬教廷的タークソン樞機卿呼籲「用 AI 促進全人類的尊嚴與幸福」，並對 AI 擴大的差距敲警鐘。（[@nikkei 原文](https://x.com/nikkei/status/2137496747651834337)）
-- 19:00／19:15 彭博：以生前照片、聲音與回憶用 AI 重現已故母親的數位分身，在亞洲擴散的「悲傷科技」；專家指出依賴 AI、以及變得難以接受死亡的風險。彭博另問，用 AI「復活」的已故家人是心靈慰藉還是逃避現實。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137503864236474622)、[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137507645502206098)）
-- 20:03 日經：酒井邦嘉氏主張教育現場有必要全面禁止使用生成式 AI，並指出依賴 AI 會失去提升自身能力的機會。（[@nikkei 原文](https://x.com/nikkei/status/2137519899991802164)）
+- 18:01 日經：美國擴大的「後門經濟」，AI 時代活生生的人重新被看見價值。（[@nikkei 原文](https://x.com/nikkei/status/2137851452844294209)）
+- 18:31 日經：慶應大學栗原聰教授表示，學會人類不合理性的 AI 不可能完全控制，並指出所謂 AI 事件也是人類在濫用。（[@nikkei 原文](https://x.com/nikkei/status/2137859000356012466)）
 
-## 未列入主題（27 則）
+## 未列入主題（18 則）
 
-- 18:00 @BloombergJapan：亞洲各國接連遭網路攻擊；日本透過「マイナポータル」的服務遭不正當存取，約 30 萬人個人資料可能外洩，ゆうちょ銀行也受害，並提到 AI 使高度網路攻擊變得容易。（[原文](https://x.com/BloombergJapan/status/2137488750066143673)）
-- 18:10 @nikkei：美國攻擊古巴，凌晨的首都哈瓦那出現巨大火柱，市民把影片貼到社群。（[原文](https://x.com/nikkei/status/2137491336353771867)）
-- 18:15 @nikkei：被點名為「伊朗之後」的古巴，社會主義政權所恐懼的 5 年前憾事（2026 年 4 月文章）。（[原文](https://x.com/nikkei/status/2137492744452849738)）
-- 18:27 @nikkei：官房長官稱要出口防衛裝備「需要業界重組」，並重視金融的資金供給。（[原文](https://x.com/nikkei/status/2137495742373630185)）
-- 18:30 @BloombergJapan：川普關於攻擊古巴的社群全文，「古巴是殘虐的獨裁國家」。（[原文](https://x.com/BloombergJapan/status/2137496318046003435)）
-- 18:37 @nikkei：古巴通訊省譴責美國攻擊，「這次侵略違反國際法」。（[原文](https://x.com/nikkei/status/2137498277998186497)）
-- 18:43 @nikkei：川普以攻擊古巴誇示排除西半球威脅，意圖挽回伊朗失策。（[原文](https://x.com/nikkei/status/2137499595865288917)）
-- 18:45 @BloombergJapan：高市首相表示目前沒有日本人受害，將關注事態發展。（[原文](https://x.com/BloombergJapan/status/2137500097692721153)）
-- 18:46 @nikkei：社論譴責美國攻擊古巴是破壞秩序、無視規則的愚行。（[原文](https://x.com/nikkei/status/2137500384398544927)）
-- 19:03 @nikkei：狗能瞬間察覺飼主的「違和感」，腦波出現紊亂，可能在神經層級反應。（[原文](https://x.com/nikkei/status/2137504703449633125)）
-- 19:15 @nikkei：社論談關文科相辭職，即使更換閣僚，說明責任仍在。（[原文](https://x.com/nikkei/status/2137507798674030945)）
-- 19:45 @nikkei：關鍵字解說美國對古巴制裁，包括禁止兩國進出口與凍結資產等。（[原文](https://x.com/nikkei/status/2137515348442181957)）
-- 19:51 @nikkei：高階恵美子文科相稱「清廉潔白是基本」，並有意整備教育環境。（[原文](https://x.com/nikkei/status/2137516858177630412)）
-- 20:03 @nikkei：俄羅斯外交部譴責美國攻擊古巴是「違法的武力行使」。（[原文](https://x.com/nikkei/status/2137519901472391470)）
-- 20:03 @nikkei：國家公務員等個人資料可能外洩超過 6 萬件，政府資料遭不正當存取。（[原文](https://x.com/nikkei/status/2137519901493407808)）
-- 20:16 @nikkei：古巴總統稱「要擊退侵略」，宣布對美國徹底抗戰。（[原文](https://x.com/nikkei/status/2137523143811981336)）
-- 20:30 @BloombergJapan：中國譴責美國空襲古巴侵害主權，要求立即停止軍事行動。（[原文](https://x.com/BloombergJapan/status/2137526513775898972)）
-- 20:33 @nikkei：古巴總統稱「要擊退侵略」，宣布對美國徹底抗戰。（[原文](https://x.com/nikkei/status/2137527450976334014)）
-- 20:51 @nikkei：美國攻擊古巴被形容為「在成為民主多數派之前行動」、「既定路線」。（[原文](https://x.com/nikkei/status/2137531796015264157)）
-- 21:01 @nikkei：大森元貴談 Mrs. GREEN APPLE 新作「POPS」所寄託的美學。（[原文](https://x.com/nikkei/status/2137534312689881230)）
-- 21:07 @nikkei：高市早苗首相與秘書官等首次夜間會餐，慰勞臨時國會結束。（[原文](https://x.com/nikkei/status/2137535847679344747)）
-- 21:09 @nikkei：Benesse 有 114 件個人資料外洩，起因是「進研ゼミ」ID 遭不正當存取。（[原文](https://x.com/nikkei/status/2137536398659830199)）
-- 22:00 @nikkei：介紹古巴是什麼樣的國家；人口跌破 1,000 萬，生產年齡人口急減，大規模停電也影響生活（2026 年 8 月文章）。（[原文](https://x.com/nikkei/status/2137549366277673293)）
-- 23:00 @nikkei：健身熱門補充品「肌酸」可能對大腦也有效果（2025 年 4 月文章）。（[原文](https://x.com/nikkei/status/2137564397602001044)）
-- 23:15 @BloombergJapan：古巴在首都哈瓦那遭空襲後，斷絕與美國的外交關係。（[原文](https://x.com/BloombergJapan/status/2137568084936282223)）
-- 23:40 @nikkei：古巴表明與美國斷交，總統宣布「擊退侵略」並徹底抗戰。（[原文](https://x.com/nikkei/status/2137574529572454802)）
-- 23:45 @BloombergJapan：川普為攻擊古巴辯護，稱武器開發是對美國的「直接威脅」。（[原文](https://x.com/BloombergJapan/status/2137575575099216240)）
+- 18:23 @nikkei：社論談相模原殺傷事件，不要忘記共生社會的重量。（[原文](https://x.com/nikkei/status/2137856987303981360)）
+- 19:01 @nikkei：令和用語「長文騷擾」，以及特別需要注意的人。（[原文](https://x.com/nikkei/status/2137866591077310499)）
+- 20:01 @nikkei：不減少拉麵鹽分、抑制體內吸收的新創技術進入實用。（[原文](https://x.com/nikkei/status/2137881663711396266)）
+- 20:05 @nikkei：社論呼籲 ICC 締約國為避免美國制裁而團結談判。（[原文](https://x.com/nikkei/status/2137882656037605519)）
+- 20:05 @nikkei：MS&AD 再外洩個人資料 2.2 萬件，包括職涯採用婉拒者等。（[原文](https://x.com/nikkei/status/2137882657497215383)）
+- 20:31 @nikkei：伊藤洋華堂出售中國事業，將 9 成股份轉讓給當地企業。（[原文](https://x.com/nikkei/status/2137889200305258611)）
+- 21:00 @BloombergJapan：英國外相不支持美國攻擊古巴，質疑國際法上的正當性。（[原文](https://x.com/BloombergJapan/status/2137896470493663283)）
+- 21:01 @nikkei：動畫《天幕のジャードゥーガル》在伊斯蘭圈也因網路配信受到關注。（[原文](https://x.com/nikkei/status/2137896752049009021)）
+- 21:33 @nikkei：和民伴隨 MBO 的 TOB 成立，將下市。（[原文](https://x.com/nikkei/status/2137904801782390958)）
+- 21:49 @nikkei：英國首相表示「無法支持」美國攻擊古巴。（[原文](https://x.com/nikkei/status/2137908828796543011)）
+- 21:49 @nikkei：Sofmap 顧客資訊 11 萬件外洩，委託對象遭不正當存取。（[原文](https://x.com/nikkei/status/2137908830478401752)）
+- 22:15 @nikkei：強烈冬季氣壓配置下，年後可能出現警報級大雪。（[原文](https://x.com/nikkei/status/2137915371906531651)）
+- 22:23 @nikkei：美國當局調查 370 萬輛特斯拉，電動車門把手有瑕疵。（[原文](https://x.com/nikkei/status/2137917385046634908)）
+- 22:35 @nikkei：小學館可能因不正當存取外洩 228 萬人個人資料。（[原文](https://x.com/nikkei/status/2137920555760165161)）
+- 23:01 @nikkei：使恐龍滅絕的巨大隕石真面目判明，屬於稀有類型（2024 年 9 月文章）。（[原文](https://x.com/nikkei/status/2137927101906899007)）
+- 23:15 @BloombergJapan：支撐古巴經濟的中國在外交上也加以擁護，成為與美國的新火種。（[原文](https://x.com/BloombergJapan/status/2137930420146630776)）
+- 23:45 @nikkei：Treasure Factory 可能外洩含信用卡的顧客資訊，不正當存取竄改結帳畫面。（[原文](https://x.com/nikkei/status/2137937970338394450)）
+- 23:45 @BloombergJapan：川普稱俄羅斯與烏克蘭從 31 日起在年末年初停火。（[原文](https://x.com/BloombergJapan/status/2137937997815292034)）

@@ -1,41 +1,51 @@
-# 今日X財經 0–6（2026-12-29）
+# 今日X財經 0–6（2026-12-30）
 
-時間範圍：2026-12-29 00:00–06:00（台北時間，含起點不含終點）
+時間範圍：2026-12-30 00:00–06:00（台北時間，含起點不含終點）
 來源帳號：@goto_finance、@nikkei、@BloombergJapan、@yurumazu、@fx_musashi、@nicosokufx、@byJuliaLove、@daveyalba、@NickTimiraos、@forbesjapan（只收原創與引用，不含回覆與純轉發）
-本時段共 21 則新貼文。
-
-## 1. 美元日圓利率匯率相關
-
-- 03:30 彭博：日圓下跌，美國攻擊古巴使買美元推進；股市則厭惡半導體管制。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137632226586100067)）
+本時段共 26 則新貼文。
 
 ## 2. 資產價格與市場情緒
 
-- 05:24 日經：NY 道瓊反轉下跌 57 美元，地緣政治風險升高形成壓力。（[@nikkei 原文](https://x.com/nikkei/status/2137661100418027617)）
-- 05:45 彭博：美國市況，股市反轉下跌，AI 半導體管制與古巴空襲撼動市場。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137666172535312882)）
-- 05:47 日經：古巴攻擊誘發美國產天然氣下跌，並問「槍聲是買進」是否還適用。（[@nikkei 原文](https://x.com/nikkei/status/2137666691211419650)）
+- 00:00 にこそく：美國 S&P 500 成分股整體有 74% 下跌。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2137941950921953378)）
+- 03:15 彭博：歐洲股市 8 日連漲，逼近最高值；歐洲債券大致下跌。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137990889108598961)）
+- 05:22 日經：紐約道瓊續跌 25 美元，因嫌惡利率上升而賣出科技股。（[@nikkei 原文](https://x.com/nikkei/status/2138022753483591703)）
 
-## 13. 其他 AI 相關財經新聞
+## 3. 日本總體金融
 
-- 00:30 彭博：美國商品貿易赤字 11 月意外擴大至過去最大，AI 相關進口急增。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137586901024473326)）
+- 01:07 日經：經營者有 7 成預期「國內景氣擴大」，物價上漲是警戒因素。（[@nikkei 原文](https://x.com/nikkei/status/2137958610764238933)）
+
+## 6. 美股 SpaceX
+
+- 02:45 彭博：SpaceX 規劃在月球周邊部署 605 顆通訊衛星的網路，已向美國政府提出申請。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137983265524912376)）
+
+## 7. 美股 Alphabet (Google)
+
+- 00:00 彭博／00:41 日經：駭客入侵 Google 系統，竊取 AI 模型「Gemini」的程式碼；日經報導美國 Google 的生成式 AI「Gemini」程式碼因網路攻擊外流。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137941804846571706)、[@nikkei 原文](https://x.com/nikkei/status/2137952139703984616)）
+
+## 8. 美股 Anthropic
+
+- 05:24 日經：Anthropic 以隱藏程式碼收集終端資訊，也有批評指其為間諜軟體。（[@nikkei 原文](https://x.com/nikkei/status/2138023259249561726)）
 
 ## 14. 其他 AI 相關科技新聞
 
-- 01:08 日經：AI 正在破壞學歷社會，呼籲跟上世界、轉向「技能優先」。（[@nikkei 原文](https://x.com/nikkei/status/2137596685333184835)）
+- 00:45 彭博：Amodei、Altman 等 AI 大廠 5 位高層，將於 2 月就安全性出席國會作證。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137953057950339524)）
+- 01:07 日經特報：北韓 IT 技術人員用 AI 偽冒身分潛入帶廣企業，可能是為核開發賺取外匯。（[@nikkei 原文](https://x.com/nikkei/status/2137958609262617039)）
 
-## 未列入主題（15 則）
+## 未列入主題（16 則）
 
-- 00:00 @nikkei：用牙間刷與牙線清除牙菌斑，長期保護牙齒（2025 年 10 月文章）。（[原文](https://x.com/nikkei/status/2137579569674608910)）
-- 00:36 @nikkei：小泉防衛相在年末訓示中深深反省並道歉，涉及陸上自衛隊三尉死亡事件。（[原文](https://x.com/nikkei/status/2137588623444721817)）
-- 00:44 @nikkei：佳子公主滿 32 歲，用心細緻處理公務，也與弟弟悠仁一起出席活動。（[原文](https://x.com/nikkei/status/2137590642570096878)）
-- 01:00 @BloombergJapan：美國東北部猛烈暴風雨，超過 780 個航班取消，超過 38 萬戶停電，交通網混亂。（[原文](https://x.com/BloombergJapan/status/2137594536905814168)）
-- 01:05 @nikkei：高市首相 9 月人事起用「不記載議員」弄巧成拙，仍持續重視舊安倍派。（[原文](https://x.com/nikkei/status/2137595832018874572)）
-- 01:30 @BloombergJapan：美國與古巴 128 年的介入與對立，空襲迎來新局面。（[原文](https://x.com/BloombergJapan/status/2137602019980460409)）
-- 02:00 @BloombergJapan：解說美國為何攻擊古巴，以及瞄準政權更迭的意圖與風險。（[原文](https://x.com/BloombergJapan/status/2137609590879490058)）
-- 02:00 @nikkei：冬天也能舒適醒來，暖氣維持 22 度到早上，起床後立刻開燈（2025 年 12 月文章）。（[原文](https://x.com/nikkei/status/2137609766830555544)）
-- 02:15 @BloombergJapan：反體制派領袖帕亞氏表示，古巴在美軍空襲後處於「變革的入口」。（[原文](https://x.com/BloombergJapan/status/2137613369725092005)）
-- 03:34 @nikkei：川普主張已就攻擊古巴向美國國會「事前通知」。（[原文](https://x.com/nikkei/status/2137633419970392365)）
-- 03:36 @nikkei：普丁承認飛彈侵入芬蘭領空，稱是「技術故障」。（[原文](https://x.com/nikkei/status/2137633921240060227)）
-- 04:06 @nikkei：三菱商事與奧林巴斯等統一營業利益定義，對象是採用 IFRS 的 300 多家公司。（[原文](https://x.com/nikkei/status/2137641470693658800)）
-- 04:08 @nikkei：古巴攻擊是川普的勉強與無謀，世界出現第 3 場泥沼戰爭的風險。（[原文](https://x.com/nikkei/status/2137641973242642516)）
-- 04:14 @nikkei：川普稱對「古巴的無人機武器能力感到衝擊」，為攻擊辯護。（[原文](https://x.com/nikkei/status/2137643491270291588)）
-- 05:15 @BloombergJapan：開始工作前值得一讀的精選新聞。（[原文](https://x.com/BloombergJapan/status/2137658628089716946)）
+- 00:01 @nikkei：日本人大多鹽分攝取過量，減鹽可預防腦與心臟疾病（2025 年 12 月文章）。（[原文](https://x.com/nikkei/status/2137942000343171500)）
+- 00:41 @nikkei：普丁與古巴總統電話協商，表明「堅定不移的連帶」。（[原文](https://x.com/nikkei/status/2137952143331971381)）
+- 01:00 @BloombergJapan：聖嬰現象造成鯷魚歉收，養殖魚飼料改用昆蟲與大豆。（[原文](https://x.com/BloombergJapan/status/2137956897940459999)）
+- 01:17 @nikkei：古巴的卡斯楚氏指示，若美軍逼近逮捕，「就殺了我」。（[原文](https://x.com/nikkei/status/2137961123915694151)）
+- 02:00 @nikkei：房子越窄失眠風險越高，未滿 95 平方公尺或通勤 52 分鐘以上者高出 4 成（2026 年 7 月文章）。（[原文](https://x.com/nikkei/status/2137971968695578969)）
+- 02:26 @nikkei：古巴無人機的「威脅」受到質疑，有看法認為其性能不足以威脅美國本土。（[原文](https://x.com/nikkei/status/2137978463592009860)）
+- 03:00 @BloombergJapan：是機會還是地雷，2027 年低評等信用市場兩極化鮮明。（[原文](https://x.com/BloombergJapan/status/2137987109298250020)）
+- 03:30 @BloombergJapan：美國外食連鎖加盟業者接連破產，超過疫情時期水準。（[原文](https://x.com/BloombergJapan/status/2137994684177785066)）
+- 03:45 @BloombergJapan：台灣對美國政策轉向的不安擴大，川普偏中發言與古巴攻擊引發波紋。（[原文](https://x.com/BloombergJapan/status/2137998465066050028)）
+- 04:00 @BloombergJapan：美國當局把特斯拉車門調查擴大到 370 萬輛，涵蓋美國銷售的大半。（[原文](https://x.com/BloombergJapan/status/2138002275163426905)）
+- 04:08 @nikkei：古巴攻擊中未拘束卡斯楚，川普稱「還在第 1 階段」。（[原文](https://x.com/nikkei/status/2138004130916454555)）
+- 04:10 @nikkei：智慧型手機位置資訊將暫緩 27 年的法規制，掌握海外業者有障礙。（[原文](https://x.com/nikkei/status/2138004634211958972)）
+- 04:26 @nikkei：日本車 2026 年全球銷售中，印度市場超越中國，對引擎車的依賴增強。（[原文](https://x.com/nikkei/status/2138008662501126602)）
+- 05:00 @nikkei：因古巴攻擊，聯合國安理會召開緊急會議，中俄譴責，美國則為行動辯護。（[原文](https://x.com/nikkei/status/2138017228217802997)）
+- 05:06 @nikkei：三浦龍司炒熱新年驛傳，箱根則關注黑馬順天堂大學。（[原文](https://x.com/nikkei/status/2138018726595137708)）
+- 05:15 @BloombergJapan：開始工作前值得一讀的精選新聞。（[原文](https://x.com/BloombergJapan/status/2138021019910545645)）
