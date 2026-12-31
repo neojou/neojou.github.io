@@ -1,51 +1,49 @@
-# 今日X財經 0–6（2026-12-30）
+# 今日X財經 0–6（2026-12-31）
 
-時間範圍：2026-12-30 00:00–06:00（台北時間，含起點不含終點）
+時間範圍：2026-12-31 00:00–06:00（台北時間，含起點不含終點）
 來源帳號：@goto_finance、@nikkei、@BloombergJapan、@yurumazu、@fx_musashi、@nicosokufx、@byJuliaLove、@daveyalba、@NickTimiraos、@forbesjapan（只收原創與引用，不含回覆與純轉發）
-本時段共 26 則新貼文。
+本時段共 25 則新貼文。
+
+## 1. 美元日圓利率匯率相關
+
+- 03:07 Nick Timiraos／03:30 彭博／03:38 日經：FOMC 議事要旨。Timiraos 引述議事要旨：「數名與會者討論了如何最好傳達委員會從會期間收到的資料中學到的內容，並指出在會後聲明中承認相關發展，有助於釐清政策行動的理由。」彭博報導議事要旨顯示 12 月升息獲全體支持，並指出通膨風險居高不下。日經報導 FOMC 與會者認為「最近的物價數據比預期更向上偏離」。（[@NickTimiraos 原文](https://x.com/NickTimiraos/status/2138351388040294757)、[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2138357008185106888)、[@nikkei 原文](https://x.com/nikkei/status/2138359209464922309)）
+- 01:15 彭博：ICE 將開設與美國物價、就業統計連動的期貨市場，鎖定機構投資人。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2138322995944870211)）
 
 ## 2. 資產價格與市場情緒
 
-- 00:00 にこそく：美國 S&P 500 成分股整體有 74% 下跌。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2137941950921953378)）
-- 03:15 彭博：歐洲股市 8 日連漲，逼近最高值；歐洲債券大致下跌。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137990889108598961)）
-- 05:22 日經：紐約道瓊續跌 25 美元，因嫌惡利率上升而賣出科技股。（[@nikkei 原文](https://x.com/nikkei/status/2138022753483591703)）
-
-## 3. 日本總體金融
-
-- 01:07 日經：經營者有 7 成預期「國內景氣擴大」，物價上漲是警戒因素。（[@nikkei 原文](https://x.com/nikkei/status/2137958610764238933)）
+- 02:07 にこそく：日經期貨方面，美股連跌 2 日時日本股仍相對強，日經平均 2 日上漲 1,113 円、TOPIX 3 日連漲；今夜道瓊、那斯達克、S&P500 都在 3 日連跌，日經期貨一度下跌 600 円。（[@nicosokufx 原文](https://x.com/nicosokufx/status/2138336154881773887)）
+- 02:30 彭博：歐洲股市 9 日連漲，全年有上漲超過 10% 的氣勢，歐洲債持平。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2138341984846660068)）
+- 03:45 彭博：原油期貨續跌，美國庫存大幅增加成為重荷，對船舶的攻擊未被視為材料。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2138360788217692544)）
+- 05:38 日經：紐約道瓊續跌 493 美元，半導體與大型科技股的一部分遭賣出。（[@nikkei 原文](https://x.com/nikkei/status/2138389408944382083)）
 
 ## 6. 美股 SpaceX
 
-- 02:45 彭博：SpaceX 規劃在月球周邊部署 605 顆通訊衛星的網路，已向美國政府提出申請。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137983265524912376)）
-
-## 7. 美股 Alphabet (Google)
-
-- 00:00 彭博／00:41 日經：駭客入侵 Google 系統，竊取 AI 模型「Gemini」的程式碼；日經報導美國 Google 的生成式 AI「Gemini」程式碼因網路攻擊外流。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137941804846571706)、[@nikkei 原文](https://x.com/nikkei/status/2137952139703984616)）
+- 02:00 彭博：特斯拉股的熱氣冷卻，全年將出現 4 年來首次下跌，SpaceX 上市也成為重荷。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2138334419576394139)）
 
 ## 8. 美股 Anthropic
 
-- 05:24 日經：Anthropic 以隱藏程式碼收集終端資訊，也有批評指其為間諜軟體。（[@nikkei 原文](https://x.com/nikkei/status/2138023259249561726)）
+- 00:45 彭博：據《紐約時報》，Anthropic 因不當使用而切斷 SpaceX 與 Tesla 的存取。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2138315483019354475)）
+
+## 13. 其他 AI 相關財經新聞
+
+- 02:15 彭博：CoreWeave 的 2027 年，AI 需求熱潮暫歇，這家新雲端先驅面臨考驗。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2138338199189463549)）
+- 04:20 日經：半導體股劇烈震盪，資金從 AI 轉向非 AI，日本股在題材擴大下表現堅韌。（[@nikkei 原文](https://x.com/nikkei/status/2138369780985786445)）
 
 ## 14. 其他 AI 相關科技新聞
 
-- 00:45 彭博：Amodei、Altman 等 AI 大廠 5 位高層，將於 2 月就安全性出席國會作證。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2137953057950339524)）
-- 01:07 日經特報：北韓 IT 技術人員用 AI 偽冒身分潛入帶廣企業，可能是為核開發賺取外匯。（[@nikkei 原文](https://x.com/nikkei/status/2137958609262617039)）
+- 00:15 彭博：Meta 的 AI 負責人為在非公開場合說「人類太愚蠢」而道歉。（[@BloombergJapan 原文](https://x.com/BloombergJapan/status/2138307896991535422)）
 
-## 未列入主題（16 則）
+## 未列入主題（12 則）
 
-- 00:01 @nikkei：日本人大多鹽分攝取過量，減鹽可預防腦與心臟疾病（2025 年 12 月文章）。（[原文](https://x.com/nikkei/status/2137942000343171500)）
-- 00:41 @nikkei：普丁與古巴總統電話協商，表明「堅定不移的連帶」。（[原文](https://x.com/nikkei/status/2137952143331971381)）
-- 01:00 @BloombergJapan：聖嬰現象造成鯷魚歉收，養殖魚飼料改用昆蟲與大豆。（[原文](https://x.com/BloombergJapan/status/2137956897940459999)）
-- 01:17 @nikkei：古巴的卡斯楚氏指示，若美軍逼近逮捕，「就殺了我」。（[原文](https://x.com/nikkei/status/2137961123915694151)）
-- 02:00 @nikkei：房子越窄失眠風險越高，未滿 95 平方公尺或通勤 52 分鐘以上者高出 4 成（2026 年 7 月文章）。（[原文](https://x.com/nikkei/status/2137971968695578969)）
-- 02:26 @nikkei：古巴無人機的「威脅」受到質疑，有看法認為其性能不足以威脅美國本土。（[原文](https://x.com/nikkei/status/2137978463592009860)）
-- 03:00 @BloombergJapan：是機會還是地雷，2027 年低評等信用市場兩極化鮮明。（[原文](https://x.com/BloombergJapan/status/2137987109298250020)）
-- 03:30 @BloombergJapan：美國外食連鎖加盟業者接連破產，超過疫情時期水準。（[原文](https://x.com/BloombergJapan/status/2137994684177785066)）
-- 03:45 @BloombergJapan：台灣對美國政策轉向的不安擴大，川普偏中發言與古巴攻擊引發波紋。（[原文](https://x.com/BloombergJapan/status/2137998465066050028)）
-- 04:00 @BloombergJapan：美國當局把特斯拉車門調查擴大到 370 萬輛，涵蓋美國銷售的大半。（[原文](https://x.com/BloombergJapan/status/2138002275163426905)）
-- 04:08 @nikkei：古巴攻擊中未拘束卡斯楚，川普稱「還在第 1 階段」。（[原文](https://x.com/nikkei/status/2138004130916454555)）
-- 04:10 @nikkei：智慧型手機位置資訊將暫緩 27 年的法規制，掌握海外業者有障礙。（[原文](https://x.com/nikkei/status/2138004634211958972)）
-- 04:26 @nikkei：日本車 2026 年全球銷售中，印度市場超越中國，對引擎車的依賴增強。（[原文](https://x.com/nikkei/status/2138008662501126602)）
-- 05:00 @nikkei：因古巴攻擊，聯合國安理會召開緊急會議，中俄譴責，美國則為行動辯護。（[原文](https://x.com/nikkei/status/2138017228217802997)）
-- 05:06 @nikkei：三浦龍司炒熱新年驛傳，箱根則關注黑馬順天堂大學。（[原文](https://x.com/nikkei/status/2138018726595137708)）
-- 05:15 @BloombergJapan：開始工作前值得一讀的精選新聞。（[原文](https://x.com/BloombergJapan/status/2138021019910545645)）
+- 00:02 @nikkei：家人可能失智？花 30 分鐘確認記憶，早期治療很重要（2025 年 1 月文章）。（[原文](https://x.com/nikkei/status/2138304607512064371)）
+- 00:30 @BloombergJapan：ECB 的科赫爾表示，歐洲債券市場要穩定，關鍵在各國政府削減財政赤字。（[原文](https://x.com/BloombergJapan/status/2138311703536238600)）
+- 01:30 @BloombergJapan：習近平對台灣動武有等待的理由，與美國攻擊古巴的風險差距很大。（[原文](https://x.com/BloombergJapan/status/2138326804561633579)）
+- 01:45 @BloombergJapan：野村前投資銀行負責人 Ashley 將因加密資產子公司出售而離職。（[原文](https://x.com/BloombergJapan/status/2138330584854204519)）
+- 02:00 @nikkei：如何解消難受的失眠，晚睡早起也可能改善（2024 年 9 月文章）。（[原文](https://x.com/nikkei/status/2138334548807061833)）
+- 02:38 @nikkei：普丁與川普通電話協議，「傳達了古巴的想法」。（[原文](https://x.com/nikkei/status/2138344110922633710)）
+- 04:05 @nikkei：古巴批評親美的中南美領袖，「歷史會作出審判」。（[原文](https://x.com/nikkei/status/2138365771147358222)）
+- 04:12 @nikkei：富士通對量子領域投入 3,000 億円，社長稱以「綜合力勝負」，也要建構供應網。（[原文](https://x.com/nikkei/status/2138367766017012056)）
+- 04:15 @BloombergJapan：古巴駐聯合國大使否認有對美報復攻擊能力，並稱「準備對話」。（[原文](https://x.com/BloombergJapan/status/2138368302334214250)）
+- 04:26 @nikkei：北韓 IT 技術人員在帶廣留下工作痕跡，木造公寓一室成為遠端據點。（[原文](https://x.com/nikkei/status/2138371290973049257)）
+- 04:26 @nikkei：能登地震 3 年，復興工程 2 成流標，技術人員不足與交通不便造成阻礙。（[原文](https://x.com/nikkei/status/2138371292411638084)）
+- 05:24 @nikkei：從集英社獨立的《SPY×FAMILY》編輯與 Amazon 推動漫畫海外展開。（[原文](https://x.com/nikkei/status/2138385886811173277)）

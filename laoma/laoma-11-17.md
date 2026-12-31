@@ -1,65 +1,50 @@
-# 今日老馬｜11:00–17:00（台北）｜2026-12-29
+# 今日老馬｜11:00–17:00（台北）｜2026-12-30
 
-時間範圍：2026-12-29 11:00–17:00（台北）｜來源：@elonmusk（另查 @bot、@grok、@SpaceXSI 原創，此時段無）｜共 15 則
+時間範圍：2026-12-30 11:00–17:00（台北）｜來源：@elonmusk（另查 @bot、@grok、@SpaceXSI 原創，此時段無）｜共 16 則
 
 **今日重點**
-- 馬斯克引用 Starship 第 16 次飛行在 Starbase 2 號塔接住 Super Heavy 與 Starship 的貼文，說「Best year ever」。
-- 對 Nvidia 禮遇 SpaceX 的報導，馬斯克說「we’re paying the same price as everyone else」，並提到與 Nvidia 開發「Starmind version of the VR」。
+- 馬斯克連轉兩則 Grok Bot 用戶心得：一家公司用它跑完 90 人、22 萬美元的薪資作業。
+- 和 Yann LeCun 為「論文與研究」吵起來，馬斯克說 Tesla AI/SI 不分「研究員」和「工程師」。
+- @pduan 貼文說 @robotaxi 已達 2,000 萬英里，馬斯克回 🔥。
 
 ## Tesla
 
-### 2026-12-29 11:16（台北）｜轉推 @Tesla：⛄️
-馬斯克轉推 @Tesla 只有雪人表情與圖片連結的貼文（別人的貼文）。
-[轉推 @Tesla](https://x.com/elonmusk/status/2137749518611579330)
+### 2026-12-30 15:25（台北）｜Robotaxi 2,000 萬英里
+@pduan 貼文寫「20 million miles, @robotaxi」（別人的貼文），馬斯克回覆 🔥。
+[回覆 @pduan](https://x.com/elonmusk/status/2138174560981913656)
 
 ## SpaceX／Starship／Starlink
 
-### 2026-12-29 12:48（台北）｜Flight 16 在 2 號塔接住 Super Heavy 與 Starship：「Best year ever」
-一則別人的貼文寫「Catching Super Heavy and Starship on Tower 2 at Starbase on Flight 16」。馬斯克引用並說「Best year ever」。
-[馬斯克這則](https://x.com/elonmusk/status/2137772820138786909)
+### 2026-12-30 16:06（台北）｜SpaceXSI 總裁 Michael Nicolls：Starlink 要連接月球與火星
+馬斯克轉推 @cb_doge 引述 SpaceXSI 總裁 Michael Nicolls 的話（別人的貼文）：要用高頻寬雷射與星座連接月球，再連接火星，形成「interplanetary mesh of connectivity」。
+[轉推 @cb_doge](https://x.com/elonmusk/status/2138184881683489250)
 
-### 2026-12-29 13:35（台北）｜轉推：2008 年 Falcon 1 第四次發射入軌
-馬斯克轉推 @XFreeze 回顧 2008 年 9 月 Falcon 1 在連續三次失敗後第四次發射成功入軌（別人的貼文）。
-[轉推 @XFreeze](https://x.com/elonmusk/status/2137784431486373962)
+### 2026-12-30 16:15（台北）｜Aspen 光纖斷線，Starlink 救急
+馬斯克轉推 @PTrubey（別人的貼文）：Aspen 九成用 Comcast/Xfinity，光纖故障連帶 Verizon 無線也斷，一家餐廳靠朋友帶去的 Starlink 終端撐過晚上，店家隨後自己訂了 Starlink 備援。
+[轉推 @PTrubey](https://x.com/elonmusk/status/2138187251700122054)
+
+### 2026-12-30 16:13（台北）｜「The spaceships are coming」
+@WykesWalter 說原本期待更多太空船、更少訂閱費（別人的貼文）。馬斯克回覆「The spaceships are coming」。
+[回覆 @WykesWalter](https://x.com/elonmusk/status/2138186744302571789)
 
 ## xAI／Grok
 
-### 2026-12-29 11:55（台北）｜@bot 太謹慎、要很多核准？「試試叫它 always allow」
-@bp22 抱怨 @bot 太謹慎，做一件事要十次核准（別人的貼文）。馬斯克回覆「Have you tried telling it to always allow?」
-[回覆 @bp22](https://x.com/elonmusk/status/2137759461746106445)
+### 2026-12-30 13:50（台北）｜Grok Bot 跑完 90 人薪資、打電話約牙醫
+馬斯克轉推並回覆「Cool」@BJolly10：Grok Bot 一天做完 90 名員工、22 萬美元的薪資，交報告給會計經理審，第一次就沒錯，省約 6 小時（別人的貼文）。另轉推 @EllieSelden：Grok Bot 替她打電話給牙醫約洗牙，診所改傳簡訊給時段讓她確認（別人的貼文）。
+[轉推 @BJolly10](https://x.com/elonmusk/status/2138150672457695619)｜[回覆 @BJolly10](https://x.com/elonmusk/status/2138150684411539889)｜[轉推 @EllieSelden](https://x.com/elonmusk/status/2138151048770715883)
 
-### 2026-12-29 13:29（台北）｜GrokBot 一年 800 美元值不值
-@owendesign 回 @markgurman 說若一年用 GrokBot 創造不出 800 美元價值，可能沒用對（別人的貼文）。馬斯克回覆「Exactly」。
-[回覆 @owendesign](https://x.com/elonmusk/status/2137783166685602113)
+### 2026-12-30 16:12（台北）｜Grok Build：「會把你加進 beta」
+@tetsuoai 說今年夏天用 Grok 4.5 在 Grok Build 一小時內做出 FPS 遊戲，並期待 Grok 4.8（別人的貼文）。馬斯克回覆「Will add you to the beta program」。
+[回覆 @tetsuoai](https://x.com/elonmusk/status/2138186478434066612)
+
+另有 1 則類似：[回覆 @libsoftiktok「HOLY BASED GROK」](https://x.com/elonmusk/status/2138151575675932732)。
 
 ## AI 與資料中心
 
-### 2026-12-29 13:33（台北）｜Nvidia 與 SpaceX：「付的價格和大家一樣」
-@YahooFinance 貼文稱「Nvidia is rolling out the red carpet for SpaceX」（別人的貼文）。馬斯克回覆：「As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing. We are developing the Starmind version of the VR with Nvidia, but that’s public knowledge.」
-[回覆 @YahooFinance](https://x.com/elonmusk/status/2137784052581339511)
+### 2026-12-30 15:49–16:10（台北）｜和 LeCun 吵「論文」：Tesla AI/SI 不分研究員與工程師
+@ylecun 問馬斯克能否承諾招聘研究職時不看論文清單，並說他現在只招工程師（別人的貼文）。馬斯克 @grok 問「why is he so butt-hurt? 😢」；@grok 回說 LeCun 一生在學界、重視同儕審查（別人的貼文），馬斯克再回「But he seems to be particularly unhinged about it」。他也回前員工 @sigaev：自己每週和數百位博士共事，若網路沒那時出現，可能會在 Stanford 念完研究所，重要的是發現有用的東西...（並自轉此則）。回 @austindanielw 時說「Nobody at Tesla AI/SI cares who is a “researcher” or an “engineer”. Do both!」
+[回覆 @ylecun](https://x.com/elonmusk/status/2138180686473506851)｜[回覆 @sigaev](https://x.com/elonmusk/status/2138183686206173687)｜[自轉](https://x.com/elonmusk/status/2138183826144948648)｜[回覆 @austindanielw](https://x.com/elonmusk/status/2138184684664451399)｜[回覆 @grok](https://x.com/elonmusk/status/2138185996898574752)
 
-### 2026-12-29 13:38（台北）｜醫療結果要用「所有最好的 AI」三重確認
-@AdrianDittmann 說原以為腿部拉傷，結果是罕見的灰區淋巴瘤，將在新加坡化療（別人的貼文）。馬斯克回覆：「Sorry to hear that. Important to triple-check all medical results and conclusions with all the best AIs. Doctors are often wrong.」
-[回覆 @AdrianDittmann](https://x.com/elonmusk/status/2137785198687506879)
-
-## 政治時事
-
-### 2026-12-29 11:24（台北）｜Bill Gates「Soros 2.0」
-@amuse 貼文稱 Bill Gates 想超越 George Soros（別人的貼文），馬斯克回覆「Yeah」。
-[回覆 @amuse](https://x.com/elonmusk/status/2137751470330236952)
-
-### 2026-12-29 14:46（台北）｜Konstantin Kisin：奴隸制終結是因大英帝國：「True」
-馬斯克轉推 @reborn_on_x 剪輯的 Konstantin Kisin 在 Doha Debates 的發言，並引用同一則說「True」（別人的貼文）。
-[馬斯克這則](https://x.com/elonmusk/status/2137802452158263564)｜[轉推 @reborn_on_x](https://x.com/elonmusk/status/2137802357207711806)
-
-### 2026-12-29 13:34（台北）｜轉推：法國作家 Louisa Yousfi 爭議發言
-馬斯克轉推 @visegrad24：法國-阿爾及利亞作家 Louisa Yousfi 的發言引發爭議後，Bouches-du-Rhône 省暫停一筆 €90,000... 的表決（別人的貼文）。
-[轉推 @visegrad24](https://x.com/elonmusk/status/2137784216859681048)
-
-另有 2 則類似：轉推並回覆 @GadSaad 談 George Clooney 說耶穌是「immigrant」，回「Wow」（[回覆 @GadSaad](https://x.com/elonmusk/status/2137759608089497877)｜[轉推 @GadSaad](https://x.com/elonmusk/status/2137759598560100776)）、回覆 @BillMelugin_ 關於 ICE 逮捕紐約市警交通警員一事「!!」（[回覆 @BillMelugin_](https://x.com/elonmusk/status/2137776338098700659)）。
-
-## 其他
-
-### 2026-12-29 14:30（台北）｜PoE2 玩笑
-@topgamerely 貼 Asmongold 嘲諷一位不用 AI 卻想管 AI 的眾議員（別人的貼文），馬斯克回覆「Pretty sure I killed her in PoE2, act 1」。
-[回覆 @topgamerely](https://x.com/elonmusk/status/2137798420463251545)
+### 2026-12-30 16:05–16:09（台北）｜AI 淘汰的公司、Siri 和 Alexa
+@Chad_Hurley 說好奇做 Siri 和 Alexa 的人怎麼還有工作（別人的貼文），馬斯克回 😂；@0xpostrich 貼「The companies AI destroyed」圖（別人的貼文），馬斯克回「Wow」。
+[回覆 @Chad_Hurley](https://x.com/elonmusk/status/2138184803119931801)｜[回覆 @0xpostrich](https://x.com/elonmusk/status/2138185738827284529)
