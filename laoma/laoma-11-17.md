@@ -1,58 +1,29 @@
-# 今日老馬｜11:00–17:00（台北）｜2026-12-31
+# 今日老馬｜11:00–17:00（台北）｜2027-01-01
 
-時間範圍：2026-12-31 11:00 至 17:00（台北）。來源：@elonmusk 的發文、回覆、引用與轉發；@bot、@grok、@SpaceXSI 的原創貼文（本時段這三個帳號沒有原創）。本時段共 26 則。
+時間範圍：2027-01-01 11:00 至 17:00（台北）。來源：@elonmusk 的發文、回覆、引用與轉發；@bot、@grok、@SpaceXSI 的原創貼文。本時段共 18 則（全為 @elonmusk）。
 
 **今日重點**
-- 馬斯克說 Cybercab 是「遊戲規則改變者」，也轉推了多則 FSD 使用者的心得。
-- 依 @SawyerMerritt 引述的 SEC 文件，馬斯克 12/29 又捐出 411 萬股 SpaceX 股票給「川普帳戶」，本月合計超過 1,411 萬股。
-- 馬斯克繼續大量批評《紐約時報》。
-
-## Tesla
-
-### 2026-12-31 11:42–11:43（台北）｜馬斯克：Cybercab 是遊戲規則改變者
-馬斯克轉推 @SawyerMerritt 的貼文，這是別人的引述：「David Sachs」說 Tesla Cybercab 是 2026 年最好的新科技，產品已經很驚人，剛在邁阿密推出，大家反應很熱烈。接著馬斯克引用 All-In Podcast 的 2026 年度獎項節目（其中有「Best New Tech」一段），寫「Cybercab is a gamechanger」。
-[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2138480918427742473)｜[@SawyerMerritt 原文](https://x.com/SawyerMerritt/status/2138462208028004575)｜[引用 @theallinpod](https://x.com/elonmusk/status/2138481029321310304)｜[@theallinpod 原文](https://x.com/theallinpod/status/2138371564093546687)
-
-### 2026-12-31 11:51–12:29（台北）｜轉推 FSD 使用心得
-- 11:51 轉推 @WaitWhat 分享有人第一次坐在駕駛座用 FSD 的影片。
-- 12:11 回覆 @daveswift「😂💯」。@daveswift 說自己已經 2 萬英里都用 FSD，基本上不開車了，放心讓 FSD 載孩子去踢球、載夫妻去約會。
-- 12:29 轉推 @arctotherium42 的看法，這是別人的觀點：好用的自動駕駛會讓火車和公車在方便性上幾乎過時，也讓長途通勤比較能忍受。
-[轉推 @WaitWhat](https://x.com/elonmusk/status/2138483216373997809)｜[回覆 @daveswift](https://x.com/elonmusk/status/2138488274562011186)｜[轉推 @arctotherium42](https://x.com/elonmusk/status/2138492669060157498)
-
-## SpaceX／Starship／Starlink
-
-### 2026-12-31 11:58–12:18（台北）｜再捐 SpaceX 股票給「川普帳戶」
-馬斯克轉推 @SawyerMerritt 的貼文，這是別人的整理：依新的 SEC 文件，馬斯克 12 月 29 日又個人捐出 411 萬股 SpaceX 股票，給美國兒童的「川普帳戶」。目前 1,500 萬名兒童每人收到兩股（SpaceX 和馬斯克各一股），現值 45 億美元；馬斯克本月合計已捐超過 1,411 萬股。他也轉推 @TrumpAccounts（又有將近 500 萬個帳戶收到兩股）和 @KatieMiller（1,500 萬名美國兒童現在持有一家完全回收過軌道火箭的公司兩股）。
-[轉推 @SawyerMerritt](https://x.com/elonmusk/status/2138484903130145128)｜[轉推 @TrumpAccounts](https://x.com/elonmusk/status/2138485147838107998)｜[轉推 @KatieMiller](https://x.com/elonmusk/status/2138489843030339943)
-
-### 2026-12-31 13:50（台北）｜Tom Mueller：星艦約每六天造一艘
-馬斯克回覆 @MTSmkts「Mueller is legit」。@MTSmkts 的貼文是別人的說法：SpaceX 第一號員工 Tom Mueller 說公司大約每六天造出一艘 Starship，並稱那是「我看過最驚人的工廠」。
-[回覆 @MTSmkts](https://x.com/elonmusk/status/2138512981260718579)｜[@MTSmkts 原文](https://x.com/MTSmkts/status/2138434058501959772)
-
-### 2026-12-31 12:00–13:08（台北）｜馬斯克：SpaceX 會在月球建立文明
-@ArthurMacwaters 貼出《紐約時報》標題「批評者指向 SpaceX，說美國重返月球的競賽正在落後」，馬斯克回覆：「SpaceX will build a civilization on the Moon」。13:07 他轉推 @firesidealpha 的貼文，這是別人的引述：David Friedberg 說馬斯克把 SpaceX 從幾乎破產帶成可能是人類史上最重要的組織，馬斯克回「❤️」。
-[回覆 @ArthurMacwaters](https://x.com/elonmusk/status/2138485316973375496)｜[轉推 @firesidealpha](https://x.com/elonmusk/status/2138502400084521124)｜[回覆 @firesidealpha](https://x.com/elonmusk/status/2138502424193306908)
+- 馬斯克說 Grok 5 以 BF16 訓練、MXFP8 推論，下一次大訓練主要用 MXFP8、推論希望主要用 NVFP4。
+- 他說 3.6T 模型的 NLL 還沒贏過 1.8T，但正朝那裡走，最後會明顯更好。
 
 ## xAI／Grok
 
-### 2026-12-31 11:22–14:32（台北）｜馬斯克：Grok Bot 能幫你省錢也能賺錢
-馬斯克引用 @AsherWeisberger 的貼文說，多數人還不知道 Grok @Bot 能幫你省錢也能賺錢，還說一位朋友試著讓 Bot 打電話幫他取消健身房會員，Bot「窮追不捨」😂。@AsherWeisberger 說 Grok Bot 幫他母親把 Frontier 光纖月費從 64.99 美元談到 19.99 美元，一年省 540 美元。馬斯克也轉推 @Scobleizer（說 Asher 用 Hermes 幫他的事業自動化），轉推 @0xgaut 稱讚在 iMessage 上用 grokbot；14:32 他引用 @congressdj（他的 Grok Bot 找出家裡網路掉包是 Fios ONT 盒子壞了，並打給 Verizon 處理），寫「It's that good」。
-[引用 @AsherWeisberger](https://x.com/elonmusk/status/2138475914967330927)｜[轉推 @Scobleizer](https://x.com/elonmusk/status/2138480031227593123)｜[轉推 @0xgaut](https://x.com/elonmusk/status/2138480471814156425)｜[引用 @congressdj](https://x.com/elonmusk/status/2138523654501683429)
+### 2027-01-01 14:35–14:52（台北）｜馬斯克談 3.6T 模型進度與訓練精度
+@XFreeze 說 3.6 兆參數模型只訓練 35% 就已勝過 Grok 5 的基礎模型，馬斯克更正：NLL 還沒比 1.8T 好，但趨勢明確，最後會明顯更好。回 @_jainyash：Grok 5 以 BF16 訓練、以 MXFP8 推論；下一次大訓練主要用 MXFP8，推論希望主要用 NVFP4。
+[回覆 @XFreeze](https://x.com/elonmusk/status/2138886923020054718)｜[回覆 @_jainyash](https://x.com/elonmusk/status/2138891172365865168)
 
-### 2026-12-31 11:39（台北）｜轉推 @hamilchin：SFT 資料已清除其他模型的痕跡
-馬斯克轉推並回覆「🎯」@hamilchin 的貼文，這是別人的說法：他和團隊幾位成員負責確保 SFT 階段的資料沒有其他模型的痕跡，表現沒受影響；「4.8 是非常強的模型」，正因為獨立於其他實驗室。
-[轉推 @hamilchin](https://x.com/elonmusk/status/2138480212983603428)｜[回覆 @hamilchin](https://x.com/elonmusk/status/2138480228678934960)
+### 2027-01-01 12:03–15:17｜轉推 Grok 5 排名與成本
+都是別人的說法：@SemiAnalysis_ 說 Grok 5 在 GDPx 總排名第三（29.9%），落後 Claude Opus 5.6（33.7%）與 GPT-Ada（33.6%），略高於 GPT-6.3 Astra 且成本不到一半；@ProximalHQ 說 FrontierSWE v2 排第一；@cb_doge 說 Three.js 3D 場景基準第一、每次評測 0.69 美元，幻覺率 6% 居冠。@aaronburnett 認為「從 Claude 蒸餾」的說法時機可疑。
+[轉推 @SemiAnalysis_](https://x.com/elonmusk/status/2138880863404163108)｜[轉推 @ProximalHQ](https://x.com/elonmusk/status/2138887352307048471)｜[轉推 @cb_doge](https://x.com/elonmusk/status/2138897498634649836)｜[轉推 @aaronburnett](https://x.com/elonmusk/status/2138848634955239790)
+另有 1 則類似（[轉推 @cb_doge 幻覺率](https://x.com/elonmusk/status/2138888446965875042)）。
 
-## 政治時事
-
-### 2026-12-31 12:00–13:11（台北）｜繼續批評《紐約時報》
-- 12:00 轉推 @teslaownersSV：紐時 1920 年說火箭不能在太空運作，49 年後才更正；並說這次紐時寫 Anthropic 又把馬斯克寫錯，是馬斯克切斷 Anthropic，而不是 Anthropic 切斷 SpaceX 和 Tesla（別人的說法）。
-- 12:17 回覆 @TheRabbitHole：「NY Times is a depraved necrosis」，12:19 又轉推自己這則。
-- 13:04–13:11 轉推 @TheRabbitHole 兩則批評紐時的貼文、轉推母親 @mayemusk（紐時與主流媒體 20 年來對馬斯克和他的公司充滿敵意又不誠實），並回她「True」。
-[轉推 @teslaownersSV](https://x.com/elonmusk/status/2138485399827665168)｜[回覆 @TheRabbitHole](https://x.com/elonmusk/status/2138489666215305394)｜[轉推自己](https://x.com/elonmusk/status/2138490105560023368)｜[轉推 @TheRabbitHole](https://x.com/elonmusk/status/2138501510350692588)｜[轉推 @mayemusk](https://x.com/elonmusk/status/2138501920532935153)｜[回覆 @mayemusk](https://x.com/elonmusk/status/2138501944373117349)｜[轉推 @TheRabbitHole](https://x.com/elonmusk/status/2138503410685227104)
+### 2027-01-01 11:48–15:23｜轉推 Grok 5 用戶作品與心得
+轉推 @yunta_tsai 用 Grok 5 做的遊戲（並回 🔥🔥）、@XFreeze 的 67 秒火星城市影片（Cybertruck、Optimus、星艦降落）、@rayanabdulcader 的程式生成場景、@skirano 說「遙遙領先的最強模型」等。
+[轉推 @yunta_tsai](https://x.com/elonmusk/status/2138844766989177114)｜[轉推 @XFreeze](https://x.com/elonmusk/status/2138886033399767275)｜[轉推 @skirano](https://x.com/elonmusk/status/2138898781123096664)
+另有 6 則類似（轉推 @poteto、@liurundotuotuo、@teslaownersSV、@0xdav1d_k、@konda4el0 等，及 [回覆 @yunta_tsai](https://x.com/elonmusk/status/2138844825914843610)）。
 
 ## 其他
 
-### 2026-12-31 14:38（台北）｜回覆 John Cleese
-@JohnCleese 貼了「今天最好笑的」，馬斯克回「🎯😂」。
-[回覆 @JohnCleese](https://x.com/elonmusk/status/2138525063775436982)
+### 2027-01-01 15:24（台北）｜馬斯克：新年快樂，2027 會很精彩
+「Happy 2027. This year will be a banger!」
+[馬斯克這則](https://x.com/elonmusk/status/2138899035448611061)
